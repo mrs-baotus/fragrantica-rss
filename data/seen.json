@@ -1,6 +1,38 @@
 {
   "news": [
     {
+      "title": "XERJOFF Ubelia",
+      "link": "https://www.fragrantica.com/news/XERJOFF-Ubelia-26736.html",
+      "description": "A new way to enjoy the milky trend: Ube Latte as the key accord!",
+      "category": "Fragrance Reviews",
+      "author": "Sandra Raičević Petrović",
+      "published": 1795974842
+    },
+    {
+      "title": "Zoe Porphyrogenita: A Perfumer on the Imperial Throne",
+      "link": "https://www.fragrantica.com/news/Zoe-Porphyrogenita-A-Perfumer-on-the-Imperial-Throne-26735.html",
+      "description": "She was suspected of murdering her husband and held up as a model of piety. In the perfume workshop she established, we will encounter pagan philosophers and Christian mystics.",
+      "category": "Columns",
+      "author": "Andrei Lensky",
+      "published": 1795962303
+    },
+    {
+      "title": "Puig Agrees to Acquire Parfums de Marly and Initio Parfums Privés",
+      "link": "https://www.fragrantica.com/news/Puig-Agrees-to-Acquire-Parfums-de-Marly-and-Initio-Parfums-Prives-26734.html",
+      "description": "The Spanish group expects to pay around €1.2 billion for a controlling stake in Artessence Group, which owns both fragrance brands.",
+      "category": "Fragrance News",
+      "author": "Igor Masyukov",
+      "published": 1795957202
+    },
+    {
+      "title": "Roelen Perfume Added Three New Fragrances to the Line Up",
+      "link": "https://www.fragrantica.com/news/Roelen-Perfume-Added-Three-New-Fragrances-to-the-Line-Up-26733.html",
+      "description": "The German brand chose to work with perfumer Edip Göktuğ Kumral for two and reconnected with Jorge Lee for one.",
+      "category": "New Fragrances",
+      "author": "Bella van der Weerd",
+      "published": 1795939683
+    },
+    {
       "title": "Althaïr vs Althaïr Exclusif: Chai vs Frangipane",
       "link": "https://www.fragrantica.com/news/Althair-vs-Althair-Exclusif-Chai-vs-Frangipane-26732.html",
       "description": "Lockstep with the Tom Ford.",
@@ -767,41 +799,225 @@
       "category": "Fragrance Reviews",
       "author": "Elena Knezevic",
       "published": 1794955331
-    },
-    {
-      "title": "Royal Platinum: A Turkish Perfume Brand",
-      "link": "https://www.fragrantica.com/news/Royal-Platinum-A-Turkish-Perfume-Brand-26636.html",
-      "description": "Scents inspired by nature and diverse corners of the world.",
-      "category": "Fragrance News",
-      "author": "Sena Toprak",
-      "published": 1794943804
-    },
-    {
-      "title": "Mocha Absolu by Parfums Dusita: The Feeling of Coming Home",
-      "link": "https://www.fragrantica.com/news/Mocha-Absolu-by-Parfums-Dusita-The-Feeling-of-Coming-Home-26635.html",
-      "description": "A fragile miracle, a little magic made by human hands.",
-      "category": "Fragrance Reviews",
-      "author": "Elena Prokofeva",
-      "published": 1794935732
-    },
-    {
-      "title": "Granado's Vintage Extrato Line: Boemia, Époque Tropical, and Rosa Sublime",
-      "link": "https://www.fragrantica.com/news/Granado-s-Vintage-Extrato-Line-Boemia-Epoque-Tropical-and-Rosa-Sublime-26634.html",
-      "description": "A personal and subjective review of Granado's new Extraits de Parfum.",
-      "category": "Fragrance Reviews",
-      "author": "Jernê Knowles",
-      "published": 1794933004
-    },
-    {
-      "title": "Filigrane: The New Fragrance by Notes de Bas de Paje × Tant d’Avenir",
-      "link": "https://www.fragrantica.com/news/Filigrane-The-New-Fragrance-by-Notes-de-Bas-de-Paje-Tant-d-Avenir-26633.html",
-      "description": "A new Extrait de Parfum by Notes de Bas de Paje and a jewel by Quentin Pontonnier.",
-      "category": "Fragrance News",
-      "author": "Rouu Abd El-Latif",
-      "published": 1794925624
     }
   ],
   "perfumes": [
+    {
+      "title": "Incarna parfums — Emperor",
+      "link": "https://www.fragrantica.com/perfume/Incarna-parfums/Emperor-149010.html",
+      "description": "New perfume listing: Emperor by Incarna parfums.",
+      "category": "New Perfumes",
+      "author": "Incarna parfums",
+      "published": 1795984358
+    },
+    {
+      "title": "Incarna parfums — Lunar Cassis",
+      "link": "https://www.fragrantica.com/perfume/Incarna-parfums/Lunar-Cassis-149009.html",
+      "description": "New perfume listing: Lunar Cassis by Incarna parfums.",
+      "category": "New Perfumes",
+      "author": "Incarna parfums",
+      "published": 1795984358
+    },
+    {
+      "title": "Xerjoff — Ubelia",
+      "link": "https://www.fragrantica.com/perfume/Xerjoff/Ubelia-149008.html",
+      "description": "New perfume listing: Ubelia by Xerjoff.",
+      "category": "New Perfumes",
+      "author": "Xerjoff",
+      "published": 1795984358
+    },
+    {
+      "title": "Ophie — Glow Of Sol",
+      "link": "https://www.fragrantica.com/perfume/Ophie/Glow-Of-Sol-149007.html",
+      "description": "New perfume listing: Glow Of Sol by Ophie.",
+      "category": "New Perfumes",
+      "author": "Ophie",
+      "published": 1795984358
+    },
+    {
+      "title": "Ophie — Echo Of Water",
+      "link": "https://www.fragrantica.com/perfume/Ophie/Echo-Of-Water-149006.html",
+      "description": "New perfume listing: Echo Of Water by Ophie.",
+      "category": "New Perfumes",
+      "author": "Ophie",
+      "published": 1795984358
+    },
+    {
+      "title": "Ophie — Whisper of Air",
+      "link": "https://www.fragrantica.com/perfume/Ophie/Whisper-of-Air-149005.html",
+      "description": "New perfume listing: Whisper of Air by Ophie.",
+      "category": "New Perfumes",
+      "author": "Ophie",
+      "published": 1795984358
+    },
+    {
+      "title": "Ophie — Veil Of Earth",
+      "link": "https://www.fragrantica.com/perfume/Ophie/Veil-Of-Earth-149004.html",
+      "description": "New perfume listing: Veil Of Earth by Ophie.",
+      "category": "New Perfumes",
+      "author": "Ophie",
+      "published": 1795984358
+    },
+    {
+      "title": "Ophie — Ophie's",
+      "link": "https://www.fragrantica.com/perfume/Ophie/Ophie-s-149003.html",
+      "description": "New perfume listing: Ophie's by Ophie.",
+      "category": "New Perfumes",
+      "author": "Ophie",
+      "published": 1795984358
+    },
+    {
+      "title": "L'Aromatica Perfume — Mirasol",
+      "link": "https://www.fragrantica.com/perfume/L-Aromatica-Perfume/Mirasol-149002.html",
+      "description": "New perfume listing: Mirasol by L'Aromatica Perfume.",
+      "category": "New Perfumes",
+      "author": "L'Aromatica Perfume",
+      "published": 1795984358
+    },
+    {
+      "title": "Dar Al-Misk — Valenza",
+      "link": "https://www.fragrantica.com/perfume/Dar-Al-Misk/Valenza-149001.html",
+      "description": "New perfume listing: Valenza by Dar Al-Misk.",
+      "category": "New Perfumes",
+      "author": "Dar Al-Misk",
+      "published": 1795984358
+    },
+    {
+      "title": "Dar Al-Misk — Eskandar Le Parfum",
+      "link": "https://www.fragrantica.com/perfume/Dar-Al-Misk/Eskandar-Le-Parfum-149000.html",
+      "description": "New perfume listing: Eskandar Le Parfum by Dar Al-Misk.",
+      "category": "New Perfumes",
+      "author": "Dar Al-Misk",
+      "published": 1795984358
+    },
+    {
+      "title": "Dar Al-Misk — Perfect Girl Splash",
+      "link": "https://www.fragrantica.com/perfume/Dar-Al-Misk/Perfect-Girl-Splash-148998.html",
+      "description": "New perfume listing: Perfect Girl Splash by Dar Al-Misk.",
+      "category": "New Perfumes",
+      "author": "Dar Al-Misk",
+      "published": 1795984358
+    },
+    {
+      "title": "Dar Al-Misk — Tala",
+      "link": "https://www.fragrantica.com/perfume/Dar-Al-Misk/Tala-148997.html",
+      "description": "New perfume listing: Tala by Dar Al-Misk.",
+      "category": "New Perfumes",
+      "author": "Dar Al-Misk",
+      "published": 1795984358
+    },
+    {
+      "title": "Dar Al-Misk — All In Me Go Her",
+      "link": "https://www.fragrantica.com/perfume/Dar-Al-Misk/All-In-Me-Go-Her-148996.html",
+      "description": "New perfume listing: All In Me Go Her by Dar Al-Misk.",
+      "category": "New Perfumes",
+      "author": "Dar Al-Misk",
+      "published": 1795984358
+    },
+    {
+      "title": "Dar Al-Misk — YES",
+      "link": "https://www.fragrantica.com/perfume/Dar-Al-Misk/YES-148993.html",
+      "description": "New perfume listing: YES by Dar Al-Misk.",
+      "category": "New Perfumes",
+      "author": "Dar Al-Misk",
+      "published": 1795984358
+    },
+    {
+      "title": "Aromology — Mysore",
+      "link": "https://www.fragrantica.com/perfume/Aromology/Mysore-148990.html",
+      "description": "New perfume listing: Mysore by Aromology.",
+      "category": "New Perfumes",
+      "author": "Aromology",
+      "published": 1795984358
+    },
+    {
+      "title": "Aromology — Serrata",
+      "link": "https://www.fragrantica.com/perfume/Aromology/Serrata-148986.html",
+      "description": "New perfume listing: Serrata by Aromology.",
+      "category": "New Perfumes",
+      "author": "Aromology",
+      "published": 1795984358
+    },
+    {
+      "title": "Aromology — Yuzu",
+      "link": "https://www.fragrantica.com/perfume/Aromology/Yuzu-148985.html",
+      "description": "New perfume listing: Yuzu by Aromology.",
+      "category": "New Perfumes",
+      "author": "Aromology",
+      "published": 1795984358
+    },
+    {
+      "title": "Dar Al-Misk — Inviteus",
+      "link": "https://www.fragrantica.com/perfume/Dar-Al-Misk/Inviteus-148999.html",
+      "description": "New perfume listing: Inviteus by Dar Al-Misk.",
+      "category": "New Perfumes",
+      "author": "Dar Al-Misk",
+      "published": 1795984358
+    },
+    {
+      "title": "Dar Al-Misk — Treasure in the Night Rose",
+      "link": "https://www.fragrantica.com/perfume/Dar-Al-Misk/Treasure-in-the-Night-Rose-148995.html",
+      "description": "New perfume listing: Treasure in the Night Rose by Dar Al-Misk.",
+      "category": "New Perfumes",
+      "author": "Dar Al-Misk",
+      "published": 1795984358
+    },
+    {
+      "title": "Dar Al-Misk — Rose Vanline",
+      "link": "https://www.fragrantica.com/perfume/Dar-Al-Misk/Rose-Vanline-148994.html",
+      "description": "New perfume listing: Rose Vanline by Dar Al-Misk.",
+      "category": "New Perfumes",
+      "author": "Dar Al-Misk",
+      "published": 1795984358
+    },
+    {
+      "title": "Aromology — Laos",
+      "link": "https://www.fragrantica.com/perfume/Aromology/Laos-148991.html",
+      "description": "New perfume listing: Laos by Aromology.",
+      "category": "New Perfumes",
+      "author": "Aromology",
+      "published": 1795984358
+    },
+    {
+      "title": "Aromology — Royal Brunei",
+      "link": "https://www.fragrantica.com/perfume/Aromology/Royal-Brunei-148989.html",
+      "description": "New perfume listing: Royal Brunei by Aromology.",
+      "category": "New Perfumes",
+      "author": "Aromology",
+      "published": 1795984358
+    },
+    {
+      "title": "Aromology — Bormi II",
+      "link": "https://www.fragrantica.com/perfume/Aromology/Bormi-II-148988.html",
+      "description": "New perfume listing: Bormi II by Aromology.",
+      "category": "New Perfumes",
+      "author": "Aromology",
+      "published": 1795984358
+    },
+    {
+      "title": "Aromology — Kalakassi",
+      "link": "https://www.fragrantica.com/perfume/Aromology/Kalakassi-148987.html",
+      "description": "New perfume listing: Kalakassi by Aromology.",
+      "category": "New Perfumes",
+      "author": "Aromology",
+      "published": 1795984358
+    },
+    {
+      "title": "Patio De Los Perfumes — A.C",
+      "link": "https://www.fragrantica.com/perfume/Patio-De-Los-Perfumes/A-C-148890.html",
+      "description": "New perfume listing: A.C by Patio De Los Perfumes.",
+      "category": "New Perfumes",
+      "author": "Patio De Los Perfumes",
+      "published": 1795984358
+    },
+    {
+      "title": "Patio De Los Perfumes — Rose Hespéride",
+      "link": "https://www.fragrantica.com/perfume/Patio-De-Los-Perfumes/Rose-Hesperide-148889.html",
+      "description": "New perfume listing: Rose Hespéride by Patio De Los Perfumes.",
+      "category": "New Perfumes",
+      "author": "Patio De Los Perfumes",
+      "published": 1795984358
+    },
     {
       "title": "Hajri — Cedron",
       "link": "https://www.fragrantica.com/perfume/Hajri/Cedron-148984.html",
@@ -1384,222 +1600,6 @@
       "description": "New perfume listing: Venus by KaBEAUTY.",
       "category": "New Perfumes",
       "author": "KaBEAUTY",
-      "published": 1795814298
-    },
-    {
-      "title": "Theodoros Kalotinis — Sugar Cloud",
-      "link": "https://www.fragrantica.com/perfume/Theodoros-Kalotinis/Sugar-Cloud-148922.html",
-      "description": "New perfume listing: Sugar Cloud by Theodoros Kalotinis.",
-      "category": "New Perfumes",
-      "author": "Theodoros Kalotinis",
-      "published": 1795814298
-    },
-    {
-      "title": "Olmas — Sahara Gold",
-      "link": "https://www.fragrantica.com/perfume/Olmas/Sahara-Gold-148921.html",
-      "description": "New perfume listing: Sahara Gold by Olmas.",
-      "category": "New Perfumes",
-      "author": "Olmas",
-      "published": 1795814298
-    },
-    {
-      "title": "Olmas — Safi",
-      "link": "https://www.fragrantica.com/perfume/Olmas/Safi-148920.html",
-      "description": "New perfume listing: Safi by Olmas.",
-      "category": "New Perfumes",
-      "author": "Olmas",
-      "published": 1795814298
-    },
-    {
-      "title": "Olmas — Noor",
-      "link": "https://www.fragrantica.com/perfume/Olmas/Noor-148919.html",
-      "description": "New perfume listing: Noor by Olmas.",
-      "category": "New Perfumes",
-      "author": "Olmas",
-      "published": 1795814298
-    },
-    {
-      "title": "Olmas — Mira",
-      "link": "https://www.fragrantica.com/perfume/Olmas/Mira-148918.html",
-      "description": "New perfume listing: Mira by Olmas.",
-      "category": "New Perfumes",
-      "author": "Olmas",
-      "published": 1795814298
-    },
-    {
-      "title": "Olmas — Arabian Rose",
-      "link": "https://www.fragrantica.com/perfume/Olmas/Arabian-Rose-148917.html",
-      "description": "New perfume listing: Arabian Rose by Olmas.",
-      "category": "New Perfumes",
-      "author": "Olmas",
-      "published": 1795814298
-    },
-    {
-      "title": "Olmas — Amar Al-Lail",
-      "link": "https://www.fragrantica.com/perfume/Olmas/Amar-Al-Lail-148916.html",
-      "description": "New perfume listing: Amar Al-Lail by Olmas.",
-      "category": "New Perfumes",
-      "author": "Olmas",
-      "published": 1795814298
-    },
-    {
-      "title": "Olmas — Al-Wahda",
-      "link": "https://www.fragrantica.com/perfume/Olmas/Al-Wahda-148915.html",
-      "description": "New perfume listing: Al-Wahda by Olmas.",
-      "category": "New Perfumes",
-      "author": "Olmas",
-      "published": 1795814298
-    },
-    {
-      "title": "Shamal Scent — Löyly",
-      "link": "https://www.fragrantica.com/perfume/Shamal-Scent/Loeyly-148914.html",
-      "description": "New perfume listing: Löyly by Shamal Scent.",
-      "category": "New Perfumes",
-      "author": "Shamal Scent",
-      "published": 1795814298
-    },
-    {
-      "title": "Strangers Parfumerie — Diet Purple",
-      "link": "https://www.fragrantica.com/perfume/Strangers-Parfumerie/Diet-Purple-148913.html",
-      "description": "New perfume listing: Diet Purple by Strangers Parfumerie.",
-      "category": "New Perfumes",
-      "author": "Strangers Parfumerie",
-      "published": 1795814298
-    },
-    {
-      "title": "Patio De Los Perfumes — Cèdre d'Orange",
-      "link": "https://www.fragrantica.com/perfume/Patio-De-Los-Perfumes/Cedre-d-Orange-148911.html",
-      "description": "New perfume listing: Cèdre d'Orange by Patio De Los Perfumes.",
-      "category": "New Perfumes",
-      "author": "Patio De Los Perfumes",
-      "published": 1795814298
-    },
-    {
-      "title": "Patio De Los Perfumes — Noche Cuero",
-      "link": "https://www.fragrantica.com/perfume/Patio-De-Los-Perfumes/Noche-Cuero-148910.html",
-      "description": "New perfume listing: Noche Cuero by Patio De Los Perfumes.",
-      "category": "New Perfumes",
-      "author": "Patio De Los Perfumes",
-      "published": 1795814298
-    },
-    {
-      "title": "Patio De Los Perfumes — Noche Zambra",
-      "link": "https://www.fragrantica.com/perfume/Patio-De-Los-Perfumes/Noche-Zambra-148909.html",
-      "description": "New perfume listing: Noche Zambra by Patio De Los Perfumes.",
-      "category": "New Perfumes",
-      "author": "Patio De Los Perfumes",
-      "published": 1795814298
-    },
-    {
-      "title": "Patio De Los Perfumes — Celle qui Eclaire le Monde",
-      "link": "https://www.fragrantica.com/perfume/Patio-De-Los-Perfumes/Celle-qui-Eclaire-le-Monde-148908.html",
-      "description": "New perfume listing: Celle qui Eclaire le Monde by Patio De Los Perfumes.",
-      "category": "New Perfumes",
-      "author": "Patio De Los Perfumes",
-      "published": 1795814298
-    },
-    {
-      "title": "Patio De Los Perfumes — Mediodía en Sombra",
-      "link": "https://www.fragrantica.com/perfume/Patio-De-Los-Perfumes/Mediodia-en-Sombra-148907.html",
-      "description": "New perfume listing: Mediodía en Sombra by Patio De Los Perfumes.",
-      "category": "New Perfumes",
-      "author": "Patio De Los Perfumes",
-      "published": 1795814298
-    },
-    {
-      "title": "CHEIZZOS — Inevitabile",
-      "link": "https://www.fragrantica.com/perfume/CHEIZZOS/Inevitabile-148912.html",
-      "description": "New perfume listing: Inevitabile by CHEIZZOS.",
-      "category": "New Perfumes",
-      "author": "CHEIZZOS",
-      "published": 1795814298
-    },
-    {
-      "title": "Patio De Los Perfumes — Femme en Soie",
-      "link": "https://www.fragrantica.com/perfume/Patio-De-Los-Perfumes/Femme-en-Soie-148903.html",
-      "description": "New perfume listing: Femme en Soie by Patio De Los Perfumes.",
-      "category": "New Perfumes",
-      "author": "Patio De Los Perfumes",
-      "published": 1795814298
-    },
-    {
-      "title": "Patio De Los Perfumes — Eau Vive de Gentiane",
-      "link": "https://www.fragrantica.com/perfume/Patio-De-Los-Perfumes/Eau-Vive-de-Gentiane-148902.html",
-      "description": "New perfume listing: Eau Vive de Gentiane by Patio De Los Perfumes.",
-      "category": "New Perfumes",
-      "author": "Patio De Los Perfumes",
-      "published": 1795814298
-    },
-    {
-      "title": "Patio De Los Perfumes — Chair de Patchouli",
-      "link": "https://www.fragrantica.com/perfume/Patio-De-Los-Perfumes/Chair-de-Patchouli-148900.html",
-      "description": "New perfume listing: Chair de Patchouli by Patio De Los Perfumes.",
-      "category": "New Perfumes",
-      "author": "Patio De Los Perfumes",
-      "published": 1795814298
-    },
-    {
-      "title": "Patio De Los Perfumes — Encensé Oud",
-      "link": "https://www.fragrantica.com/perfume/Patio-De-Los-Perfumes/Encense-Oud-148899.html",
-      "description": "New perfume listing: Encensé Oud by Patio De Los Perfumes.",
-      "category": "New Perfumes",
-      "author": "Patio De Los Perfumes",
-      "published": 1795814298
-    },
-    {
-      "title": "Patio De Los Perfumes — Encensé Rose",
-      "link": "https://www.fragrantica.com/perfume/Patio-De-Los-Perfumes/Encense-Rose-148898.html",
-      "description": "New perfume listing: Encensé Rose by Patio De Los Perfumes.",
-      "category": "New Perfumes",
-      "author": "Patio De Los Perfumes",
-      "published": 1795814298
-    },
-    {
-      "title": "Patio De Los Perfumes — Encensé Luban",
-      "link": "https://www.fragrantica.com/perfume/Patio-De-Los-Perfumes/Encense-Luban-148896.html",
-      "description": "New perfume listing: Encensé Luban by Patio De Los Perfumes.",
-      "category": "New Perfumes",
-      "author": "Patio De Los Perfumes",
-      "published": 1795814298
-    },
-    {
-      "title": "Patio De Los Perfumes — Encensé Lavande",
-      "link": "https://www.fragrantica.com/perfume/Patio-De-Los-Perfumes/Encense-Lavande-148895.html",
-      "description": "New perfume listing: Encensé Lavande by Patio De Los Perfumes.",
-      "category": "New Perfumes",
-      "author": "Patio De Los Perfumes",
-      "published": 1795814298
-    },
-    {
-      "title": "Patio De Los Perfumes — Encensé Lavande",
-      "link": "https://www.fragrantica.com/perfume/Patio-De-Los-Perfumes/Encense-Lavande-148894.html",
-      "description": "New perfume listing: Encensé Lavande by Patio De Los Perfumes.",
-      "category": "New Perfumes",
-      "author": "Patio De Los Perfumes",
-      "published": 1795814298
-    },
-    {
-      "title": "Patio De Los Perfumes — Encensé Ambre",
-      "link": "https://www.fragrantica.com/perfume/Patio-De-Los-Perfumes/Encense-Ambre-148893.html",
-      "description": "New perfume listing: Encensé Ambre by Patio De Los Perfumes.",
-      "category": "New Perfumes",
-      "author": "Patio De Los Perfumes",
-      "published": 1795814298
-    },
-    {
-      "title": "Patio De Los Perfumes — Oudstock",
-      "link": "https://www.fragrantica.com/perfume/Patio-De-Los-Perfumes/Oudstock-148892.html",
-      "description": "New perfume listing: Oudstock by Patio De Los Perfumes.",
-      "category": "New Perfumes",
-      "author": "Patio De Los Perfumes",
-      "published": 1795814298
-    },
-    {
-      "title": "Patio De Los Perfumes — Ámbar Gris",
-      "link": "https://www.fragrantica.com/perfume/Patio-De-Los-Perfumes/Ambar-Gris-148891.html",
-      "description": "New perfume listing: Ámbar Gris by Patio De Los Perfumes.",
-      "category": "New Perfumes",
-      "author": "Patio De Los Perfumes",
       "published": 1795814298
     }
   ]
