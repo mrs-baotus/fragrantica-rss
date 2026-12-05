@@ -1,6 +1,46 @@
 {
   "news": [
     {
+      "title": "10th Annual Fragrantica Awards 2026: Commentary",
+      "link": "https://www.fragrantica.com/news/10th-Annual-Fragrantica-Awards-2026-Commentary-26782.html",
+      "description": "Discuss the 2026 perfume categories and weigh in on the readers' choices!",
+      "category": "Fragrantica",
+      "author": "Elena Knezevic",
+      "published": 1796456154
+    },
+    {
+      "title": "Fragrance Myth Busting: The Truth Behind Scent",
+      "link": "https://www.fragrantica.com/news/Fragrance-Myth-Busting-The-Truth-Behind-Scent-26781.html",
+      "description": "A deep discussion with David from TOSKOVAT during a workshop exploring common myths in perfumery. From longevity and projection to over-spraying...",
+      "category": "Art Books Events",
+      "author": "Iulia Halatz",
+      "published": 1796449503
+    },
+    {
+      "title": "Mouillette d’Argent Celebrates its X Edition With IRIS as The Star Ingredient",
+      "link": "https://www.fragrantica.com/news/Mouillette-d-Argent-Celebrates-its-X-Edition-With-IRIS-as-The-Star-Ingredient-26780.html",
+      "description": "Call for the 10th International Perfumery Contest: registration is now open until February 15, 2027.",
+      "category": "Art Books Events",
+      "author": "Dariia Fessalonika",
+      "published": 1796440623
+    },
+    {
+      "title": "Clones and the Market: When Copying Comes at a Cost",
+      "link": "https://www.fragrantica.com/news/Clones-and-the-Market-When-Copying-Comes-at-a-Cost-26779.html",
+      "description": "The fragrance industry's biggest secret is rather mundane: both the original and the copy are essentially made by the same person, on the same salary. Not a shred of romance in it.",
+      "category": "Video",
+      "author": "Columns",
+      "published": 1796429343
+    },
+    {
+      "title": "Polaris: The List of Exhibitors and a Few Thoughts on the Event",
+      "link": "https://www.fragrantica.com/news/Polaris-The-List-of-Exhibitors-and-a-Few-Thoughts-on-the-Event-26778.html",
+      "description": "Polaris Olfactive Week has just wrapped up. The Fragrantica team came to some conclusions.",
+      "category": "Art Books Events",
+      "author": "Svetlana Lozovaya",
+      "published": 1796421015
+    },
+    {
       "title": "Burberry Her Wisteria",
       "link": "https://www.fragrantica.com/news/Burberry-Her-Wisteria-26777.html",
       "description": "Burberry expands its Burberry Her fragrance collection with Burberry Her Wisteria Eau de Parfum, a new interpretation of the original fragrance introduced in 2018.",
@@ -759,49 +799,113 @@
       "category": "Niche Perfumery",
       "author": "Lucia Remigi",
       "published": 1795405202
-    },
-    {
-      "title": "CANDIER&Gabi Vol 1. Pink Air Eau de Parfum",
-      "link": "https://www.fragrantica.com/news/CANDIER-Gabi-Vol-1-Pink-Air-Eau-de-Parfum-26682.html",
-      "description": "The scent of getting ready.",
-      "category": "New Fragrances",
-      "author": "Rouu Abd El-Latif",
-      "published": 1795389183
-    },
-    {
-      "title": "Tender Is the Night: Nightingale Nocturne by Zhiwuzhi",
-      "link": "https://www.fragrantica.com/news/Tender-Is-the-Night-Nightingale-Nocturne-by-Zhiwuzhi-26681.html",
-      "description": "Following Keats into the darkness, we try to recognize flowers by their scent.",
-      "category": "Columns",
-      "author": "Igor Masyukov",
-      "published": 1795378204
-    },
-    {
-      "title": "Sacred Agarwood: The Origins of Japan’s Incense Culture",
-      "link": "https://www.fragrantica.com/news/Sacred-Agarwood-The-Origins-of-Japan-s-Incense-Culture-26680.html",
-      "description": "What does 1,200-year-old oud smell like? What incense should you burn to atone for all your sins? And why might fragrant breath be worth more than the favor of a king?",
-      "category": "Columns",
-      "author": "Andrei Lensky",
-      "published": 1795360982
-    },
-    {
-      "title": "Joal Coquillete: Gianduja and a Touch of Tiramisu",
-      "link": "https://www.fragrantica.com/news/Joal-Coquillete-Gianduja-and-a-Touch-of-Tiramisu-26679.html",
-      "description": "The airiest of all chocolate fragrances.",
-      "category": "Fragrance Reviews",
-      "author": "Elena Prokofeva",
-      "published": 1795356543
-    },
-    {
-      "title": "Perfumed Horoscope: November 23 - November 29",
-      "link": "https://www.fragrantica.com/news/Perfumed-Horoscope-November-23-November-29-26678.html",
-      "description": "If something serious doesn't steal the news this week around Tuesday's full moon it will be a surprise.",
-      "category": "Fragrant Horoscope",
-      "author": "Zoran Cerar",
-      "published": 1795352762
     }
   ],
   "perfumes": [
+    {
+      "title": "Zaharoff — THEŌSIS",
+      "link": "https://www.fragrantica.com/perfume/Zaharoff/THEOSIS-149358.html",
+      "description": "New perfume listing: THEŌSIS by Zaharoff.",
+      "category": "New Perfumes",
+      "author": "Zaharoff",
+      "published": 1796456897
+    },
+    {
+      "title": "Oudh Al Anfar — Leather Oud",
+      "link": "https://www.fragrantica.com/perfume/Oudh-Al-Anfar/Leather-Oud-149357.html",
+      "description": "New perfume listing: Leather Oud by Oudh Al Anfar.",
+      "category": "New Perfumes",
+      "author": "Oudh Al Anfar",
+      "published": 1796456897
+    },
+    {
+      "title": "Bujairami — Roots",
+      "link": "https://www.fragrantica.com/perfume/Bujairami/Roots-149356.html",
+      "description": "New perfume listing: Roots by Bujairami.",
+      "category": "New Perfumes",
+      "author": "Bujairami",
+      "published": 1796456897
+    },
+    {
+      "title": "Sous Le Parasol — Tabac Velours",
+      "link": "https://www.fragrantica.com/perfume/Sous-Le-Parasol/Tabac-Velours-149355.html",
+      "description": "New perfume listing: Tabac Velours by Sous Le Parasol.",
+      "category": "New Perfumes",
+      "author": "Sous Le Parasol",
+      "published": 1796456897
+    },
+    {
+      "title": "Sous Le Parasol — Safran Rutilus",
+      "link": "https://www.fragrantica.com/perfume/Sous-Le-Parasol/Safran-Rutilus-149354.html",
+      "description": "New perfume listing: Safran Rutilus by Sous Le Parasol.",
+      "category": "New Perfumes",
+      "author": "Sous Le Parasol",
+      "published": 1796456897
+    },
+    {
+      "title": "Sous Le Parasol — Tilleul de Mai",
+      "link": "https://www.fragrantica.com/perfume/Sous-Le-Parasol/Tilleul-de-Mai-149353.html",
+      "description": "New perfume listing: Tilleul de Mai by Sous Le Parasol.",
+      "category": "New Perfumes",
+      "author": "Sous Le Parasol",
+      "published": 1796456897
+    },
+    {
+      "title": "Maison POLONI — GUA 6 YIN",
+      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-6-YIN-149352.html",
+      "description": "New perfume listing: GUA 6 YIN by Maison POLONI.",
+      "category": "New Perfumes",
+      "author": "Maison POLONI",
+      "published": 1796456897
+    },
+    {
+      "title": "Maison POLONI — GUA 4 YANG",
+      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-4-YANG-149351.html",
+      "description": "New perfume listing: GUA 4 YANG by Maison POLONI.",
+      "category": "New Perfumes",
+      "author": "Maison POLONI",
+      "published": 1796456897
+    },
+    {
+      "title": "Maison POLONI — GUA 4 YIN",
+      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-4-YIN-149350.html",
+      "description": "New perfume listing: GUA 4 YIN by Maison POLONI.",
+      "category": "New Perfumes",
+      "author": "Maison POLONI",
+      "published": 1796456897
+    },
+    {
+      "title": "Maison POLONI — GUA 3 YANG",
+      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-3-YANG-149349.html",
+      "description": "New perfume listing: GUA 3 YANG by Maison POLONI.",
+      "category": "New Perfumes",
+      "author": "Maison POLONI",
+      "published": 1796456897
+    },
+    {
+      "title": "Maison POLONI — GUA 3 YIN",
+      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-3-YIN-149348.html",
+      "description": "New perfume listing: GUA 3 YIN by Maison POLONI.",
+      "category": "New Perfumes",
+      "author": "Maison POLONI",
+      "published": 1796456897
+    },
+    {
+      "title": "Maison POLONI — GUA 2 YANG",
+      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-2-YANG-149347.html",
+      "description": "New perfume listing: GUA 2 YANG by Maison POLONI.",
+      "category": "New Perfumes",
+      "author": "Maison POLONI",
+      "published": 1796456897
+    },
+    {
+      "title": "Maison POLONI — GUA 2 YIN",
+      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-2-YIN-149346.html",
+      "description": "New perfume listing: GUA 2 YIN by Maison POLONI.",
+      "category": "New Perfumes",
+      "author": "Maison POLONI",
+      "published": 1796456897
+    },
     {
       "title": "O Boticário — Hadiya Hair Mist",
       "link": "https://www.fragrantica.com/perfume/O-Boticario/Hadiya-Hair-Mist-149343.html",
@@ -1497,110 +1601,6 @@
       "category": "New Perfumes",
       "author": "Mansourique",
       "published": 1796370997
-    },
-    {
-      "title": "Mansourique — Nuit Céleste",
-      "link": "https://www.fragrantica.com/perfume/Mansourique/Nuit-Celeste-149246.html",
-      "description": "New perfume listing: Nuit Céleste by Mansourique.",
-      "category": "New Perfumes",
-      "author": "Mansourique",
-      "published": 1796370997
-    },
-    {
-      "title": "Mansourique — Velvet Allure",
-      "link": "https://www.fragrantica.com/perfume/Mansourique/Velvet-Allure-149245.html",
-      "description": "New perfume listing: Velvet Allure by Mansourique.",
-      "category": "New Perfumes",
-      "author": "Mansourique",
-      "published": 1796370997
-    },
-    {
-      "title": "Mansourique — Vanilla Whirl",
-      "link": "https://www.fragrantica.com/perfume/Mansourique/Vanilla-Whirl-149244.html",
-      "description": "New perfume listing: Vanilla Whirl by Mansourique.",
-      "category": "New Perfumes",
-      "author": "Mansourique",
-      "published": 1796370997
-    },
-    {
-      "title": "Mansourique — Luxe Oud",
-      "link": "https://www.fragrantica.com/perfume/Mansourique/Luxe-Oud-149243.html",
-      "description": "New perfume listing: Luxe Oud by Mansourique.",
-      "category": "New Perfumes",
-      "author": "Mansourique",
-      "published": 1796370997
-    },
-    {
-      "title": "The Fragrance Kitchen — The Road",
-      "link": "https://www.fragrantica.com/perfume/The-Fragrance-Kitchen/The-Road-149239.html",
-      "description": "New perfume listing: The Road by The Fragrance Kitchen.",
-      "category": "New Perfumes",
-      "author": "The Fragrance Kitchen",
-      "published": 1796370997
-    },
-    {
-      "title": "The Fragrance Kitchen — The Imagination",
-      "link": "https://www.fragrantica.com/perfume/The-Fragrance-Kitchen/The-Imagination-149238.html",
-      "description": "New perfume listing: The Imagination by The Fragrance Kitchen.",
-      "category": "New Perfumes",
-      "author": "The Fragrance Kitchen",
-      "published": 1796370997
-    },
-    {
-      "title": "The Fragrance Kitchen — The Absolute",
-      "link": "https://www.fragrantica.com/perfume/The-Fragrance-Kitchen/The-Absolute-149237.html",
-      "description": "New perfume listing: The Absolute by The Fragrance Kitchen.",
-      "category": "New Perfumes",
-      "author": "The Fragrance Kitchen",
-      "published": 1796370997
-    },
-    {
-      "title": "The Fragrance Kitchen — Self Portrait",
-      "link": "https://www.fragrantica.com/perfume/The-Fragrance-Kitchen/Self-Portrait-149235.html",
-      "description": "New perfume listing: Self Portrait by The Fragrance Kitchen.",
-      "category": "New Perfumes",
-      "author": "The Fragrance Kitchen",
-      "published": 1796370997
-    },
-    {
-      "title": "The Fragrance Kitchen — After Silence",
-      "link": "https://www.fragrantica.com/perfume/The-Fragrance-Kitchen/After-Silence-149230.html",
-      "description": "New perfume listing: After Silence by The Fragrance Kitchen.",
-      "category": "New Perfumes",
-      "author": "The Fragrance Kitchen",
-      "published": 1796370997
-    },
-    {
-      "title": "Charles Rankin — Talisman Extrait de Parfum",
-      "link": "https://www.fragrantica.com/perfume/Charles-Rankin/Talisman-Extrait-de-Parfum-149228.html",
-      "description": "New perfume listing: Talisman Extrait de Parfum by Charles Rankin.",
-      "category": "New Perfumes",
-      "author": "Charles Rankin",
-      "published": 1796282644
-    },
-    {
-      "title": "Charles Rankin — Golden Star Extrait de Parfum",
-      "link": "https://www.fragrantica.com/perfume/Charles-Rankin/Golden-Star-Extrait-de-Parfum-149227.html",
-      "description": "New perfume listing: Golden Star Extrait de Parfum by Charles Rankin.",
-      "category": "New Perfumes",
-      "author": "Charles Rankin",
-      "published": 1796282644
-    },
-    {
-      "title": "Charles Rankin — Midnight City Extrait de Parfum",
-      "link": "https://www.fragrantica.com/perfume/Charles-Rankin/Midnight-City-Extrait-de-Parfum-149226.html",
-      "description": "New perfume listing: Midnight City Extrait de Parfum by Charles Rankin.",
-      "category": "New Perfumes",
-      "author": "Charles Rankin",
-      "published": 1796282644
-    },
-    {
-      "title": "Charles Rankin — Paradise Extrait de Parfum",
-      "link": "https://www.fragrantica.com/perfume/Charles-Rankin/Paradise-Extrait-de-Parfum-149225.html",
-      "description": "New perfume listing: Paradise Extrait de Parfum by Charles Rankin.",
-      "category": "New Perfumes",
-      "author": "Charles Rankin",
-      "published": 1796282644
     }
   ]
 }
