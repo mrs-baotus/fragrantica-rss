@@ -1,6 +1,38 @@
 {
   "news": [
     {
+      "title": "Lead X Vincent Ricord & Bertrand Duchaufour by CZAR: A Favourite in Kuwait",
+      "link": "https://www.fragrantica.com/news/Lead-X-Vincent-Ricord-Bertrand-Duchaufour-by-CZAR-A-Favourite-in-Kuwait-26786.html",
+      "description": "Sergey tried Kuwait's favorite fragrance of 2026 and found it great.",
+      "category": "Fragrance Reviews",
+      "author": "Sergey Borisov",
+      "published": 1796494862
+    },
+    {
+      "title": "Astroberry De Gabor: Strawberries in Space",
+      "link": "https://www.fragrantica.com/news/Astroberry-De-Gabor-Strawberries-in-Space-26785.html",
+      "description": "The Strawberry Nebula and strawberries on Earth are about the same age?",
+      "category": "New Fragrances",
+      "author": "Sergey Borisov",
+      "published": 1796485742
+    },
+    {
+      "title": "Purple Rice Toouch: A Vietnamese Take On Gourmand Perfumes",
+      "link": "https://www.fragrantica.com/news/Purple-Rice-Toouch-A-Vietnamese-Take-On-Gourmand-Perfumes-26784.html",
+      "description": "Deep-fried rice, coconut milk, flowers and musk",
+      "category": "Fragrance Reviews",
+      "author": "Sergey Borisov",
+      "published": 1796477463
+    },
+    {
+      "title": "Corn Porn by BORNTOSTANDOUT: Juicy Sweetcorn & Honey Incense",
+      "link": "https://www.fragrantica.com/news/Corn-Porn-by-BORNTOSTANDOUT-Juicy-Sweetcorn-Honey-Incense-26783.html",
+      "description": "Wow! A triumph of synthetics.",
+      "category": "Fragrance Reviews",
+      "author": "Eddie Bulliqi",
+      "published": 1796466963
+    },
+    {
       "title": "10th Annual Fragrantica Awards 2026: Commentary",
       "link": "https://www.fragrantica.com/news/10th-Annual-Fragrantica-Awards-2026-Commentary-26782.html",
       "description": "Discuss the 2026 perfume categories and weigh in on the readers' choices!",
@@ -767,41 +799,121 @@
       "category": "Fragrance Reviews",
       "author": "Sergey Borisov",
       "published": 1795449047
-    },
-    {
-      "title": "Krasnaya Moskva: A New Era",
-      "link": "https://www.fragrantica.com/news/Krasnaya-Moskva-A-New-Era-26686.html",
-      "description": "How did Krasnaya Moskva (Red Moscow) enter the new century? Viktoria Vlasova explores the popularity and various modern versions of Krasnaya Moskva.",
-      "category": "Vintage Fragrances",
-      "author": "Viktoria Vlasova",
-      "published": 1795442223
-    },
-    {
-      "title": "Bu Zhi Chun 不知春 Black Paw: Tea in the Chinese Style",
-      "link": "https://www.fragrantica.com/news/Bu-Zhi-Chun-bu-zhi-chun-Black-Paw-Tea-in-the-Chinese-Style-26685.html",
-      "description": "The brand's most popular fragrance, according to our users' comments.",
-      "category": "Fragrance Reviews",
-      "author": "Sergey Borisov",
-      "published": 1795431423
-    },
-    {
-      "title": "Dior’s Jasmin des Anges Esprit de Parfum: The Future of Luxury Scent",
-      "link": "https://www.fragrantica.com/news/Dior-s-Jasmin-des-Anges-Esprit-de-Parfum-The-Future-of-Luxury-Scent-26684.html",
-      "description": "For now…",
-      "category": "Fragrance Reviews",
-      "author": "Eddie Bulliqi",
-      "published": 1795416003
-    },
-    {
-      "title": "Peccato Medievale, A Homage to Forgotten Fruits by Italian Brand Dedé Arte Profumata",
-      "link": "https://www.fragrantica.com/news/Peccato-Medievale-A-Homage-to-Forgotten-Fruits-by-Italian-Brand-Dede-Arte-Profumata-26683.html",
-      "description": "\"A fragrance that smells of an afternoon of joy, of yellow fruits left in a basket under the warm autumn sun.\"",
-      "category": "Niche Perfumery",
-      "author": "Lucia Remigi",
-      "published": 1795405202
     }
   ],
   "perfumes": [
+    {
+      "title": "Odette Parfum Co — Tarte Tatin",
+      "link": "https://www.fragrantica.com/perfume/Odette-Parfum-Co/Tarte-Tatin-149364.html",
+      "description": "New perfume listing: Tarte Tatin by Odette Parfum Co.",
+      "category": "New Perfumes",
+      "author": "Odette Parfum Co",
+      "published": 1796502633
+    },
+    {
+      "title": "Future Style — Jannat Gold",
+      "link": "https://www.fragrantica.com/perfume/Future-Style/Jannat-Gold-149363.html",
+      "description": "New perfume listing: Jannat Gold by Future Style.",
+      "category": "New Perfumes",
+      "author": "Future Style",
+      "published": 1796502633
+    },
+    {
+      "title": "Future Style — Jannat Khamrah",
+      "link": "https://www.fragrantica.com/perfume/Future-Style/Jannat-Khamrah-149362.html",
+      "description": "New perfume listing: Jannat Khamrah by Future Style.",
+      "category": "New Perfumes",
+      "author": "Future Style",
+      "published": 1796502633
+    },
+    {
+      "title": "Future Style — Jannat Al Mawa",
+      "link": "https://www.fragrantica.com/perfume/Future-Style/Jannat-Al-Mawa-149361.html",
+      "description": "New perfume listing: Jannat Al Mawa by Future Style.",
+      "category": "New Perfumes",
+      "author": "Future Style",
+      "published": 1796502633
+    },
+    {
+      "title": "Future Style — Jannat Al Firdous",
+      "link": "https://www.fragrantica.com/perfume/Future-Style/Jannat-Al-Firdous-149360.html",
+      "description": "New perfume listing: Jannat Al Firdous by Future Style.",
+      "category": "New Perfumes",
+      "author": "Future Style",
+      "published": 1796502633
+    },
+    {
+      "title": "Future Style — Jannat Legend Musk",
+      "link": "https://www.fragrantica.com/perfume/Future-Style/Jannat-Legend-Musk-149359.html",
+      "description": "New perfume listing: Jannat Legend Musk by Future Style.",
+      "category": "New Perfumes",
+      "author": "Future Style",
+      "published": 1796502633
+    },
+    {
+      "title": "Parasol 1936 — Tabac Velours",
+      "link": "https://www.fragrantica.com/perfume/Parasol-1936/Tabac-Velours-149355.html",
+      "description": "New perfume listing: Tabac Velours by Parasol 1936.",
+      "category": "New Perfumes",
+      "author": "Parasol 1936",
+      "published": 1796502633
+    },
+    {
+      "title": "Parasol 1936 — Safran Rutilus",
+      "link": "https://www.fragrantica.com/perfume/Parasol-1936/Safran-Rutilus-149354.html",
+      "description": "New perfume listing: Safran Rutilus by Parasol 1936.",
+      "category": "New Perfumes",
+      "author": "Parasol 1936",
+      "published": 1796502633
+    },
+    {
+      "title": "Parasol 1936 — Tilleul de Mai",
+      "link": "https://www.fragrantica.com/perfume/Parasol-1936/Tilleul-de-Mai-149353.html",
+      "description": "New perfume listing: Tilleul de Mai by Parasol 1936.",
+      "category": "New Perfumes",
+      "author": "Parasol 1936",
+      "published": 1796502633
+    },
+    {
+      "title": "Maison POLONI — GUA 8 YANG",
+      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-8-YANG-149369.html",
+      "description": "New perfume listing: GUA 8 YANG by Maison POLONI.",
+      "category": "New Perfumes",
+      "author": "Maison POLONI",
+      "published": 1796502633
+    },
+    {
+      "title": "Maison POLONI — GUA 8 YIN",
+      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-8-YIN-149368.html",
+      "description": "New perfume listing: GUA 8 YIN by Maison POLONI.",
+      "category": "New Perfumes",
+      "author": "Maison POLONI",
+      "published": 1796502633
+    },
+    {
+      "title": "Maison POLONI — GUA 7 YANG",
+      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-7-YANG-149367.html",
+      "description": "New perfume listing: GUA 7 YANG by Maison POLONI.",
+      "category": "New Perfumes",
+      "author": "Maison POLONI",
+      "published": 1796502633
+    },
+    {
+      "title": "Maison POLONI — GUA 7 YIN",
+      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-7-YIN-149366.html",
+      "description": "New perfume listing: GUA 7 YIN by Maison POLONI.",
+      "category": "New Perfumes",
+      "author": "Maison POLONI",
+      "published": 1796502633
+    },
+    {
+      "title": "Maison POLONI — GUA 6 YANG",
+      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-6-YANG-149365.html",
+      "description": "New perfume listing: GUA 6 YANG by Maison POLONI.",
+      "category": "New Perfumes",
+      "author": "Maison POLONI",
+      "published": 1796502633
+    },
     {
       "title": "Zaharoff — THEŌSIS",
       "link": "https://www.fragrantica.com/perfume/Zaharoff/THEOSIS-149358.html",
@@ -1488,118 +1600,6 @@
       "description": "New perfume listing: Castillo by Bergamot Paris.",
       "category": "New Perfumes",
       "author": "Bergamot Paris",
-      "published": 1796370997
-    },
-    {
-      "title": "Bergamot Paris — Aventador",
-      "link": "https://www.fragrantica.com/perfume/Bergamot-Paris/Aventador-149266.html",
-      "description": "New perfume listing: Aventador by Bergamot Paris.",
-      "category": "New Perfumes",
-      "author": "Bergamot Paris",
-      "published": 1796370997
-    },
-    {
-      "title": "Bergamot Paris — Voyage",
-      "link": "https://www.fragrantica.com/perfume/Bergamot-Paris/Voyage-149265.html",
-      "description": "New perfume listing: Voyage by Bergamot Paris.",
-      "category": "New Perfumes",
-      "author": "Bergamot Paris",
-      "published": 1796370997
-    },
-    {
-      "title": "Joop! — Joop! Berlin Parfum",
-      "link": "https://www.fragrantica.com/perfume/Joop/Joop-Berlin-Parfum-149289.html",
-      "description": "New perfume listing: Joop! Berlin Parfum by Joop!.",
-      "category": "New Perfumes",
-      "author": "Joop!",
-      "published": 1796370997
-    },
-    {
-      "title": "Izod — Legacy Green",
-      "link": "https://www.fragrantica.com/perfume/Izod/Legacy-Green-149276.html",
-      "description": "New perfume listing: Legacy Green by Izod.",
-      "category": "New Perfumes",
-      "author": "Izod",
-      "published": 1796370997
-    },
-    {
-      "title": "Bergamot Paris — Lava",
-      "link": "https://www.fragrantica.com/perfume/Bergamot-Paris/Lava-149271.html",
-      "description": "New perfume listing: Lava by Bergamot Paris.",
-      "category": "New Perfumes",
-      "author": "Bergamot Paris",
-      "published": 1796370997
-    },
-    {
-      "title": "Bergamot Paris — Brook",
-      "link": "https://www.fragrantica.com/perfume/Bergamot-Paris/Brook-149269.html",
-      "description": "New perfume listing: Brook by Bergamot Paris.",
-      "category": "New Perfumes",
-      "author": "Bergamot Paris",
-      "published": 1796370997
-    },
-    {
-      "title": "Bergamot Paris — Breeze",
-      "link": "https://www.fragrantica.com/perfume/Bergamot-Paris/Breeze-149268.html",
-      "description": "New perfume listing: Breeze by Bergamot Paris.",
-      "category": "New Perfumes",
-      "author": "Bergamot Paris",
-      "published": 1796370997
-    },
-    {
-      "title": "Bergamot Paris — Black Line",
-      "link": "https://www.fragrantica.com/perfume/Bergamot-Paris/Black-Line-149267.html",
-      "description": "New perfume listing: Black Line by Bergamot Paris.",
-      "category": "New Perfumes",
-      "author": "Bergamot Paris",
-      "published": 1796370997
-    },
-    {
-      "title": "Bergamot Paris — Black Sapphire",
-      "link": "https://www.fragrantica.com/perfume/Bergamot-Paris/Black-Sapphire-149258.html",
-      "description": "New perfume listing: Black Sapphire by Bergamot Paris.",
-      "category": "New Perfumes",
-      "author": "Bergamot Paris",
-      "published": 1796370997
-    },
-    {
-      "title": "Bergamot Paris — Moonlight",
-      "link": "https://www.fragrantica.com/perfume/Bergamot-Paris/Moonlight-149257.html",
-      "description": "New perfume listing: Moonlight by Bergamot Paris.",
-      "category": "New Perfumes",
-      "author": "Bergamot Paris",
-      "published": 1796370997
-    },
-    {
-      "title": "Bergamot Paris — La Tosca",
-      "link": "https://www.fragrantica.com/perfume/Bergamot-Paris/La-Tosca-149255.html",
-      "description": "New perfume listing: La Tosca by Bergamot Paris.",
-      "category": "New Perfumes",
-      "author": "Bergamot Paris",
-      "published": 1796370997
-    },
-    {
-      "title": "Bergamot Paris — Charm",
-      "link": "https://www.fragrantica.com/perfume/Bergamot-Paris/Charm-149254.html",
-      "description": "New perfume listing: Charm by Bergamot Paris.",
-      "category": "New Perfumes",
-      "author": "Bergamot Paris",
-      "published": 1796370997
-    },
-    {
-      "title": "Bergamot Paris — Aura",
-      "link": "https://www.fragrantica.com/perfume/Bergamot-Paris/Aura-149253.html",
-      "description": "New perfume listing: Aura by Bergamot Paris.",
-      "category": "New Perfumes",
-      "author": "Bergamot Paris",
-      "published": 1796370997
-    },
-    {
-      "title": "Mansourique — Tropical Passion",
-      "link": "https://www.fragrantica.com/perfume/Mansourique/Tropical-Passion-149247.html",
-      "description": "New perfume listing: Tropical Passion by Mansourique.",
-      "category": "New Perfumes",
-      "author": "Mansourique",
       "published": 1796370997
     }
   ]
