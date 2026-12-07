@@ -1,6 +1,30 @@
 {
   "news": [
     {
+      "title": "By Rosie Jane Launches Rosie Noir",
+      "link": "https://www.fragrantica.com/news/By-Rosie-Jane-Launches-Rosie-Noir-26795.html",
+      "description": "Available on December 8th on the brand's website and at Sephora.",
+      "category": "New Fragrances",
+      "author": "Bella van der Weerd",
+      "published": 1796616363
+    },
+    {
+      "title": "New Book Alert: Under Your Nose by Dr Ally Louks",
+      "link": "https://www.fragrantica.com/news/New-Book-Alert-Under-Your-Nose-by-Dr-Ally-Louks-26794.html",
+      "description": "“The Pleasures and Politics of Smell.”",
+      "category": "Art Books Events",
+      "author": "Eddie Bulliqi",
+      "published": 1796600164
+    },
+    {
+      "title": "Meet the Winning Fragrances of the Polaris Olfactive Awards",
+      "link": "https://www.fragrantica.com/news/Meet-the-Winning-Fragrances-of-the-Polaris-Olfactive-Awards-26793.html",
+      "description": "Getting to know the winners.",
+      "category": "Events",
+      "author": "Viktoria Vlasova",
+      "published": 1796596581
+    },
+    {
       "title": "Five Gift Ideas to Slip Under the Tree",
       "link": "https://www.fragrantica.com/news/Five-Gift-Ideas-to-Slip-Under-the-Tree-26792.html",
       "description": "Christmas is approaching: a small selection of fragrance gifts to give your loved ones from our French editor Sophie.",
@@ -775,33 +799,353 @@
       "category": "Fragrance Reviews",
       "author": "Eddie Bulliqi",
       "published": 1795550403
-    },
-    {
-      "title": "Yves Saint Laurent Black Opium Cream Rush",
-      "link": "https://www.fragrantica.com/news/Yves-Saint-Laurent-Black-Opium-Cream-Rush-26695.html",
-      "description": "At the end of 2026, Yves Saint Laurent expands its Black Opium line with Black Opium Cream Rush, a new creamy gourmand interpretation of the...",
-      "category": "New Fragrances",
-      "author": "Sanja Pekić",
-      "published": 1795539603
-    },
-    {
-      "title": "From Cardboard Trees to Niche Perfumery and Smart Devices — The Evolution of Car Fragrances. Part I",
-      "link": "https://www.fragrantica.com/news/From-Cardboard-Trees-to-Niche-Perfumery-and-Smart-Devices-The-Evolution-of-Car-Fragrances-Part-I-26694.html",
-      "description": "A brief history.",
-      "category": "Columns",
-      "author": "Julia Lukyanenko",
-      "published": 1795528623
-    },
-    {
-      "title": "Oud Without Oud: Oud Nacré by Armani Privé",
-      "link": "https://www.fragrantica.com/news/Oud-Without-Oud-Oud-Nacre-by-Armani-Prive-26693.html",
-      "description": "In Alberto Morillas’s interpretation, pearlescent oud smells of white talcum powder, milky sandalwood and dry saffron.",
-      "category": "Fragrance Reviews",
-      "author": "Igor Masyukov",
-      "published": 1795513931
     }
   ],
   "perfumes": [
+    {
+      "title": "PASSIONATY — ALPHA NOIR HOMME",
+      "link": "https://www.fragrantica.com/perfume/PASSIONATY/ALPHA-NOIR-HOMME-149454.html",
+      "description": "New perfume listing: ALPHA NOIR HOMME by PASSIONATY.",
+      "category": "New Perfumes",
+      "author": "PASSIONATY",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Minted Dunes",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Minted-Dunes-149453.html",
+      "description": "New perfume listing: Minted Dunes by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Moon Altar Bloom",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Moon-Altar-Bloom-149452.html",
+      "description": "New perfume listing: Moon Altar Bloom by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Solar Uplift",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Solar-Uplift-149451.html",
+      "description": "New perfume listing: Solar Uplift by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Sweet Voltage",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Sweet-Voltage-149450.html",
+      "description": "New perfume listing: Sweet Voltage by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Taboo Games 2026",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Taboo-Games-2026-149449.html",
+      "description": "New perfume listing: Taboo Games 2026 by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Taste Of Grandeur",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Taste-Of-Grandeur-149448.html",
+      "description": "New perfume listing: Taste Of Grandeur by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Lavender Pine Retreat",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Lavender-Pine-Retreat-149447.html",
+      "description": "New perfume listing: Lavender Pine Retreat by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Milky Crunch",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Milky-Crunch-149446.html",
+      "description": "New perfume listing: Milky Crunch by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Café Caramelo",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Cafe-Caramelo-149445.html",
+      "description": "New perfume listing: Café Caramelo by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Sweet, Steamed & Sugared Warm Milk",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Sweet-Steamed-Sugared-Warm-Milk-149444.html",
+      "description": "New perfume listing: Sweet, Steamed & Sugared Warm Milk by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Banoffee Afterglow",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Banoffee-Afterglow-149443.html",
+      "description": "New perfume listing: Banoffee Afterglow by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Dearest Silk",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Dearest-Silk-149442.html",
+      "description": "New perfume listing: Dearest Silk by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Duagasm 11",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Duagasm-11-149441.html",
+      "description": "New perfume listing: Duagasm 11 by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Duagasm 30",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Duagasm-30-149440.html",
+      "description": "New perfume listing: Duagasm 30 by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Error 454",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Error-454-149439.html",
+      "description": "New perfume listing: Error 454 by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Floral Frequency",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Floral-Frequency-149438.html",
+      "description": "New perfume listing: Floral Frequency by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Salted Plum Dessert",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Salted-Plum-Dessert-149437.html",
+      "description": "New perfume listing: Salted Plum Dessert by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Casino Elixir Mandarin Musk Phero'Moan™",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Casino-Elixir-Mandarin-Musk-Phero-Moan-149436.html",
+      "description": "New perfume listing: Casino Elixir Mandarin Musk Phero'Moan™ by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Sahara Smoke",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Sahara-Smoke-149435.html",
+      "description": "New perfume listing: Sahara Smoke by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Sacred Peony Light",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Sacred-Peony-Light-149434.html",
+      "description": "New perfume listing: Sacred Peony Light by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Oman Imperial",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Oman-Imperial-149433.html",
+      "description": "New perfume listing: Oman Imperial by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Silver Saffron Oud",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Silver-Saffron-Oud-149432.html",
+      "description": "New perfume listing: Silver Saffron Oud by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Green Incense Veil",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Green-Incense-Veil-149431.html",
+      "description": "New perfume listing: Green Incense Veil by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Reserved Charm",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Reserved-Charm-149430.html",
+      "description": "New perfume listing: Reserved Charm by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Royal Patchouli",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Royal-Patchouli-149429.html",
+      "description": "New perfume listing: Royal Patchouli by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Whisper In The Dark",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Whisper-In-The-Dark-149428.html",
+      "description": "New perfume listing: Whisper In The Dark by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Passion Of Velvet Oudh",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Passion-Of-Velvet-Oudh-149427.html",
+      "description": "New perfume listing: Passion Of Velvet Oudh by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Soul Of Wood",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Soul-Of-Wood-149426.html",
+      "description": "New perfume listing: Soul Of Wood by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Green Samurai",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Green-Samurai-149425.html",
+      "description": "New perfume listing: Green Samurai by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Dulce Banana Cream",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Dulce-Banana-Cream-149424.html",
+      "description": "New perfume listing: Dulce Banana Cream by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Rose Princess",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Rose-Princess-149423.html",
+      "description": "New perfume listing: Rose Princess by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Confidential Rose",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Confidential-Rose-149422.html",
+      "description": "New perfume listing: Confidential Rose by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Dark Vanilla Leather",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Dark-Vanilla-Leather-149421.html",
+      "description": "New perfume listing: Dark Vanilla Leather by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "The Dua Brand — Lighthouse Of Camarat",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Lighthouse-Of-Camarat-149420.html",
+      "description": "New perfume listing: Lighthouse Of Camarat by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1796631331
+    },
+    {
+      "title": "Unda Prisca — Unda Quarta Jasmine",
+      "link": "https://www.fragrantica.com/perfume/Unda-Prisca/Unda-Quarta-Jasmine-149457.html",
+      "description": "New perfume listing: Unda Quarta Jasmine by Unda Prisca.",
+      "category": "New Perfumes",
+      "author": "Unda Prisca",
+      "published": 1796631331
+    },
+    {
+      "title": "Unda Prisca — Unda Secunda Incense",
+      "link": "https://www.fragrantica.com/perfume/Unda-Prisca/Unda-Secunda-Incense-149456.html",
+      "description": "New perfume listing: Unda Secunda Incense by Unda Prisca.",
+      "category": "New Perfumes",
+      "author": "Unda Prisca",
+      "published": 1796631331
+    },
+    {
+      "title": "Unda Prisca — Unda Tertia Mimosa",
+      "link": "https://www.fragrantica.com/perfume/Unda-Prisca/Unda-Tertia-Mimosa-149455.html",
+      "description": "New perfume listing: Unda Tertia Mimosa by Unda Prisca.",
+      "category": "New Perfumes",
+      "author": "Unda Prisca",
+      "published": 1796631331
+    },
+    {
+      "title": "MYOP — One Of a Kind",
+      "link": "https://www.fragrantica.com/perfume/MYOP/One-Of-a-Kind-149314.html",
+      "description": "New perfume listing: One Of a Kind by MYOP.",
+      "category": "New Perfumes",
+      "author": "MYOP",
+      "published": 1796631331
+    },
+    {
+      "title": "L'Erbolario — Muschio e Ambra",
+      "link": "https://www.fragrantica.com/perfume/L-Erbolario/Muschio-e-Ambra-149311.html",
+      "description": "New perfume listing: Muschio e Ambra by L'Erbolario.",
+      "category": "New Perfumes",
+      "author": "L'Erbolario",
+      "published": 1796631331
+    },
+    {
+      "title": "L'Erbolario — Tè & Spezie",
+      "link": "https://www.fragrantica.com/perfume/L-Erbolario/Te-Spezie-149310.html",
+      "description": "New perfume listing: Tè & Spezie by L'Erbolario.",
+      "category": "New Perfumes",
+      "author": "L'Erbolario",
+      "published": 1796631331
+    },
+    {
+      "title": "Sauce Beauty — Guac Twist",
+      "link": "https://www.fragrantica.com/perfume/Sauce-Beauty/Guac-Twist-149309.html",
+      "description": "New perfume listing: Guac Twist by Sauce Beauty.",
+      "category": "New Perfumes",
+      "author": "Sauce Beauty",
+      "published": 1796631331
+    },
+    {
+      "title": "Sauce Beauty — Rouge Cloud",
+      "link": "https://www.fragrantica.com/perfume/Sauce-Beauty/Rouge-Cloud-149308.html",
+      "description": "New perfume listing: Rouge Cloud by Sauce Beauty.",
+      "category": "New Perfumes",
+      "author": "Sauce Beauty",
+      "published": 1796631331
+    },
     {
       "title": "Viktoria Minya — Gerbeaud Cherry Cognac",
       "link": "https://www.fragrantica.com/perfume/Viktoria-Minya/Gerbeaud-Cherry-Cognac-149416.html",
@@ -1257,350 +1601,6 @@
       "category": "New Perfumes",
       "author": "Bujairami",
       "published": 1796456897
-    },
-    {
-      "title": "Sous Le Parasol — Tabac Velours",
-      "link": "https://www.fragrantica.com/perfume/Sous-Le-Parasol/Tabac-Velours-149355.html",
-      "description": "New perfume listing: Tabac Velours by Sous Le Parasol.",
-      "category": "New Perfumes",
-      "author": "Sous Le Parasol",
-      "published": 1796456897
-    },
-    {
-      "title": "Sous Le Parasol — Safran Rutilus",
-      "link": "https://www.fragrantica.com/perfume/Sous-Le-Parasol/Safran-Rutilus-149354.html",
-      "description": "New perfume listing: Safran Rutilus by Sous Le Parasol.",
-      "category": "New Perfumes",
-      "author": "Sous Le Parasol",
-      "published": 1796456897
-    },
-    {
-      "title": "Sous Le Parasol — Tilleul de Mai",
-      "link": "https://www.fragrantica.com/perfume/Sous-Le-Parasol/Tilleul-de-Mai-149353.html",
-      "description": "New perfume listing: Tilleul de Mai by Sous Le Parasol.",
-      "category": "New Perfumes",
-      "author": "Sous Le Parasol",
-      "published": 1796456897
-    },
-    {
-      "title": "Maison POLONI — GUA 6 YIN",
-      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-6-YIN-149352.html",
-      "description": "New perfume listing: GUA 6 YIN by Maison POLONI.",
-      "category": "New Perfumes",
-      "author": "Maison POLONI",
-      "published": 1796456897
-    },
-    {
-      "title": "Maison POLONI — GUA 4 YANG",
-      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-4-YANG-149351.html",
-      "description": "New perfume listing: GUA 4 YANG by Maison POLONI.",
-      "category": "New Perfumes",
-      "author": "Maison POLONI",
-      "published": 1796456897
-    },
-    {
-      "title": "Maison POLONI — GUA 4 YIN",
-      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-4-YIN-149350.html",
-      "description": "New perfume listing: GUA 4 YIN by Maison POLONI.",
-      "category": "New Perfumes",
-      "author": "Maison POLONI",
-      "published": 1796456897
-    },
-    {
-      "title": "Maison POLONI — GUA 3 YANG",
-      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-3-YANG-149349.html",
-      "description": "New perfume listing: GUA 3 YANG by Maison POLONI.",
-      "category": "New Perfumes",
-      "author": "Maison POLONI",
-      "published": 1796456897
-    },
-    {
-      "title": "Maison POLONI — GUA 3 YIN",
-      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-3-YIN-149348.html",
-      "description": "New perfume listing: GUA 3 YIN by Maison POLONI.",
-      "category": "New Perfumes",
-      "author": "Maison POLONI",
-      "published": 1796456897
-    },
-    {
-      "title": "Maison POLONI — GUA 2 YANG",
-      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-2-YANG-149347.html",
-      "description": "New perfume listing: GUA 2 YANG by Maison POLONI.",
-      "category": "New Perfumes",
-      "author": "Maison POLONI",
-      "published": 1796456897
-    },
-    {
-      "title": "Maison POLONI — GUA 2 YIN",
-      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-2-YIN-149346.html",
-      "description": "New perfume listing: GUA 2 YIN by Maison POLONI.",
-      "category": "New Perfumes",
-      "author": "Maison POLONI",
-      "published": 1796456897
-    },
-    {
-      "title": "O Boticário — Hadiya Hair Mist",
-      "link": "https://www.fragrantica.com/perfume/O-Boticario/Hadiya-Hair-Mist-149343.html",
-      "description": "New perfume listing: Hadiya Hair Mist by O Boticário.",
-      "category": "New Perfumes",
-      "author": "O Boticário",
-      "published": 1796417516
-    },
-    {
-      "title": "We Pink — Bomb One Red Christmas",
-      "link": "https://www.fragrantica.com/perfume/We-Pink/Bomb-One-Red-Christmas-149342.html",
-      "description": "New perfume listing: Bomb One Red Christmas by We Pink.",
-      "category": "New Perfumes",
-      "author": "We Pink",
-      "published": 1796417516
-    },
-    {
-      "title": "We Pink — Bomb One Gold Christmas",
-      "link": "https://www.fragrantica.com/perfume/We-Pink/Bomb-One-Gold-Christmas-149341.html",
-      "description": "New perfume listing: Bomb One Gold Christmas by We Pink.",
-      "category": "New Perfumes",
-      "author": "We Pink",
-      "published": 1796417516
-    },
-    {
-      "title": "We Pink — Bomb One Green Christmas",
-      "link": "https://www.fragrantica.com/perfume/We-Pink/Bomb-One-Green-Christmas-149340.html",
-      "description": "New perfume listing: Bomb One Green Christmas by We Pink.",
-      "category": "New Perfumes",
-      "author": "We Pink",
-      "published": 1796417516
-    },
-    {
-      "title": "Tha Beauty — Celeste",
-      "link": "https://www.fragrantica.com/perfume/Tha-Beauty/Celeste-149338.html",
-      "description": "New perfume listing: Celeste by Tha Beauty.",
-      "category": "New Perfumes",
-      "author": "Tha Beauty",
-      "published": 1796417516
-    },
-    {
-      "title": "Jensen Fragrances — No. 2",
-      "link": "https://www.fragrantica.com/perfume/Jensen-Fragrances/No-2-149337.html",
-      "description": "New perfume listing: No. 2 by Jensen Fragrances.",
-      "category": "New Perfumes",
-      "author": "Jensen Fragrances",
-      "published": 1796417516
-    },
-    {
-      "title": "Tha Beauty — Celeste",
-      "link": "https://www.fragrantica.com/perfume/Tha-Beauty/Celeste-149336.html",
-      "description": "New perfume listing: Celeste by Tha Beauty.",
-      "category": "New Perfumes",
-      "author": "Tha Beauty",
-      "published": 1796417516
-    },
-    {
-      "title": "The Perfumist — The Sacred Blue Lotus",
-      "link": "https://www.fragrantica.com/perfume/The-Perfumist/The-Sacred-Blue-Lotus-149335.html",
-      "description": "New perfume listing: The Sacred Blue Lotus by The Perfumist.",
-      "category": "New Perfumes",
-      "author": "The Perfumist",
-      "published": 1796417516
-    },
-    {
-      "title": "Stardust & Stems — Slow Burn, Stern Brunch Daddy",
-      "link": "https://www.fragrantica.com/perfume/Stardust-Stems/Slow-Burn-Stern-Brunch-Daddy-149334.html",
-      "description": "New perfume listing: Slow Burn, Stern Brunch Daddy by Stardust & Stems.",
-      "category": "New Perfumes",
-      "author": "Stardust & Stems",
-      "published": 1796417516
-    },
-    {
-      "title": "Stardust & Stems — Second Chance",
-      "link": "https://www.fragrantica.com/perfume/Stardust-Stems/Second-Chance-149333.html",
-      "description": "New perfume listing: Second Chance by Stardust & Stems.",
-      "category": "New Perfumes",
-      "author": "Stardust & Stems",
-      "published": 1796417516
-    },
-    {
-      "title": "Stardust & Stems — Meet Cute",
-      "link": "https://www.fragrantica.com/perfume/Stardust-Stems/Meet-Cute-149332.html",
-      "description": "New perfume listing: Meet Cute by Stardust & Stems.",
-      "category": "New Perfumes",
-      "author": "Stardust & Stems",
-      "published": 1796417516
-    },
-    {
-      "title": "Stardust & Stems — Happily Ever After",
-      "link": "https://www.fragrantica.com/perfume/Stardust-Stems/Happily-Ever-After-149331.html",
-      "description": "New perfume listing: Happily Ever After by Stardust & Stems.",
-      "category": "New Perfumes",
-      "author": "Stardust & Stems",
-      "published": 1796417516
-    },
-    {
-      "title": "Stardust & Stems — Friends To Lovers",
-      "link": "https://www.fragrantica.com/perfume/Stardust-Stems/Friends-To-Lovers-149330.html",
-      "description": "New perfume listing: Friends To Lovers by Stardust & Stems.",
-      "category": "New Perfumes",
-      "author": "Stardust & Stems",
-      "published": 1796417516
-    },
-    {
-      "title": "New Notes — A.K.M.",
-      "link": "https://www.fragrantica.com/perfume/New-Notes/A-K-M-149329.html",
-      "description": "New perfume listing: A.K.M. by New Notes.",
-      "category": "New Perfumes",
-      "author": "New Notes",
-      "published": 1796417516
-    },
-    {
-      "title": "Touch Of Oud — Ward",
-      "link": "https://www.fragrantica.com/perfume/Touch-Of-Oud/Ward-149328.html",
-      "description": "New perfume listing: Ward by Touch Of Oud.",
-      "category": "New Perfumes",
-      "author": "Touch Of Oud",
-      "published": 1796417516
-    },
-    {
-      "title": "MYOP — High On You",
-      "link": "https://www.fragrantica.com/perfume/MYOP/High-On-You-149327.html",
-      "description": "New perfume listing: High On You by MYOP.",
-      "category": "New Perfumes",
-      "author": "MYOP",
-      "published": 1796417516
-    },
-    {
-      "title": "We Pink — Lion Noir",
-      "link": "https://www.fragrantica.com/perfume/We-Pink/Lion-Noir-149324.html",
-      "description": "New perfume listing: Lion Noir by We Pink.",
-      "category": "New Perfumes",
-      "author": "We Pink",
-      "published": 1796417516
-    },
-    {
-      "title": "Casa Amalfi — Giardini di Ravello Exclusive",
-      "link": "https://www.fragrantica.com/perfume/Casa-Amalfi/Giardini-di-Ravello-Exclusive-149323.html",
-      "description": "New perfume listing: Giardini di Ravello Exclusive by Casa Amalfi.",
-      "category": "New Perfumes",
-      "author": "Casa Amalfi",
-      "published": 1796417516
-    },
-    {
-      "title": "De Lavie Parfums — Charm",
-      "link": "https://www.fragrantica.com/perfume/De-Lavie-Parfums/Charm-149322.html",
-      "description": "New perfume listing: Charm by De Lavie Parfums.",
-      "category": "New Perfumes",
-      "author": "De Lavie Parfums",
-      "published": 1796417516
-    },
-    {
-      "title": "Casa Amalfi — Aperitivo in Amalfi Exclusive",
-      "link": "https://www.fragrantica.com/perfume/Casa-Amalfi/Aperitivo-in-Amalfi-Exclusive-149321.html",
-      "description": "New perfume listing: Aperitivo in Amalfi Exclusive by Casa Amalfi.",
-      "category": "New Perfumes",
-      "author": "Casa Amalfi",
-      "published": 1796417516
-    },
-    {
-      "title": "Casa Amalfi — Sunday in Napoli Exclusive",
-      "link": "https://www.fragrantica.com/perfume/Casa-Amalfi/Sunday-in-Napoli-Exclusive-149320.html",
-      "description": "New perfume listing: Sunday in Napoli Exclusive by Casa Amalfi.",
-      "category": "New Perfumes",
-      "author": "Casa Amalfi",
-      "published": 1796417516
-    },
-    {
-      "title": "Casa Amalfi — Blue Grotto Exclusive",
-      "link": "https://www.fragrantica.com/perfume/Casa-Amalfi/Blue-Grotto-Exclusive-149319.html",
-      "description": "New perfume listing: Blue Grotto Exclusive by Casa Amalfi.",
-      "category": "New Perfumes",
-      "author": "Casa Amalfi",
-      "published": 1796417516
-    },
-    {
-      "title": "Casa Amalfi — Take Me to Capri Exclusive",
-      "link": "https://www.fragrantica.com/perfume/Casa-Amalfi/Take-Me-to-Capri-Exclusive-149318.html",
-      "description": "New perfume listing: Take Me to Capri Exclusive by Casa Amalfi.",
-      "category": "New Perfumes",
-      "author": "Casa Amalfi",
-      "published": 1796417516
-    },
-    {
-      "title": "Casa Amalfi — Buongiorno Positano Exclusive",
-      "link": "https://www.fragrantica.com/perfume/Casa-Amalfi/Buongiorno-Positano-Exclusive-149317.html",
-      "description": "New perfume listing: Buongiorno Positano Exclusive by Casa Amalfi.",
-      "category": "New Perfumes",
-      "author": "Casa Amalfi",
-      "published": 1796417516
-    },
-    {
-      "title": "Clean — Gold Coast",
-      "link": "https://www.fragrantica.com/perfume/Clean/Gold-Coast-149316.html",
-      "description": "New perfume listing: Gold Coast by Clean.",
-      "category": "New Perfumes",
-      "author": "Clean",
-      "published": 1796417516
-    },
-    {
-      "title": "Burberry — Burberry Her Wisteria",
-      "link": "https://www.fragrantica.com/perfume/Burberry/Burberry-Her-Wisteria-149313.html",
-      "description": "New perfume listing: Burberry Her Wisteria by Burberry.",
-      "category": "New Perfumes",
-      "author": "Burberry",
-      "published": 1796417516
-    },
-    {
-      "title": "Cyklar — Tonka Resin",
-      "link": "https://www.fragrantica.com/perfume/Cyklar/Tonka-Resin-149312.html",
-      "description": "New perfume listing: Tonka Resin by Cyklar.",
-      "category": "New Perfumes",
-      "author": "Cyklar",
-      "published": 1796417516
-    },
-    {
-      "title": "Maison POLONI — GUA 1 YANG",
-      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-1-YANG-149345.html",
-      "description": "New perfume listing: GUA 1 YANG by Maison POLONI.",
-      "category": "New Perfumes",
-      "author": "Maison POLONI",
-      "published": 1796417516
-    },
-    {
-      "title": "Maison POLONI — GUA 1 YIN",
-      "link": "https://www.fragrantica.com/perfume/Maison-POLONI/GUA-1-YIN-149344.html",
-      "description": "New perfume listing: GUA 1 YIN by Maison POLONI.",
-      "category": "New Perfumes",
-      "author": "Maison POLONI",
-      "published": 1796417516
-    },
-    {
-      "title": "Zara — For Him Green Edition",
-      "link": "https://www.fragrantica.com/perfume/Zara/For-Him-Green-Edition-149339.html",
-      "description": "New perfume listing: For Him Green Edition by Zara.",
-      "category": "New Perfumes",
-      "author": "Zara",
-      "published": 1796417516
-    },
-    {
-      "title": "MYOP — The Valentine",
-      "link": "https://www.fragrantica.com/perfume/MYOP/The-Valentine-149326.html",
-      "description": "New perfume listing: The Valentine by MYOP.",
-      "category": "New Perfumes",
-      "author": "MYOP",
-      "published": 1796417516
-    },
-    {
-      "title": "MYOP — Midnight Velvet",
-      "link": "https://www.fragrantica.com/perfume/MYOP/Midnight-Velvet-149325.html",
-      "description": "New perfume listing: Midnight Velvet by MYOP.",
-      "category": "New Perfumes",
-      "author": "MYOP",
-      "published": 1796417516
-    },
-    {
-      "title": "MYOP — Guilt For Men",
-      "link": "https://www.fragrantica.com/perfume/MYOP/Guilt-For-Men-149315.html",
-      "description": "New perfume listing: Guilt For Men by MYOP.",
-      "category": "New Perfumes",
-      "author": "MYOP",
-      "published": 1796417516
     }
   ]
 }
