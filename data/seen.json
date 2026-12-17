@@ -1,6 +1,30 @@
 {
   "news": [
     {
+      "title": "New Scents From Rahasya",
+      "link": "https://www.fragrantica.com/news/New-Scents-From-Rahasya-26872.html",
+      "description": "Two fragrances join the Natively Foreign collection, and one kicks off the Mystery Collection",
+      "category": "New Fragrances",
+      "author": "Nicola Thomis",
+      "published": 1797481984
+    },
+    {
+      "title": "Ramon Monegal Releases Funghi Fan, Inspired By Mushrooms",
+      "link": "https://www.fragrantica.com/news/Ramon-Monegal-Releases-Funghi-Fan-Inspired-By-Mushrooms-26871.html",
+      "description": "With pear, orris, and oud",
+      "category": "Fragrance Reviews",
+      "author": "Eddie Bulliqi",
+      "published": 1797470104
+    },
+    {
+      "title": "Exploring Vintage Ulric de Varens Chapter II - Cyane",
+      "link": "https://www.fragrantica.com/news/Exploring-Vintage-Ulric-de-Varens-Chapter-II-Cyane-26870.html",
+      "description": "Finally, I have the pair in my collection: Véronèse and Cyane. Memory trip completed.",
+      "category": "Columns",
+      "author": "Miguel Matos",
+      "published": 1797459184
+    },
+    {
       "title": "With Daloz, Brume Orpin Sketches a Perfume of Fusion",
       "link": "https://www.fragrantica.com/news/With-Daloz-Brume-Orpin-Sketches-a-Perfume-of-Fusion-26869.html",
       "description": "Brume Orpin enriches its range with a ninth chapter, Daloz.",
@@ -775,33 +799,73 @@
       "category": "Fragrance News",
       "author": "Jernê Knowles",
       "published": 1796381043
-    },
-    {
-      "title": "Not the Most Wonderful Time of the Year: Six Ideas for Taking Care of Yourself",
-      "link": "https://www.fragrantica.com/news/Not-the-Most-Wonderful-Time-of-the-Year-Six-Ideas-for-Taking-Care-of-Yourself-26772.html",
-      "description": "Pillow sprays, scented teas, and more.",
-      "category": "Columns",
-      "author": "Giulietta Ptoyan",
-      "published": 1796367003
-    },
-    {
-      "title": "Nohiba, a Boutique, and Upcoming Releases: Busy Times for L.T. Piver",
-      "link": "https://www.fragrantica.com/news/Nohiba-a-Boutique-and-Upcoming-Releases-Busy-Times-for-L-T-Piver-26771.html",
-      "description": "After unveiling a new fragrance in the autumn, L.T. Piver opens its Parisian boutique.",
-      "category": "Fragrance Reviews",
-      "author": "Sophie Normand",
-      "published": 1796356742
-    },
-    {
-      "title": "RABANNE Phantom Rock",
-      "link": "https://www.fragrantica.com/news/RABANNE-Phantom-Rock-26770.html",
-      "description": "Vibrant rhubarb, fresh eucalyptus and toasted sandalwood in the PHANTOM robot in matte black.",
-      "category": "New Fragrances",
-      "author": "Sandra Raičević Petrović",
-      "published": 1796346063
     }
   ],
   "perfumes": [
+    {
+      "title": "The Dua Brand — Moda Elixir IV",
+      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Moda-Elixir-IV-150404.html",
+      "description": "New perfume listing: Moda Elixir IV by The Dua Brand.",
+      "category": "New Perfumes",
+      "author": "The Dua Brand",
+      "published": 1797486826
+    },
+    {
+      "title": "Spoturno — Spoturno 1917",
+      "link": "https://www.fragrantica.com/perfume/Spoturno/Spoturno-1917-150403.html",
+      "description": "New perfume listing: Spoturno 1917 by Spoturno.",
+      "category": "New Perfumes",
+      "author": "Spoturno",
+      "published": 1797486826
+    },
+    {
+      "title": "Bujairami — Golden Empire",
+      "link": "https://www.fragrantica.com/perfume/Bujairami/Golden-Empire-150402.html",
+      "description": "New perfume listing: Golden Empire by Bujairami.",
+      "category": "New Perfumes",
+      "author": "Bujairami",
+      "published": 1797486826
+    },
+    {
+      "title": "Bujairami — Jodz",
+      "link": "https://www.fragrantica.com/perfume/Bujairami/Jodz-150401.html",
+      "description": "New perfume listing: Jodz by Bujairami.",
+      "category": "New Perfumes",
+      "author": "Bujairami",
+      "published": 1797486826
+    },
+    {
+      "title": "Bujairami — One More",
+      "link": "https://www.fragrantica.com/perfume/Bujairami/One-More-150400.html",
+      "description": "New perfume listing: One More by Bujairami.",
+      "category": "New Perfumes",
+      "author": "Bujairami",
+      "published": 1797486826
+    },
+    {
+      "title": "Bujairami — Take Over",
+      "link": "https://www.fragrantica.com/perfume/Bujairami/Take-Over-150399.html",
+      "description": "New perfume listing: Take Over by Bujairami.",
+      "category": "New Perfumes",
+      "author": "Bujairami",
+      "published": 1797486826
+    },
+    {
+      "title": "Bujairami — Suede Me",
+      "link": "https://www.fragrantica.com/perfume/Bujairami/Suede-Me-150398.html",
+      "description": "New perfume listing: Suede Me by Bujairami.",
+      "category": "New Perfumes",
+      "author": "Bujairami",
+      "published": 1797486826
+    },
+    {
+      "title": "La Folie a Plusieurs — Hope",
+      "link": "https://www.fragrantica.com/perfume/La-Folie-a-Plusieurs/Hope-150397.html",
+      "description": "New perfume listing: Hope by La Folie a Plusieurs.",
+      "category": "New Perfumes",
+      "author": "La Folie a Plusieurs",
+      "published": 1797486826
+    },
     {
       "title": "J.U.S Parfums — Crazynut",
       "link": "https://www.fragrantica.com/perfume/J-U-S-Parfums/Crazynut-150396.html",
@@ -1536,70 +1600,6 @@
       "description": "New perfume listing: I Love U Cherry Crush by Jean Marc Paris.",
       "category": "New Perfumes",
       "author": "Jean Marc Paris",
-      "published": 1797410120
-    },
-    {
-      "title": "Jean Marc Paris — Rodeo Honey",
-      "link": "https://www.fragrantica.com/perfume/Jean-Marc-Paris/Rodeo-Honey-150315.html",
-      "description": "New perfume listing: Rodeo Honey by Jean Marc Paris.",
-      "category": "New Perfumes",
-      "author": "Jean Marc Paris",
-      "published": 1797410120
-    },
-    {
-      "title": "Le Cid — Caravanserai Hair & Body Mist",
-      "link": "https://www.fragrantica.com/perfume/Le-Cid/Caravanserai-Hair-Body-Mist-150304.html",
-      "description": "New perfume listing: Caravanserai Hair & Body Mist by Le Cid.",
-      "category": "New Perfumes",
-      "author": "Le Cid",
-      "published": 1797410120
-    },
-    {
-      "title": "Le Cid — Silk Road Hair & Body Mist",
-      "link": "https://www.fragrantica.com/perfume/Le-Cid/Silk-Road-Hair-Body-Mist-150303.html",
-      "description": "New perfume listing: Silk Road Hair & Body Mist by Le Cid.",
-      "category": "New Perfumes",
-      "author": "Le Cid",
-      "published": 1797410120
-    },
-    {
-      "title": "Le Cid — Golden Treasure",
-      "link": "https://www.fragrantica.com/perfume/Le-Cid/Golden-Treasure-150301.html",
-      "description": "New perfume listing: Golden Treasure by Le Cid.",
-      "category": "New Perfumes",
-      "author": "Le Cid",
-      "published": 1797410120
-    },
-    {
-      "title": "Le Cid — Caravanserai",
-      "link": "https://www.fragrantica.com/perfume/Le-Cid/Caravanserai-150300.html",
-      "description": "New perfume listing: Caravanserai by Le Cid.",
-      "category": "New Perfumes",
-      "author": "Le Cid",
-      "published": 1797410120
-    },
-    {
-      "title": "Le Cid — Silk Road",
-      "link": "https://www.fragrantica.com/perfume/Le-Cid/Silk-Road-150299.html",
-      "description": "New perfume listing: Silk Road by Le Cid.",
-      "category": "New Perfumes",
-      "author": "Le Cid",
-      "published": 1797410120
-    },
-    {
-      "title": "DKHOUN — Musk VIP",
-      "link": "https://www.fragrantica.com/perfume/DKHOUN/Musk-VIP-150297.html",
-      "description": "New perfume listing: Musk VIP by DKHOUN.",
-      "category": "New Perfumes",
-      "author": "DKHOUN",
-      "published": 1797410120
-    },
-    {
-      "title": "DKHOUN — Title",
-      "link": "https://www.fragrantica.com/perfume/DKHOUN/Title-150296.html",
-      "description": "New perfume listing: Title by DKHOUN.",
-      "category": "New Perfumes",
-      "author": "DKHOUN",
       "published": 1797410120
     }
   ]
