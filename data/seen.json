@@ -1,6 +1,30 @@
 {
   "news": [
     {
+      "title": "Spoturno introduced Spoturno 1917, a Modern Chypre",
+      "link": "https://www.fragrantica.com/news/Spoturno-introduced-Spoturno-1917-a-Modern-Chypre-26875.html",
+      "description": "On December 16th, Spoturno unveiled its new creation, Spoturno 1917 Eau de Parfum, inspired by the famous and only Chypre.",
+      "category": "Art Books Events",
+      "author": "Elena Knezevic",
+      "published": 1797508933
+    },
+    {
+      "title": "CV99 Lussur: Spiced Cherry Wine and Balsamic Vinegar",
+      "link": "https://www.fragrantica.com/news/CV99-Lussur-Spiced-Cherry-Wine-and-Balsamic-Vinegar-26874.html",
+      "description": "A non-trivial Italian gourmand with the atmosphere of a traditional osteria",
+      "category": "Niche Perfumery",
+      "author": "Dariia Fessalonika",
+      "published": 1797504304
+    },
+    {
+      "title": "18 December 2026 by Al-Jazeera Perfumes: Qatar in Scent",
+      "link": "https://www.fragrantica.com/news/18-December-2026-by-Al-Jazeera-Perfumes-Qatar-in-Scent-26873.html",
+      "description": "On December 18, Qatar celebrates its National Day. To mark the occasion, we take a walk through Doha, exploring the country’s history and culture and discovering the latest fragrance from Qatar’s leading perfume house, Al-Jazeera Perfumes.",
+      "category": "Columns",
+      "author": "Andrei Lensky",
+      "published": 1797491464
+    },
+    {
       "title": "New Scents From Rahasya",
       "link": "https://www.fragrantica.com/news/New-Scents-From-Rahasya-26872.html",
       "description": "Two fragrances join the Natively Foreign collection, and one kicks off the Mystery Collection",
@@ -775,33 +799,121 @@
       "category": "Columns",
       "author": "Galina Anni",
       "published": 1796409123
-    },
-    {
-      "title": "Eau de Brun by French Avenue: A Versatile Modern Fougère",
-      "link": "https://www.fragrantica.com/news/Eau-de-Brun-by-French-Avenue-A-Versatile-Modern-Fougere-26775.html",
-      "description": "A new fresh and expressive interpretation of the bestselling Brun line.",
-      "category": "New Fragrances",
-      "author": "Alena Lavault",
-      "published": 1796400603
-    },
-    {
-      "title": "Intenso di Sandalo by Carthusia",
-      "link": "https://www.fragrantica.com/news/Intenso-di-Sandalo-by-Carthusia-26774.html",
-      "description": "An interestingly odd sandalwood composition",
-      "category": "Fragrance Reviews",
-      "author": "Nicola Thomis",
-      "published": 1796389742
-    },
-    {
-      "title": "Henry Jacques' In All Intimacy Collection: Five Fragrances Inspired by the Life of Ousmane Dembélé",
-      "link": "https://www.fragrantica.com/news/Henry-Jacques-In-All-Intimacy-Collection-Five-Fragrances-Inspired-by-the-Life-of-Ousmane-Dembele-26773.html",
-      "description": "The French Maison translates the player's memories into an olfactory wardrobe for the In All Intimacy Collection.",
-      "category": "Fragrance News",
-      "author": "Jernê Knowles",
-      "published": 1796381043
     }
   ],
   "perfumes": [
+    {
+      "title": "Bujairami — Dilemma",
+      "link": "https://www.fragrantica.com/perfume/Bujairami/Dilemma-150417.html",
+      "description": "New perfume listing: Dilemma by Bujairami.",
+      "category": "New Perfumes",
+      "author": "Bujairami",
+      "published": 1797512889
+    },
+    {
+      "title": "DejaVous — Prime Tonka",
+      "link": "https://www.fragrantica.com/perfume/DejaVous/Prime-Tonka-150416.html",
+      "description": "New perfume listing: Prime Tonka by DejaVous.",
+      "category": "New Perfumes",
+      "author": "DejaVous",
+      "published": 1797512889
+    },
+    {
+      "title": "Bujairami — Melt Away",
+      "link": "https://www.fragrantica.com/perfume/Bujairami/Melt-Away-150415.html",
+      "description": "New perfume listing: Melt Away by Bujairami.",
+      "category": "New Perfumes",
+      "author": "Bujairami",
+      "published": 1797512889
+    },
+    {
+      "title": "Sospiro Perfumes — Anniversary 55",
+      "link": "https://www.fragrantica.com/perfume/Sospiro-Perfumes/Anniversary-55-150414.html",
+      "description": "New perfume listing: Anniversary 55 by Sospiro Perfumes.",
+      "category": "New Perfumes",
+      "author": "Sospiro Perfumes",
+      "published": 1797512889
+    },
+    {
+      "title": "DejaVous — Eastern Treasure",
+      "link": "https://www.fragrantica.com/perfume/DejaVous/Eastern-Treasure-150413.html",
+      "description": "New perfume listing: Eastern Treasure by DejaVous.",
+      "category": "New Perfumes",
+      "author": "DejaVous",
+      "published": 1797512889
+    },
+    {
+      "title": "DejaVous — Mystique Tobacco",
+      "link": "https://www.fragrantica.com/perfume/DejaVous/Mystique-Tobacco-150412.html",
+      "description": "New perfume listing: Mystique Tobacco by DejaVous.",
+      "category": "New Perfumes",
+      "author": "DejaVous",
+      "published": 1797512889
+    },
+    {
+      "title": "DejaVous — Ambre Soyeux",
+      "link": "https://www.fragrantica.com/perfume/DejaVous/Ambre-Soyeux-150411.html",
+      "description": "New perfume listing: Ambre Soyeux by DejaVous.",
+      "category": "New Perfumes",
+      "author": "DejaVous",
+      "published": 1797512889
+    },
+    {
+      "title": "DejaVous — Fleurs du Ciel",
+      "link": "https://www.fragrantica.com/perfume/DejaVous/Fleurs-du-Ciel-150410.html",
+      "description": "New perfume listing: Fleurs du Ciel by DejaVous.",
+      "category": "New Perfumes",
+      "author": "DejaVous",
+      "published": 1797512889
+    },
+    {
+      "title": "DejaVous — Solstice Serenade",
+      "link": "https://www.fragrantica.com/perfume/DejaVous/Solstice-Serenade-150409.html",
+      "description": "New perfume listing: Solstice Serenade by DejaVous.",
+      "category": "New Perfumes",
+      "author": "DejaVous",
+      "published": 1797512889
+    },
+    {
+      "title": "Phaedon — Double Patchouli",
+      "link": "https://www.fragrantica.com/perfume/Phaedon/Double-Patchouli-150408.html",
+      "description": "New perfume listing: Double Patchouli by Phaedon.",
+      "category": "New Perfumes",
+      "author": "Phaedon",
+      "published": 1797512889
+    },
+    {
+      "title": "Portals Parfums — Powder",
+      "link": "https://www.fragrantica.com/perfume/Portals-Parfums/Powder-150407.html",
+      "description": "New perfume listing: Powder by Portals Parfums.",
+      "category": "New Perfumes",
+      "author": "Portals Parfums",
+      "published": 1797512889
+    },
+    {
+      "title": "Portals Parfums — Pluto",
+      "link": "https://www.fragrantica.com/perfume/Portals-Parfums/Pluto-150406.html",
+      "description": "New perfume listing: Pluto by Portals Parfums.",
+      "category": "New Perfumes",
+      "author": "Portals Parfums",
+      "published": 1797512889
+    },
+    {
+      "title": "Portals Parfums — Milk of the Siren",
+      "link": "https://www.fragrantica.com/perfume/Portals-Parfums/Milk-of-the-Siren-150405.html",
+      "description": "New perfume listing: Milk of the Siren by Portals Parfums.",
+      "category": "New Perfumes",
+      "author": "Portals Parfums",
+      "published": 1797512889
+    },
+    {
+      "title": "LOVE HYGGE — Fluid Freedom",
+      "link": "https://www.fragrantica.com/perfume/LOVE-HYGGE/Fluid-Freedom-150418.html",
+      "description": "New perfume listing: Fluid Freedom by LOVE HYGGE.",
+      "category": "New Perfumes",
+      "author": "LOVE HYGGE",
+      "published": 1797512889
+    },
     {
       "title": "The Dua Brand — Moda Elixir IV",
       "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Moda-Elixir-IV-150404.html",
@@ -1488,118 +1600,6 @@
       "description": "New perfume listing: Georgia Rose by Langlois.",
       "category": "New Perfumes",
       "author": "Langlois",
-      "published": 1797410120
-    },
-    {
-      "title": "Langlois — Lavender",
-      "link": "https://www.fragrantica.com/perfume/Langlois/Lavender-150346.html",
-      "description": "New perfume listing: Lavender by Langlois.",
-      "category": "New Perfumes",
-      "author": "Langlois",
-      "published": 1797410120
-    },
-    {
-      "title": "Langlois — Duska",
-      "link": "https://www.fragrantica.com/perfume/Langlois/Duska-150345.html",
-      "description": "New perfume listing: Duska by Langlois.",
-      "category": "New Perfumes",
-      "author": "Langlois",
-      "published": 1797410120
-    },
-    {
-      "title": "Langlois — Wistaria",
-      "link": "https://www.fragrantica.com/perfume/Langlois/Wistaria-150344.html",
-      "description": "New perfume listing: Wistaria by Langlois.",
-      "category": "New Perfumes",
-      "author": "Langlois",
-      "published": 1797410120
-    },
-    {
-      "title": "Langlois — Dazira",
-      "link": "https://www.fragrantica.com/perfume/Langlois/Dazira-150343.html",
-      "description": "New perfume listing: Dazira by Langlois.",
-      "category": "New Perfumes",
-      "author": "Langlois",
-      "published": 1797410120
-    },
-    {
-      "title": "Langlois — Truflor Lilac",
-      "link": "https://www.fragrantica.com/perfume/Langlois/Truflor-Lilac-150342.html",
-      "description": "New perfume listing: Truflor Lilac by Langlois.",
-      "category": "New Perfumes",
-      "author": "Langlois",
-      "published": 1797410120
-    },
-    {
-      "title": "Langlois — Persian Lilac",
-      "link": "https://www.fragrantica.com/perfume/Langlois/Persian-Lilac-150340.html",
-      "description": "New perfume listing: Persian Lilac by Langlois.",
-      "category": "New Perfumes",
-      "author": "Langlois",
-      "published": 1797410120
-    },
-    {
-      "title": "Langlois — Cara Nome",
-      "link": "https://www.fragrantica.com/perfume/Langlois/Cara-Nome-150339.html",
-      "description": "New perfume listing: Cara Nome by Langlois.",
-      "category": "New Perfumes",
-      "author": "Langlois",
-      "published": 1797410120
-    },
-    {
-      "title": "Osmophore — Wood Worker",
-      "link": "https://www.fragrantica.com/perfume/Osmophore/Wood-Worker-150328.html",
-      "description": "New perfume listing: Wood Worker by Osmophore.",
-      "category": "New Perfumes",
-      "author": "Osmophore",
-      "published": 1797410120
-    },
-    {
-      "title": "Osmophore — Love In The Tall Grass",
-      "link": "https://www.fragrantica.com/perfume/Osmophore/Love-In-The-Tall-Grass-150327.html",
-      "description": "New perfume listing: Love In The Tall Grass by Osmophore.",
-      "category": "New Perfumes",
-      "author": "Osmophore",
-      "published": 1797410120
-    },
-    {
-      "title": "Osmophore — Beautiful Earth",
-      "link": "https://www.fragrantica.com/perfume/Osmophore/Beautiful-Earth-150326.html",
-      "description": "New perfume listing: Beautiful Earth by Osmophore.",
-      "category": "New Perfumes",
-      "author": "Osmophore",
-      "published": 1797410120
-    },
-    {
-      "title": "Maison Saphar — L'Été Indien",
-      "link": "https://www.fragrantica.com/perfume/Maison-Saphar/L-Ete-Indien-150324.html",
-      "description": "New perfume listing: L'Été Indien by Maison Saphar.",
-      "category": "New Perfumes",
-      "author": "Maison Saphar",
-      "published": 1797410120
-    },
-    {
-      "title": "Maison Saphar — MÉHARÉES",
-      "link": "https://www.fragrantica.com/perfume/Maison-Saphar/MEHAREES-150323.html",
-      "description": "New perfume listing: MÉHARÉES by Maison Saphar.",
-      "category": "New Perfumes",
-      "author": "Maison Saphar",
-      "published": 1797410120
-    },
-    {
-      "title": "Maison Saphar — London Velours",
-      "link": "https://www.fragrantica.com/perfume/Maison-Saphar/London-Velours-150322.html",
-      "description": "New perfume listing: London Velours by Maison Saphar.",
-      "category": "New Perfumes",
-      "author": "Maison Saphar",
-      "published": 1797410120
-    },
-    {
-      "title": "Jean Marc Paris — I Love U Cherry Crush",
-      "link": "https://www.fragrantica.com/perfume/Jean-Marc-Paris/I-Love-U-Cherry-Crush-150317.html",
-      "description": "New perfume listing: I Love U Cherry Crush by Jean Marc Paris.",
-      "category": "New Perfumes",
-      "author": "Jean Marc Paris",
       "published": 1797410120
     }
   ]
