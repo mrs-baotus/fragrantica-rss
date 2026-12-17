@@ -1,6 +1,30 @@
 {
   "news": [
     {
+      "title": "Tulpa Club x Cowboy Bebop: Partnership Results in New Series of Releases",
+      "link": "https://www.fragrantica.com/news/Tulpa-Club-x-Cowboy-Bebop-Partnership-Results-in-New-Series-of-Releases-26878.html",
+      "description": "The first in a three-fragrance collab interprets a Cowboy Bebop episode through scent.",
+      "category": "Fragrance News",
+      "author": "Adam Forziati",
+      "published": 1797536284
+    },
+    {
+      "title": "Oriflame Has Presented the Last Niche Scents of the Year in Their Top Scents Collection",
+      "link": "https://www.fragrantica.com/news/Oriflame-Has-Presented-the-Last-Niche-Scents-of-the-Year-in-Their-Top-Scents-Collection-26877.html",
+      "description": "The latest fragrances from The Top Scents Collection are Prima Vanilla and Moon Mood.",
+      "category": "Fragrance Reviews",
+      "author": "Iulia Halatz",
+      "published": 1797523503
+    },
+    {
+      "title": "Trussardi Uomo: The First Masculine Cologne of the Brand",
+      "link": "https://www.fragrantica.com/news/Trussardi-Uomo-The-First-Masculine-Cologne-of-the-Brand-26876.html",
+      "description": "The Man in Black of 1983.",
+      "category": "Vintages",
+      "author": "Sergey Borisov",
+      "published": 1797515764
+    },
+    {
       "title": "Spoturno introduced Spoturno 1917, a Modern Chypre",
       "link": "https://www.fragrantica.com/news/Spoturno-introduced-Spoturno-1917-a-Modern-Chypre-26875.html",
       "description": "On December 16th, Spoturno unveiled its new creation, Spoturno 1917 Eau de Parfum, inspired by the famous and only Chypre.",
@@ -775,33 +799,57 @@
       "category": "Video",
       "author": "Columns",
       "published": 1796429343
-    },
-    {
-      "title": "Polaris: The List of Exhibitors and a Few Thoughts on the Event",
-      "link": "https://www.fragrantica.com/news/Polaris-The-List-of-Exhibitors-and-a-Few-Thoughts-on-the-Event-26778.html",
-      "description": "Polaris Olfactive Week has just wrapped up. The Fragrantica team came to some conclusions.",
-      "category": "Art Books Events",
-      "author": "Svetlana Lozovaya",
-      "published": 1796421015
-    },
-    {
-      "title": "Burberry Her Wisteria",
-      "link": "https://www.fragrantica.com/news/Burberry-Her-Wisteria-26777.html",
-      "description": "Burberry expands its Burberry Her fragrance collection with Burberry Her Wisteria Eau de Parfum, a new interpretation of the original fragrance introduced in 2018.",
-      "category": "New Fragrances",
-      "author": "Sanja Pekić",
-      "published": 1796414703
-    },
-    {
-      "title": "Coty Ambre Antique: Echoes of a Bygone Era",
-      "link": "https://www.fragrantica.com/news/Coty-Ambre-Antique-Echoes-of-a-Bygone-Era-26776.html",
-      "description": "We continue our exploration of the legendary amber fragrance.",
-      "category": "Columns",
-      "author": "Galina Anni",
-      "published": 1796409123
     }
   ],
   "perfumes": [
+    {
+      "title": "Dasein — Winter White",
+      "link": "https://www.fragrantica.com/perfume/Dasein/Winter-White-150424.html",
+      "description": "New perfume listing: Winter White by Dasein.",
+      "category": "New Perfumes",
+      "author": "Dasein",
+      "published": 1797545205
+    },
+    {
+      "title": "DejaVous — Éclat de Nuit",
+      "link": "https://www.fragrantica.com/perfume/DejaVous/Eclat-de-Nuit-150423.html",
+      "description": "New perfume listing: Éclat de Nuit by DejaVous.",
+      "category": "New Perfumes",
+      "author": "DejaVous",
+      "published": 1797545205
+    },
+    {
+      "title": "ånd fragrances — Fåyre",
+      "link": "https://www.fragrantica.com/perfume/aand-fragrances/Faayre-150422.html",
+      "description": "New perfume listing: Fåyre by ånd fragrances.",
+      "category": "New Perfumes",
+      "author": "ånd fragrances",
+      "published": 1797545205
+    },
+    {
+      "title": "NinaMoire — Soie Moire",
+      "link": "https://www.fragrantica.com/perfume/NinaMoire/Soie-Moire-150421.html",
+      "description": "New perfume listing: Soie Moire by NinaMoire.",
+      "category": "New Perfumes",
+      "author": "NinaMoire",
+      "published": 1797545205
+    },
+    {
+      "title": "Bruno Perrucci Parfums — L'Acquazzone",
+      "link": "https://www.fragrantica.com/perfume/Bruno-Perrucci-Parfums/L-Acquazzone-150419.html",
+      "description": "New perfume listing: L'Acquazzone by Bruno Perrucci Parfums.",
+      "category": "New Perfumes",
+      "author": "Bruno Perrucci Parfums",
+      "published": 1797545205
+    },
+    {
+      "title": "LOVE HYGGE — Little Daisy",
+      "link": "https://www.fragrantica.com/perfume/LOVE-HYGGE/Little-Daisy-150420.html",
+      "description": "New perfume listing: Little Daisy by LOVE HYGGE.",
+      "category": "New Perfumes",
+      "author": "LOVE HYGGE",
+      "published": 1797545205
+    },
     {
       "title": "Bujairami — Dilemma",
       "link": "https://www.fragrantica.com/perfume/Bujairami/Dilemma-150417.html",
@@ -1552,54 +1600,6 @@
       "description": "New perfume listing: Dominion Extrait de Parfum by NAMAN MASTERY.",
       "category": "New Perfumes",
       "author": "NAMAN MASTERY",
-      "published": 1797410120
-    },
-    {
-      "title": "Langlois — Shari",
-      "link": "https://www.fragrantica.com/perfume/Langlois/Shari-150352.html",
-      "description": "New perfume listing: Shari by Langlois.",
-      "category": "New Perfumes",
-      "author": "Langlois",
-      "published": 1797410120
-    },
-    {
-      "title": "Langlois — Juneve",
-      "link": "https://www.fragrantica.com/perfume/Langlois/Juneve-150351.html",
-      "description": "New perfume listing: Juneve by Langlois.",
-      "category": "New Perfumes",
-      "author": "Langlois",
-      "published": 1797410120
-    },
-    {
-      "title": "Langlois — Truflor Arbutus",
-      "link": "https://www.fragrantica.com/perfume/Langlois/Truflor-Arbutus-150350.html",
-      "description": "New perfume listing: Truflor Arbutus by Langlois.",
-      "category": "New Perfumes",
-      "author": "Langlois",
-      "published": 1797410120
-    },
-    {
-      "title": "Langlois — Truflor Lily",
-      "link": "https://www.fragrantica.com/perfume/Langlois/Truflor-Lily-150349.html",
-      "description": "New perfume listing: Truflor Lily by Langlois.",
-      "category": "New Perfumes",
-      "author": "Langlois",
-      "published": 1797410120
-    },
-    {
-      "title": "Langlois — Cœur d'Or",
-      "link": "https://www.fragrantica.com/perfume/Langlois/Coeur-d-Or-150348.html",
-      "description": "New perfume listing: Cœur d'Or by Langlois.",
-      "category": "New Perfumes",
-      "author": "Langlois",
-      "published": 1797410120
-    },
-    {
-      "title": "Langlois — Georgia Rose",
-      "link": "https://www.fragrantica.com/perfume/Langlois/Georgia-Rose-150347.html",
-      "description": "New perfume listing: Georgia Rose by Langlois.",
-      "category": "New Perfumes",
-      "author": "Langlois",
       "published": 1797410120
     }
   ]
