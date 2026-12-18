@@ -1,6 +1,30 @@
 {
   "news": [
     {
+      "title": "Amouage’s Decision 42: Bisch’s Paintings Become Perfume",
+      "link": "https://www.fragrantica.com/news/Amouage-s-Decision-42-Bisch-s-Paintings-Become-Perfume-26881.html",
+      "description": "Hulky, android incense.",
+      "category": "Fragrance Reviews",
+      "author": "Eddie Bulliqi",
+      "published": 1797566584
+    },
+    {
+      "title": "Le NEZ TV Show: An Interview with Sarah Bouasse, Journalist, Author, and Judge on the Show",
+      "link": "https://www.fragrantica.com/news/Le-NEZ-TV-Show-An-Interview-with-Sarah-Bouasse-Journalist-Author-and-Judge-on-the-Show-26880.html",
+      "description": "[Behind the scenes]: Sarah Bouasse sheds light on the genesis of the first talent show dedicated to perfume.",
+      "category": "Interviews",
+      "author": "Sophie Normand",
+      "published": 1797556624
+    },
+    {
+      "title": "Ligyes: Four Stories of a Land",
+      "link": "https://www.fragrantica.com/news/Ligyes-Four-Stories-of-a-Land-26879.html",
+      "description": "Genoa and its surroundings, from the blue of its waters to stories bordering on the impossible",
+      "category": "Columns",
+      "author": "Giulietta Ptoyan",
+      "published": 1797546304
+    },
+    {
       "title": "Tulpa Club x Cowboy Bebop: Partnership Results in New Series of Releases",
       "link": "https://www.fragrantica.com/news/Tulpa-Club-x-Cowboy-Bebop-Partnership-Results-in-New-Series-of-Releases-26878.html",
       "description": "The first in a three-fragrance collab interprets a Cowboy Bebop episode through scent.",
@@ -775,33 +799,65 @@
       "category": "Fragrantica",
       "author": "Elena Knezevic",
       "published": 1796456154
-    },
-    {
-      "title": "Fragrance Myth Busting: The Truth Behind Scent",
-      "link": "https://www.fragrantica.com/news/Fragrance-Myth-Busting-The-Truth-Behind-Scent-26781.html",
-      "description": "A deep discussion with David from TOSKOVAT during a workshop exploring common myths in perfumery. From longevity and projection to over-spraying...",
-      "category": "Art Books Events",
-      "author": "Iulia Halatz",
-      "published": 1796449503
-    },
-    {
-      "title": "Mouillette d’Argent Celebrates its X Edition With IRIS as The Star Ingredient",
-      "link": "https://www.fragrantica.com/news/Mouillette-d-Argent-Celebrates-its-X-Edition-With-IRIS-as-The-Star-Ingredient-26780.html",
-      "description": "Call for the 10th International Perfumery Contest: registration is now open until February 15, 2027.",
-      "category": "Art Books Events",
-      "author": "Dariia Fessalonika",
-      "published": 1796440623
-    },
-    {
-      "title": "Clones and the Market: When Copying Comes at a Cost",
-      "link": "https://www.fragrantica.com/news/Clones-and-the-Market-When-Copying-Comes-at-a-Cost-26779.html",
-      "description": "The fragrance industry's biggest secret is rather mundane: both the original and the copy are essentially made by the same person, on the same salary. Not a shred of romance in it.",
-      "category": "Video",
-      "author": "Columns",
-      "published": 1796429343
     }
   ],
   "perfumes": [
+    {
+      "title": "KSV — Love Me More Mist",
+      "link": "https://www.fragrantica.com/perfume/KSV/Love-Me-More-Mist-150431.html",
+      "description": "New perfume listing: Love Me More Mist by KSV.",
+      "category": "New Perfumes",
+      "author": "KSV",
+      "published": 1797571520
+    },
+    {
+      "title": "KSV — Day Glow Mist",
+      "link": "https://www.fragrantica.com/perfume/KSV/Day-Glow-Mist-150430.html",
+      "description": "New perfume listing: Day Glow Mist by KSV.",
+      "category": "New Perfumes",
+      "author": "KSV",
+      "published": 1797571520
+    },
+    {
+      "title": "KAID by Mohammed Alhajri — Ghalia Fahad",
+      "link": "https://www.fragrantica.com/perfume/KAID-by-Mohammed-Alhajri/Ghalia-Fahad-150429.html",
+      "description": "New perfume listing: Ghalia Fahad by KAID by Mohammed Alhajri.",
+      "category": "New Perfumes",
+      "author": "KAID by Mohammed Alhajri",
+      "published": 1797571520
+    },
+    {
+      "title": "KAID by Mohammed Alhajri — Ousan",
+      "link": "https://www.fragrantica.com/perfume/KAID-by-Mohammed-Alhajri/Ousan-150428.html",
+      "description": "New perfume listing: Ousan by KAID by Mohammed Alhajri.",
+      "category": "New Perfumes",
+      "author": "KAID by Mohammed Alhajri",
+      "published": 1797571520
+    },
+    {
+      "title": "KAID by Mohammed Alhajri — Iris Garden",
+      "link": "https://www.fragrantica.com/perfume/KAID-by-Mohammed-Alhajri/Iris-Garden-150427.html",
+      "description": "New perfume listing: Iris Garden by KAID by Mohammed Alhajri.",
+      "category": "New Perfumes",
+      "author": "KAID by Mohammed Alhajri",
+      "published": 1797571520
+    },
+    {
+      "title": "KAID by Mohammed Alhajri — Classic Fougere",
+      "link": "https://www.fragrantica.com/perfume/KAID-by-Mohammed-Alhajri/Classic-Fougere-150426.html",
+      "description": "New perfume listing: Classic Fougere by KAID by Mohammed Alhajri.",
+      "category": "New Perfumes",
+      "author": "KAID by Mohammed Alhajri",
+      "published": 1797571520
+    },
+    {
+      "title": "KAID by Mohammed Alhajri — Ylang-Ylang",
+      "link": "https://www.fragrantica.com/perfume/KAID-by-Mohammed-Alhajri/Ylang-Ylang-150425.html",
+      "description": "New perfume listing: Ylang-Ylang by KAID by Mohammed Alhajri.",
+      "category": "New Perfumes",
+      "author": "KAID by Mohammed Alhajri",
+      "published": 1797571520
+    },
     {
       "title": "Dasein — Winter White",
       "link": "https://www.fragrantica.com/perfume/Dasein/Winter-White-150424.html",
@@ -1544,62 +1600,6 @@
       "description": "New perfume listing: 340 Classic by AMBRA.",
       "category": "New Perfumes",
       "author": "AMBRA",
-      "published": 1797410120
-    },
-    {
-      "title": "NAMAN MASTERY — Horizon Extrait de Parfum",
-      "link": "https://www.fragrantica.com/perfume/NAMAN-MASTERY/Horizon-Extrait-de-Parfum-150306.html",
-      "description": "New perfume listing: Horizon Extrait de Parfum by NAMAN MASTERY.",
-      "category": "New Perfumes",
-      "author": "NAMAN MASTERY",
-      "published": 1797410120
-    },
-    {
-      "title": "NAMAN MASTERY — Intrigue Extrait de Parfum",
-      "link": "https://www.fragrantica.com/perfume/NAMAN-MASTERY/Intrigue-Extrait-de-Parfum-150305.html",
-      "description": "New perfume listing: Intrigue Extrait de Parfum by NAMAN MASTERY.",
-      "category": "New Perfumes",
-      "author": "NAMAN MASTERY",
-      "published": 1797410120
-    },
-    {
-      "title": "Le Cid — Spice Route",
-      "link": "https://www.fragrantica.com/perfume/Le-Cid/Spice-Route-150302.html",
-      "description": "New perfume listing: Spice Route by Le Cid.",
-      "category": "New Perfumes",
-      "author": "Le Cid",
-      "published": 1797410120
-    },
-    {
-      "title": "DKHOUN — Desert Musk",
-      "link": "https://www.fragrantica.com/perfume/DKHOUN/Desert-Musk-150298.html",
-      "description": "New perfume listing: Desert Musk by DKHOUN.",
-      "category": "New Perfumes",
-      "author": "DKHOUN",
-      "published": 1797410120
-    },
-    {
-      "title": "Carolina Herrera — 212 Pistachio Baby",
-      "link": "https://www.fragrantica.com/perfume/Carolina-Herrera/212-Pistachio-Baby-150291.html",
-      "description": "New perfume listing: 212 Pistachio Baby by Carolina Herrera.",
-      "category": "New Perfumes",
-      "author": "Carolina Herrera",
-      "published": 1797410120
-    },
-    {
-      "title": "Carolina Herrera — 212 Miss Mallow",
-      "link": "https://www.fragrantica.com/perfume/Carolina-Herrera/212-Miss-Mallow-150290.html",
-      "description": "New perfume listing: 212 Miss Mallow by Carolina Herrera.",
-      "category": "New Perfumes",
-      "author": "Carolina Herrera",
-      "published": 1797410120
-    },
-    {
-      "title": "NAMAN MASTERY — Dominion Extrait de Parfum",
-      "link": "https://www.fragrantica.com/perfume/NAMAN-MASTERY/Dominion-Extrait-de-Parfum-150289.html",
-      "description": "New perfume listing: Dominion Extrait de Parfum by NAMAN MASTERY.",
-      "category": "New Perfumes",
-      "author": "NAMAN MASTERY",
       "published": 1797410120
     }
   ]
