@@ -1,6 +1,22 @@
 {
   "news": [
     {
+      "title": "Euphorium Brooklyn Launched Rêve Vert",
+      "link": "https://www.fragrantica.com/news/Euphorium-Brooklyn-Launched-Reve-Vert-26900.html",
+      "description": "Inspired by the “Rêve Vert” or “Green Dream” of 19th-century European Absinthe culture and the Decadent art movement that visualized them.",
+      "category": "New Fragrances",
+      "author": "Bella van der Weerd",
+      "published": 1797765843
+    },
+    {
+      "title": "My Sampling Sessions - Part 3",
+      "link": "https://www.fragrantica.com/news/My-Sampling-Sessions-Part-3-26899.html",
+      "description": "This newfound experience has been really great for me.",
+      "category": "Columns",
+      "author": "Dr Ruqayya Abba Tofa",
+      "published": 1797754384
+    },
+    {
       "title": "FRAGRANCE DU BOIS Forbidden Plum Oud Extrait Review",
       "link": "https://www.fragrantica.com/news/FRAGRANCE-DU-BOIS-Forbidden-Plum-Oud-Extrait-Review-26898.html",
       "description": "\"Something old, something new, something borrowed, something blue\", and it's not about a wedding!",
@@ -783,25 +799,121 @@
       "category": "New Fragrances",
       "author": "Stefanie Jähn",
       "published": 1796686203
-    },
-    {
-      "title": "Jean Couturier Neroli Nectar",
-      "link": "https://www.fragrantica.com/news/Jean-Couturier-Neroli-Nectar-26800.html",
-      "description": "The luminous tones of neroli in a new edition from the Collection Aromatique line.",
-      "category": "New Fragrances",
-      "author": "Miguel Matos",
-      "published": 1796679003
-    },
-    {
-      "title": "Bois Blanc By Arabiyat Prestige: Trees Under Snow",
-      "link": "https://www.fragrantica.com/news/Bois-Blanc-By-Arabiyat-Prestige-Trees-Under-Snow-26799.html",
-      "description": "Do people in hot countries dream of snow-covered trees?",
-      "category": "New Fragrances",
-      "author": "Sergey Borisov",
-      "published": 1796672643
     }
   ],
   "perfumes": [
+    {
+      "title": "Y25 — Suimon",
+      "link": "https://www.fragrantica.com/perfume/Y25/Suimon-150676.html",
+      "description": "New perfume listing: Suimon by Y25.",
+      "category": "New Perfumes",
+      "author": "Y25",
+      "published": 1797769172
+    },
+    {
+      "title": "Y25 — Ash",
+      "link": "https://www.fragrantica.com/perfume/Y25/Ash-150675.html",
+      "description": "New perfume listing: Ash by Y25.",
+      "category": "New Perfumes",
+      "author": "Y25",
+      "published": 1797769172
+    },
+    {
+      "title": "Y25 — Sol",
+      "link": "https://www.fragrantica.com/perfume/Y25/Sol-150674.html",
+      "description": "New perfume listing: Sol by Y25.",
+      "category": "New Perfumes",
+      "author": "Y25",
+      "published": 1797769172
+    },
+    {
+      "title": "Y25 — Still",
+      "link": "https://www.fragrantica.com/perfume/Y25/Still-150673.html",
+      "description": "New perfume listing: Still by Y25.",
+      "category": "New Perfumes",
+      "author": "Y25",
+      "published": 1797769172
+    },
+    {
+      "title": "Gabe Gordon — Frostbite",
+      "link": "https://www.fragrantica.com/perfume/Gabe-Gordon/Frostbite-150672.html",
+      "description": "New perfume listing: Frostbite by Gabe Gordon.",
+      "category": "New Perfumes",
+      "author": "Gabe Gordon",
+      "published": 1797769172
+    },
+    {
+      "title": "VLAVADANI — О, град Петра, Мне сердцу милый (Oh, Peter’s City, My Heart’s Embrace)",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/O-grad-Petra-Mne-serdcu-milyj-Oh-Peter-s-City-My-Heart-s-Embrace-150604.html",
+      "description": "New perfume listing: О, град Петра, Мне сердцу милый (Oh, Peter’s City, My Heart’s Embrace) by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797769172
+    },
+    {
+      "title": "VLAVADANI — Вятские Поляны (Vyatskie Polyany)",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Vatskie-Polany-Vyatskie-Polyany-150602.html",
+      "description": "New perfume listing: Вятские Поляны (Vyatskie Polyany) by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797769172
+    },
+    {
+      "title": "VLAVADANI — Moscow Arbat",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Moscow-Arbat-150601.html",
+      "description": "New perfume listing: Moscow Arbat by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797769172
+    },
+    {
+      "title": "VLAVADANI — Mogadishu",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Mogadishu-150600.html",
+      "description": "New perfume listing: Mogadishu by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797769172
+    },
+    {
+      "title": "VLAVADANI — Expanse",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Expanse-150598.html",
+      "description": "New perfume listing: Expanse by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797769172
+    },
+    {
+      "title": "LOVE HYGGE — Misty Jasmine",
+      "link": "https://www.fragrantica.com/perfume/LOVE-HYGGE/Misty-Jasmine-150597.html",
+      "description": "New perfume listing: Misty Jasmine by LOVE HYGGE.",
+      "category": "New Perfumes",
+      "author": "LOVE HYGGE",
+      "published": 1797769172
+    },
+    {
+      "title": "LOVE HYGGE — Destined Love",
+      "link": "https://www.fragrantica.com/perfume/LOVE-HYGGE/Destined-Love-150596.html",
+      "description": "New perfume listing: Destined Love by LOVE HYGGE.",
+      "category": "New Perfumes",
+      "author": "LOVE HYGGE",
+      "published": 1797769172
+    },
+    {
+      "title": "LOVE HYGGE — Purple Encounter",
+      "link": "https://www.fragrantica.com/perfume/LOVE-HYGGE/Purple-Encounter-150595.html",
+      "description": "New perfume listing: Purple Encounter by LOVE HYGGE.",
+      "category": "New Perfumes",
+      "author": "LOVE HYGGE",
+      "published": 1797769172
+    },
+    {
+      "title": "LOVE HYGGE — Dawn of Miracle",
+      "link": "https://www.fragrantica.com/perfume/LOVE-HYGGE/Dawn-of-Miracle-150594.html",
+      "description": "New perfume listing: Dawn of Miracle by LOVE HYGGE.",
+      "category": "New Perfumes",
+      "author": "LOVE HYGGE",
+      "published": 1797769172
+    },
     {
       "title": "d'Annam — Japanese Whiskey",
       "link": "https://www.fragrantica.com/perfume/d-Annam/Japanese-Whiskey-150671.html",
@@ -1486,118 +1598,6 @@
       "title": "Al-Maham — Conqueror",
       "link": "https://www.fragrantica.com/perfume/Al-Maham/Conqueror-150560.html",
       "description": "New perfume listing: Conqueror by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1797657285
-    },
-    {
-      "title": "Al-Maham — Coconut Parfait",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Coconut-Parfait-150559.html",
-      "description": "New perfume listing: Coconut Parfait by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1797657285
-    },
-    {
-      "title": "Al-Maham — Coco Berry Delight",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Coco-Berry-Delight-150558.html",
-      "description": "New perfume listing: Coco Berry Delight by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1797657285
-    },
-    {
-      "title": "Al-Maham — Coastal Bloom",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Coastal-Bloom-150557.html",
-      "description": "New perfume listing: Coastal Bloom by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1797657285
-    },
-    {
-      "title": "Al-Maham — Citrus Infusion",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Citrus-Infusion-150556.html",
-      "description": "New perfume listing: Citrus Infusion by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1797657285
-    },
-    {
-      "title": "Al-Maham — Cinnabar",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Cinnabar-150555.html",
-      "description": "New perfume listing: Cinnabar by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1797657285
-    },
-    {
-      "title": "Al-Maham — Citronella Grass",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Citronella-Grass-150554.html",
-      "description": "New perfume listing: Citronella Grass by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1797657285
-    },
-    {
-      "title": "Al-Maham — Christmas Eve",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Christmas-Eve-150553.html",
-      "description": "New perfume listing: Christmas Eve by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1797657285
-    },
-    {
-      "title": "Al-Maham — Chill By the Pacific",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Chill-By-the-Pacific-150552.html",
-      "description": "New perfume listing: Chill By the Pacific by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1797657285
-    },
-    {
-      "title": "Al-Maham — Celtic Tree",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Celtic-Tree-150551.html",
-      "description": "New perfume listing: Celtic Tree by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1797657285
-    },
-    {
-      "title": "Al-Maham — Celestial",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Celestial-150550.html",
-      "description": "New perfume listing: Celestial by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1797657285
-    },
-    {
-      "title": "Al-Maham — Cask & Smoke",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Cask-Smoke-150549.html",
-      "description": "New perfume listing: Cask & Smoke by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1797657285
-    },
-    {
-      "title": "Al-Maham — Casino Royale Night",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Casino-Royale-Night-150548.html",
-      "description": "New perfume listing: Casino Royale Night by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1797657285
-    },
-    {
-      "title": "Al-Maham — Casino Royal Extrait",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Casino-Royal-Extrait-150547.html",
-      "description": "New perfume listing: Casino Royal Extrait by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1797657285
-    },
-    {
-      "title": "Al-Maham — Caramelo",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Caramelo-150546.html",
-      "description": "New perfume listing: Caramelo by Al-Maham.",
       "category": "New Perfumes",
       "author": "Al-Maham",
       "published": 1797657285
