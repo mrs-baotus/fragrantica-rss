@@ -1,6 +1,22 @@
 {
   "news": [
     {
+      "title": "Two Exclusives Launched by Memo Paris",
+      "link": "https://www.fragrantica.com/news/Two-Exclusives-Launched-by-Memo-Paris-26907.html",
+      "description": "West 34 is exclusive to Macy’s Herald Square and Odéon Sunset is an online and boutique exclusive",
+      "category": "New Fragrances",
+      "author": "Nicola Thomis",
+      "published": 1797865084
+    },
+    {
+      "title": "Parfums Dusita Mocha Absolu: Horse Hay, Black Tea, Condensed Milk",
+      "link": "https://www.fragrantica.com/news/Parfums-Dusita-Mocha-Absolu-Horse-Hay-Black-Tea-Condensed-Milk-26906.html",
+      "description": "A brilliant opening statement",
+      "category": "Fragrance Reviews",
+      "author": "Eddie Bulliqi",
+      "published": 1797847564
+    },
+    {
       "title": "Insomnia by Francesca Bianchi: You Did Everything Right!",
       "link": "https://www.fragrantica.com/news/Insomnia-by-Francesca-Bianchi-You-Did-Everything-Right-26905.html",
       "description": "A message from the perfumer to her past self, 10 years ago.",
@@ -783,25 +799,529 @@
       "category": "Vintages",
       "author": "Sergey Borisov",
       "published": 1796758444
-    },
-    {
-      "title": "SCENTED LAMENT: \"BLASTED BLOOM\" AND \"BLASTED HEATH\" BY PENHALIGON’S",
-      "link": "https://www.fragrantica.com/news/SCENTED-LAMENT-BLASTED-BLOOM-AND-BLASTED-HEATH-BY-PENHALIGON-S-26807.html",
-      "description": "Pristine, natural freshness in an old-fashioned spirit.",
-      "category": "Fragrance Reviews",
-      "author": "Alex (Sane-Witch) Osipov",
-      "published": 1796746872
-    },
-    {
-      "title": "Vol d’Abaris by Lorenzo Villoresi: Not Your Usual Vanilla",
-      "link": "https://www.fragrantica.com/news/Vol-d-Abaris-by-Lorenzo-Villoresi-Not-Your-Usual-Vanilla-26806.html",
-      "description": "A panacea for those tired of the arrogance of modern perfumery",
-      "category": "Niche Fragrances",
-      "author": "Giulietta Ptoyan",
-      "published": 1796746755
     }
   ],
   "perfumes": [
+    {
+      "title": "Kenz de Rasasi — Hawas Ice Ultradose",
+      "link": "https://www.fragrantica.com/perfume/Kenz-de-Rasasi/Hawas-Ice-Ultradose-150843.html",
+      "description": "New perfume listing: Hawas Ice Ultradose by Kenz de Rasasi.",
+      "category": "New Perfumes",
+      "author": "Kenz de Rasasi",
+      "published": 1797866741
+    },
+    {
+      "title": "Kenz de Rasasi — Hawas Ice Frost",
+      "link": "https://www.fragrantica.com/perfume/Kenz-de-Rasasi/Hawas-Ice-Frost-150841.html",
+      "description": "New perfume listing: Hawas Ice Frost by Kenz de Rasasi.",
+      "category": "New Perfumes",
+      "author": "Kenz de Rasasi",
+      "published": 1797866741
+    },
+    {
+      "title": "The Scent Baker — Chantilly Kiss",
+      "link": "https://www.fragrantica.com/perfume/The-Scent-Baker/Chantilly-Kiss-150839.html",
+      "description": "New perfume listing: Chantilly Kiss by The Scent Baker.",
+      "category": "New Perfumes",
+      "author": "The Scent Baker",
+      "published": 1797866741
+    },
+    {
+      "title": "The Scent Baker — Butter Than Ever",
+      "link": "https://www.fragrantica.com/perfume/The-Scent-Baker/Butter-Than-Ever-150837.html",
+      "description": "New perfume listing: Butter Than Ever by The Scent Baker.",
+      "category": "New Perfumes",
+      "author": "The Scent Baker",
+      "published": 1797866741
+    },
+    {
+      "title": "The Scent Baker — Lycheeto",
+      "link": "https://www.fragrantica.com/perfume/The-Scent-Baker/Lycheeto-150834.html",
+      "description": "New perfume listing: Lycheeto by The Scent Baker.",
+      "category": "New Perfumes",
+      "author": "The Scent Baker",
+      "published": 1797866741
+    },
+    {
+      "title": "ge Beauty — Melon, Peony and White Musk",
+      "link": "https://www.fragrantica.com/perfume/ge-Beauty/Melon-Peony-and-White-Musk-150829.html",
+      "description": "New perfume listing: Melon, Peony and White Musk by ge Beauty.",
+      "category": "New Perfumes",
+      "author": "ge Beauty",
+      "published": 1797866741
+    },
+    {
+      "title": "Cerchi Nell’Acqua — Candy Apple",
+      "link": "https://www.fragrantica.com/perfume/Cerchi-Nell-Acqua/Candy-Apple-150825.html",
+      "description": "New perfume listing: Candy Apple by Cerchi Nell’Acqua.",
+      "category": "New Perfumes",
+      "author": "Cerchi Nell’Acqua",
+      "published": 1797866741
+    },
+    {
+      "title": "Maison Wolf Parfumeur — Crêpes Suzette",
+      "link": "https://www.fragrantica.com/perfume/Maison-Wolf-Parfumeur/Crepes-Suzette-150824.html",
+      "description": "New perfume listing: Crêpes Suzette by Maison Wolf Parfumeur.",
+      "category": "New Perfumes",
+      "author": "Maison Wolf Parfumeur",
+      "published": 1797866741
+    },
+    {
+      "title": "Shiro — Innocent Forte",
+      "link": "https://www.fragrantica.com/perfume/Shiro/Innocent-Forte-150823.html",
+      "description": "New perfume listing: Innocent Forte by Shiro.",
+      "category": "New Perfumes",
+      "author": "Shiro",
+      "published": 1797866741
+    },
+    {
+      "title": "Shiro — Find My Star",
+      "link": "https://www.fragrantica.com/perfume/Shiro/Find-My-Star-150822.html",
+      "description": "New perfume listing: Find My Star by Shiro.",
+      "category": "New Perfumes",
+      "author": "Shiro",
+      "published": 1797866741
+    },
+    {
+      "title": "Shiro — Warm Eden",
+      "link": "https://www.fragrantica.com/perfume/Shiro/Warm-Eden-150820.html",
+      "description": "New perfume listing: Warm Eden by Shiro.",
+      "category": "New Perfumes",
+      "author": "Shiro",
+      "published": 1797866741
+    },
+    {
+      "title": "Ramon Molvizar — New Era",
+      "link": "https://www.fragrantica.com/perfume/Ramon-Molvizar/New-Era-150818.html",
+      "description": "New perfume listing: New Era by Ramon Molvizar.",
+      "category": "New Perfumes",
+      "author": "Ramon Molvizar",
+      "published": 1797866741
+    },
+    {
+      "title": "Shiro — White",
+      "link": "https://www.fragrantica.com/perfume/Shiro/White-150817.html",
+      "description": "New perfume listing: White by Shiro.",
+      "category": "New Perfumes",
+      "author": "Shiro",
+      "published": 1797866741
+    },
+    {
+      "title": "Ramon Molvizar — Joya",
+      "link": "https://www.fragrantica.com/perfume/Ramon-Molvizar/Joya-150812.html",
+      "description": "New perfume listing: Joya by Ramon Molvizar.",
+      "category": "New Perfumes",
+      "author": "Ramon Molvizar",
+      "published": 1797866741
+    },
+    {
+      "title": "Ramon Molvizar — Garden of Eden",
+      "link": "https://www.fragrantica.com/perfume/Ramon-Molvizar/Garden-of-Eden-150802.html",
+      "description": "New perfume listing: Garden of Eden by Ramon Molvizar.",
+      "category": "New Perfumes",
+      "author": "Ramon Molvizar",
+      "published": 1797866741
+    },
+    {
+      "title": "Ramon Molvizar — Cupidon",
+      "link": "https://www.fragrantica.com/perfume/Ramon-Molvizar/Cupidon-150794.html",
+      "description": "New perfume listing: Cupidon by Ramon Molvizar.",
+      "category": "New Perfumes",
+      "author": "Ramon Molvizar",
+      "published": 1797866741
+    },
+    {
+      "title": "Bugatti Fashion — Fortuna Blue",
+      "link": "https://www.fragrantica.com/perfume/Bugatti-Fashion/Fortuna-Blue-150791.html",
+      "description": "New perfume listing: Fortuna Blue by Bugatti Fashion.",
+      "category": "New Perfumes",
+      "author": "Bugatti Fashion",
+      "published": 1797866741
+    },
+    {
+      "title": "Ramon Molvizar — Bois Regale",
+      "link": "https://www.fragrantica.com/perfume/Ramon-Molvizar/Bois-Regale-150790.html",
+      "description": "New perfume listing: Bois Regale by Ramon Molvizar.",
+      "category": "New Perfumes",
+      "author": "Ramon Molvizar",
+      "published": 1797866741
+    },
+    {
+      "title": "Ramon Molvizar — Antares",
+      "link": "https://www.fragrantica.com/perfume/Ramon-Molvizar/Antares-150789.html",
+      "description": "New perfume listing: Antares by Ramon Molvizar.",
+      "category": "New Perfumes",
+      "author": "Ramon Molvizar",
+      "published": 1797866741
+    },
+    {
+      "title": "Laverne — Impact",
+      "link": "https://www.fragrantica.com/perfume/Laverne/Impact-150788.html",
+      "description": "New perfume listing: Impact by Laverne.",
+      "category": "New Perfumes",
+      "author": "Laverne",
+      "published": 1797866741
+    },
+    {
+      "title": "Markat — Tune of Vanilla",
+      "link": "https://www.fragrantica.com/perfume/Markat/Tune-of-Vanilla-150787.html",
+      "description": "New perfume listing: Tune of Vanilla by Markat.",
+      "category": "New Perfumes",
+      "author": "Markat",
+      "published": 1797866741
+    },
+    {
+      "title": "Markat — Tune of Marshmallow",
+      "link": "https://www.fragrantica.com/perfume/Markat/Tune-of-Marshmallow-150786.html",
+      "description": "New perfume listing: Tune of Marshmallow by Markat.",
+      "category": "New Perfumes",
+      "author": "Markat",
+      "published": 1797866741
+    },
+    {
+      "title": "Markat — Tune of Lychee",
+      "link": "https://www.fragrantica.com/perfume/Markat/Tune-of-Lychee-150785.html",
+      "description": "New perfume listing: Tune of Lychee by Markat.",
+      "category": "New Perfumes",
+      "author": "Markat",
+      "published": 1797866741
+    },
+    {
+      "title": "Markat — Tune of Fleur",
+      "link": "https://www.fragrantica.com/perfume/Markat/Tune-of-Fleur-150784.html",
+      "description": "New perfume listing: Tune of Fleur by Markat.",
+      "category": "New Perfumes",
+      "author": "Markat",
+      "published": 1797866741
+    },
+    {
+      "title": "Markat — Tune of Candy",
+      "link": "https://www.fragrantica.com/perfume/Markat/Tune-of-Candy-150783.html",
+      "description": "New perfume listing: Tune of Candy by Markat.",
+      "category": "New Perfumes",
+      "author": "Markat",
+      "published": 1797866741
+    },
+    {
+      "title": "Markat — Tune of Apple",
+      "link": "https://www.fragrantica.com/perfume/Markat/Tune-of-Apple-150782.html",
+      "description": "New perfume listing: Tune of Apple by Markat.",
+      "category": "New Perfumes",
+      "author": "Markat",
+      "published": 1797866741
+    },
+    {
+      "title": "Markat — Top Collection Desire",
+      "link": "https://www.fragrantica.com/perfume/Markat/Top-Collection-Desire-150781.html",
+      "description": "New perfume listing: Top Collection Desire by Markat.",
+      "category": "New Perfumes",
+      "author": "Markat",
+      "published": 1797866741
+    },
+    {
+      "title": "Markat — Top Collection You",
+      "link": "https://www.fragrantica.com/perfume/Markat/Top-Collection-You-150780.html",
+      "description": "New perfume listing: Top Collection You by Markat.",
+      "category": "New Perfumes",
+      "author": "Markat",
+      "published": 1797866741
+    },
+    {
+      "title": "Markat — Top Collection Voyage",
+      "link": "https://www.fragrantica.com/perfume/Markat/Top-Collection-Voyage-150779.html",
+      "description": "New perfume listing: Top Collection Voyage by Markat.",
+      "category": "New Perfumes",
+      "author": "Markat",
+      "published": 1797866741
+    },
+    {
+      "title": "Markat — Top Collection Qissah",
+      "link": "https://www.fragrantica.com/perfume/Markat/Top-Collection-Qissah-150778.html",
+      "description": "New perfume listing: Top Collection Qissah by Markat.",
+      "category": "New Perfumes",
+      "author": "Markat",
+      "published": 1797866741
+    },
+    {
+      "title": "Markat — Top Collection Oros",
+      "link": "https://www.fragrantica.com/perfume/Markat/Top-Collection-Oros-150777.html",
+      "description": "New perfume listing: Top Collection Oros by Markat.",
+      "category": "New Perfumes",
+      "author": "Markat",
+      "published": 1797866741
+    },
+    {
+      "title": "Markat — Top Collection Nighty",
+      "link": "https://www.fragrantica.com/perfume/Markat/Top-Collection-Nighty-150776.html",
+      "description": "New perfume listing: Top Collection Nighty by Markat.",
+      "category": "New Perfumes",
+      "author": "Markat",
+      "published": 1797866741
+    },
+    {
+      "title": "Markat — Lara",
+      "link": "https://www.fragrantica.com/perfume/Markat/Lara-150775.html",
+      "description": "New perfume listing: Lara by Markat.",
+      "category": "New Perfumes",
+      "author": "Markat",
+      "published": 1797866741
+    },
+    {
+      "title": "Markat — Top Collection La Bella",
+      "link": "https://www.fragrantica.com/perfume/Markat/Top-Collection-La-Bella-150774.html",
+      "description": "New perfume listing: Top Collection La Bella by Markat.",
+      "category": "New Perfumes",
+      "author": "Markat",
+      "published": 1797866741
+    },
+    {
+      "title": "Markat — Top Collection Imagine",
+      "link": "https://www.fragrantica.com/perfume/Markat/Top-Collection-Imagine-150773.html",
+      "description": "New perfume listing: Top Collection Imagine by Markat.",
+      "category": "New Perfumes",
+      "author": "Markat",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Herbal Musk",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Herbal-Musk-150853.html",
+      "description": "New perfume listing: Herbal Musk by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Citrus Musk",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Citrus-Musk-150852.html",
+      "description": "New perfume listing: Citrus Musk by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Geminesse",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Geminesse-150851.html",
+      "description": "New perfume listing: Geminesse by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Spice Musk",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Spice-Musk-150850.html",
+      "description": "New perfume listing: Spice Musk by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Stevie B.",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Stevie-B-150849.html",
+      "description": "New perfume listing: Stevie B. by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Khará",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Khara-150848.html",
+      "description": "New perfume listing: Khará by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Rapport",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Rapport-150847.html",
+      "description": "New perfume listing: Rapport by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — The Female Factor",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/The-Female-Factor-150846.html",
+      "description": "New perfume listing: The Female Factor by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Wood Grains Greenwoods",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Wood-Grains-Greenwoods-150845.html",
+      "description": "New perfume listing: Wood Grains Greenwoods by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — L.A.",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/L-A-150844.html",
+      "description": "New perfume listing: L.A. by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Jet",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Jet-150842.html",
+      "description": "New perfume listing: Jet by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Magical Musk by Toujours Moi",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Magical-Musk-by-Toujours-Moi-150840.html",
+      "description": "New perfume listing: Magical Musk by Toujours Moi by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Gentlemen's Cologne",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Gentlemen-s-Cologne-150838.html",
+      "description": "New perfume listing: Gentlemen's Cologne by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Magic Beat - Unwind by Michael Jackson",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Magic-Beat-Unwind-by-Michael-Jackson-150836.html",
+      "description": "New perfume listing: Magic Beat - Unwind by Michael Jackson by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Magic Beat - Heartbeat by Michael Jackson",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Magic-Beat-Heartbeat-by-Michael-Jackson-150835.html",
+      "description": "New perfume listing: Magic Beat - Heartbeat by Michael Jackson by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Magic Beat Wildfire by Michael Jackson",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Magic-Beat-Wildfire-by-Michael-Jackson-150833.html",
+      "description": "New perfume listing: Magic Beat Wildfire by Michael Jackson by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Liaisons Intuition",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Liaisons-Intuition-150832.html",
+      "description": "New perfume listing: Liaisons Intuition by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Liaisons Desire",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Liaisons-Desire-150831.html",
+      "description": "New perfume listing: Liaisons Desire by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Liaisons Charade",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Liaisons-Charade-150830.html",
+      "description": "New perfume listing: Liaisons Charade by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Liaisons Heartbeat",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Liaisons-Heartbeat-150828.html",
+      "description": "New perfume listing: Liaisons Heartbeat by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Jaclyn Smith's California",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Jaclyn-Smith-s-California-150827.html",
+      "description": "New perfume listing: Jaclyn Smith's California by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — California for men",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/California-for-men-150826.html",
+      "description": "New perfume listing: California for men by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Locherber Milano — Azad Kashmere",
+      "link": "https://www.fragrantica.com/perfume/Locherber-Milano/Azad-Kashmere-150821.html",
+      "description": "New perfume listing: Azad Kashmere by Locherber Milano.",
+      "category": "New Perfumes",
+      "author": "Locherber Milano",
+      "published": 1797866741
+    },
+    {
+      "title": "Max Factor — Le Jardin Fleur de Rose",
+      "link": "https://www.fragrantica.com/perfume/Max-Factor/Le-Jardin-Fleur-de-Rose-150819.html",
+      "description": "New perfume listing: Le Jardin Fleur de Rose by Max Factor.",
+      "category": "New Perfumes",
+      "author": "Max Factor",
+      "published": 1797866741
+    },
+    {
+      "title": "Bonne Bell — Friday!",
+      "link": "https://www.fragrantica.com/perfume/Bonne-Bell/Friday-150816.html",
+      "description": "New perfume listing: Friday! by Bonne Bell.",
+      "category": "New Perfumes",
+      "author": "Bonne Bell",
+      "published": 1797866741
+    },
+    {
+      "title": "Bonne Bell — Cool Skin",
+      "link": "https://www.fragrantica.com/perfume/Bonne-Bell/Cool-Skin-150815.html",
+      "description": "New perfume listing: Cool Skin by Bonne Bell.",
+      "category": "New Perfumes",
+      "author": "Bonne Bell",
+      "published": 1797866741
+    },
+    {
+      "title": "Bonne Bell — Bottled Emotion Hopeful",
+      "link": "https://www.fragrantica.com/perfume/Bonne-Bell/Bottled-Emotion-Hopeful-150814.html",
+      "description": "New perfume listing: Bottled Emotion Hopeful by Bonne Bell.",
+      "category": "New Perfumes",
+      "author": "Bonne Bell",
+      "published": 1797866741
+    },
+    {
+      "title": "Bonne Bell — Bottled Emotion Sassy",
+      "link": "https://www.fragrantica.com/perfume/Bonne-Bell/Bottled-Emotion-Sassy-150813.html",
+      "description": "New perfume listing: Bottled Emotion Sassy by Bonne Bell.",
+      "category": "New Perfumes",
+      "author": "Bonne Bell",
+      "published": 1797866741
+    },
+    {
+      "title": "Bonne Bell — Bottled Emotion Playful",
+      "link": "https://www.fragrantica.com/perfume/Bonne-Bell/Bottled-Emotion-Playful-150811.html",
+      "description": "New perfume listing: Bottled Emotion Playful by Bonne Bell.",
+      "category": "New Perfumes",
+      "author": "Bonne Bell",
+      "published": 1797866741
+    },
+    {
+      "title": "Bonne Bell — Bottled Emotion Crazy",
+      "link": "https://www.fragrantica.com/perfume/Bonne-Bell/Bottled-Emotion-Crazy-150810.html",
+      "description": "New perfume listing: Bottled Emotion Crazy by Bonne Bell.",
+      "category": "New Perfumes",
+      "author": "Bonne Bell",
+      "published": 1797866741
+    },
     {
       "title": "Prada — Troubled Midnight",
       "link": "https://www.fragrantica.com/perfume/Prada/Troubled-Midnight-150750.html",
@@ -1081,526 +1601,6 @@
       "category": "New Perfumes",
       "author": "Al-Maham",
       "published": 1797802674
-    },
-    {
-      "title": "Al-Maham — Flames Unbound",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Flames-Unbound-150732.html",
-      "description": "New perfume listing: Flames Unbound by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1797802674
-    },
-    {
-      "title": "Al-Maham — Fern",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Fern-150731.html",
-      "description": "New perfume listing: Fern by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1797802674
-    },
-    {
-      "title": "Moshka — Mystic Aura",
-      "link": "https://www.fragrantica.com/perfume/Moshka/Mystic-Aura-150730.html",
-      "description": "New perfume listing: Mystic Aura by Moshka.",
-      "category": "New Perfumes",
-      "author": "Moshka",
-      "published": 1797802674
-    },
-    {
-      "title": "Moshka — Elation Bliss",
-      "link": "https://www.fragrantica.com/perfume/Moshka/Elation-Bliss-150729.html",
-      "description": "New perfume listing: Elation Bliss by Moshka.",
-      "category": "New Perfumes",
-      "author": "Moshka",
-      "published": 1797802674
-    },
-    {
-      "title": "Moshka — Earthy Soul",
-      "link": "https://www.fragrantica.com/perfume/Moshka/Earthy-Soul-150728.html",
-      "description": "New perfume listing: Earthy Soul by Moshka.",
-      "category": "New Perfumes",
-      "author": "Moshka",
-      "published": 1797802674
-    },
-    {
-      "title": "Moshka — Dihan",
-      "link": "https://www.fragrantica.com/perfume/Moshka/Dihan-150726.html",
-      "description": "New perfume listing: Dihan by Moshka.",
-      "category": "New Perfumes",
-      "author": "Moshka",
-      "published": 1797802674
-    },
-    {
-      "title": "Moshka — Saklan",
-      "link": "https://www.fragrantica.com/perfume/Moshka/Saklan-150725.html",
-      "description": "New perfume listing: Saklan by Moshka.",
-      "category": "New Perfumes",
-      "author": "Moshka",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — Sadan Eau de Parfum",
-      "link": "https://www.fragrantica.com/perfume/KSV/Sadan-Eau-de-Parfum-150724.html",
-      "description": "New perfume listing: Sadan Eau de Parfum by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — Princess Eau de Parfum",
-      "link": "https://www.fragrantica.com/perfume/KSV/Princess-Eau-de-Parfum-150723.html",
-      "description": "New perfume listing: Princess Eau de Parfum by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — Pomegranate Musk Eau de Parfum",
-      "link": "https://www.fragrantica.com/perfume/KSV/Pomegranate-Musk-Eau-de-Parfum-150722.html",
-      "description": "New perfume listing: Pomegranate Musk Eau de Parfum by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — White Musk Eau de Parfum",
-      "link": "https://www.fragrantica.com/perfume/KSV/White-Musk-Eau-de-Parfum-150721.html",
-      "description": "New perfume listing: White Musk Eau de Parfum by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — Sadan Oil",
-      "link": "https://www.fragrantica.com/perfume/KSV/Sadan-Oil-150720.html",
-      "description": "New perfume listing: Sadan Oil by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — Princess Oil",
-      "link": "https://www.fragrantica.com/perfume/KSV/Princess-Oil-150719.html",
-      "description": "New perfume listing: Princess Oil by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — Pomegranate Musk Oil",
-      "link": "https://www.fragrantica.com/perfume/KSV/Pomegranate-Musk-Oil-150718.html",
-      "description": "New perfume listing: Pomegranate Musk Oil by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — White Musk Oil",
-      "link": "https://www.fragrantica.com/perfume/KSV/White-Musk-Oil-150717.html",
-      "description": "New perfume listing: White Musk Oil by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — Strawberry Cake Mist",
-      "link": "https://www.fragrantica.com/perfume/KSV/Strawberry-Cake-Mist-150716.html",
-      "description": "New perfume listing: Strawberry Cake Mist by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — Pomegranate Musk Mist",
-      "link": "https://www.fragrantica.com/perfume/KSV/Pomegranate-Musk-Mist-150715.html",
-      "description": "New perfume listing: Pomegranate Musk Mist by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — White Musk Mist",
-      "link": "https://www.fragrantica.com/perfume/KSV/White-Musk-Mist-150714.html",
-      "description": "New perfume listing: White Musk Mist by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — Very Secret Mist",
-      "link": "https://www.fragrantica.com/perfume/KSV/Very-Secret-Mist-150713.html",
-      "description": "New perfume listing: Very Secret Mist by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — Passion Mist",
-      "link": "https://www.fragrantica.com/perfume/KSV/Passion-Mist-150712.html",
-      "description": "New perfume listing: Passion Mist by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — Love Me More Mist",
-      "link": "https://www.fragrantica.com/perfume/KSV/Love-Me-More-Mist-150711.html",
-      "description": "New perfume listing: Love Me More Mist by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — Red Vibe Mist",
-      "link": "https://www.fragrantica.com/perfume/KSV/Red-Vibe-Mist-150710.html",
-      "description": "New perfume listing: Red Vibe Mist by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — Princess Mist",
-      "link": "https://www.fragrantica.com/perfume/KSV/Princess-Mist-150709.html",
-      "description": "New perfume listing: Princess Mist by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — Sahra Mist",
-      "link": "https://www.fragrantica.com/perfume/KSV/Sahra-Mist-150707.html",
-      "description": "New perfume listing: Sahra Mist by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — Miss Mist",
-      "link": "https://www.fragrantica.com/perfume/KSV/Miss-Mist-150706.html",
-      "description": "New perfume listing: Miss Mist by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — Alami Mist",
-      "link": "https://www.fragrantica.com/perfume/KSV/Alami-Mist-150705.html",
-      "description": "New perfume listing: Alami Mist by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "KSV — Sadan Mist",
-      "link": "https://www.fragrantica.com/perfume/KSV/Sadan-Mist-150704.html",
-      "description": "New perfume listing: Sadan Mist by KSV.",
-      "category": "New Perfumes",
-      "author": "KSV",
-      "published": 1797802674
-    },
-    {
-      "title": "Al-Maham — Explosion of Vanilla",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Explosion-of-Vanilla-150703.html",
-      "description": "New perfume listing: Explosion of Vanilla by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1797802674
-    },
-    {
-      "title": "Al-Maham — Exotic No3",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Exotic-No3-150702.html",
-      "description": "New perfume listing: Exotic No3 by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1797802674
-    },
-    {
-      "title": "Moshka — Dune Mist",
-      "link": "https://www.fragrantica.com/perfume/Moshka/Dune-Mist-150727.html",
-      "description": "New perfume listing: Dune Mist by Moshka.",
-      "category": "New Perfumes",
-      "author": "Moshka",
-      "published": 1797802674
-    },
-    {
-      "title": "Y25 — Suimon",
-      "link": "https://www.fragrantica.com/perfume/Y25/Suimon-150676.html",
-      "description": "New perfume listing: Suimon by Y25.",
-      "category": "New Perfumes",
-      "author": "Y25",
-      "published": 1797769172
-    },
-    {
-      "title": "Y25 — Ash",
-      "link": "https://www.fragrantica.com/perfume/Y25/Ash-150675.html",
-      "description": "New perfume listing: Ash by Y25.",
-      "category": "New Perfumes",
-      "author": "Y25",
-      "published": 1797769172
-    },
-    {
-      "title": "Y25 — Sol",
-      "link": "https://www.fragrantica.com/perfume/Y25/Sol-150674.html",
-      "description": "New perfume listing: Sol by Y25.",
-      "category": "New Perfumes",
-      "author": "Y25",
-      "published": 1797769172
-    },
-    {
-      "title": "Y25 — Still",
-      "link": "https://www.fragrantica.com/perfume/Y25/Still-150673.html",
-      "description": "New perfume listing: Still by Y25.",
-      "category": "New Perfumes",
-      "author": "Y25",
-      "published": 1797769172
-    },
-    {
-      "title": "Gabe Gordon — Frostbite",
-      "link": "https://www.fragrantica.com/perfume/Gabe-Gordon/Frostbite-150672.html",
-      "description": "New perfume listing: Frostbite by Gabe Gordon.",
-      "category": "New Perfumes",
-      "author": "Gabe Gordon",
-      "published": 1797769172
-    },
-    {
-      "title": "VLAVADANI — О, град Петра, Мне сердцу милый (Oh, Peter’s City, My Heart’s Embrace)",
-      "link": "https://www.fragrantica.com/perfume/VLAVADANI/O-grad-Petra-Mne-serdcu-milyj-Oh-Peter-s-City-My-Heart-s-Embrace-150604.html",
-      "description": "New perfume listing: О, град Петра, Мне сердцу милый (Oh, Peter’s City, My Heart’s Embrace) by VLAVADANI.",
-      "category": "New Perfumes",
-      "author": "VLAVADANI",
-      "published": 1797769172
-    },
-    {
-      "title": "VLAVADANI — Вятские Поляны (Vyatskie Polyany)",
-      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Vatskie-Polany-Vyatskie-Polyany-150602.html",
-      "description": "New perfume listing: Вятские Поляны (Vyatskie Polyany) by VLAVADANI.",
-      "category": "New Perfumes",
-      "author": "VLAVADANI",
-      "published": 1797769172
-    },
-    {
-      "title": "VLAVADANI — Moscow Arbat",
-      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Moscow-Arbat-150601.html",
-      "description": "New perfume listing: Moscow Arbat by VLAVADANI.",
-      "category": "New Perfumes",
-      "author": "VLAVADANI",
-      "published": 1797769172
-    },
-    {
-      "title": "VLAVADANI — Mogadishu",
-      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Mogadishu-150600.html",
-      "description": "New perfume listing: Mogadishu by VLAVADANI.",
-      "category": "New Perfumes",
-      "author": "VLAVADANI",
-      "published": 1797769172
-    },
-    {
-      "title": "VLAVADANI — Expanse",
-      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Expanse-150598.html",
-      "description": "New perfume listing: Expanse by VLAVADANI.",
-      "category": "New Perfumes",
-      "author": "VLAVADANI",
-      "published": 1797769172
-    },
-    {
-      "title": "LOVE HYGGE — Misty Jasmine",
-      "link": "https://www.fragrantica.com/perfume/LOVE-HYGGE/Misty-Jasmine-150597.html",
-      "description": "New perfume listing: Misty Jasmine by LOVE HYGGE.",
-      "category": "New Perfumes",
-      "author": "LOVE HYGGE",
-      "published": 1797769172
-    },
-    {
-      "title": "LOVE HYGGE — Destined Love",
-      "link": "https://www.fragrantica.com/perfume/LOVE-HYGGE/Destined-Love-150596.html",
-      "description": "New perfume listing: Destined Love by LOVE HYGGE.",
-      "category": "New Perfumes",
-      "author": "LOVE HYGGE",
-      "published": 1797769172
-    },
-    {
-      "title": "LOVE HYGGE — Purple Encounter",
-      "link": "https://www.fragrantica.com/perfume/LOVE-HYGGE/Purple-Encounter-150595.html",
-      "description": "New perfume listing: Purple Encounter by LOVE HYGGE.",
-      "category": "New Perfumes",
-      "author": "LOVE HYGGE",
-      "published": 1797769172
-    },
-    {
-      "title": "LOVE HYGGE — Dawn of Miracle",
-      "link": "https://www.fragrantica.com/perfume/LOVE-HYGGE/Dawn-of-Miracle-150594.html",
-      "description": "New perfume listing: Dawn of Miracle by LOVE HYGGE.",
-      "category": "New Perfumes",
-      "author": "LOVE HYGGE",
-      "published": 1797769172
-    },
-    {
-      "title": "d'Annam — Japanese Whiskey",
-      "link": "https://www.fragrantica.com/perfume/d-Annam/Japanese-Whiskey-150671.html",
-      "description": "New perfume listing: Japanese Whiskey by d'Annam.",
-      "category": "New Perfumes",
-      "author": "d'Annam",
-      "published": 1797742963
-    },
-    {
-      "title": "ERYON — Vert Noir",
-      "link": "https://www.fragrantica.com/perfume/ERYON/Vert-Noir-150670.html",
-      "description": "New perfume listing: Vert Noir by ERYON.",
-      "category": "New Perfumes",
-      "author": "ERYON",
-      "published": 1797742963
-    },
-    {
-      "title": "ERYON — Nocturne 1.618",
-      "link": "https://www.fragrantica.com/perfume/ERYON/Nocturne-1-618-150669.html",
-      "description": "New perfume listing: Nocturne 1.618 by ERYON.",
-      "category": "New Perfumes",
-      "author": "ERYON",
-      "published": 1797742963
-    },
-    {
-      "title": "ERYON — Après Lumière",
-      "link": "https://www.fragrantica.com/perfume/ERYON/Apres-Lumiere-150668.html",
-      "description": "New perfume listing: Après Lumière by ERYON.",
-      "category": "New Perfumes",
-      "author": "ERYON",
-      "published": 1797742963
-    },
-    {
-      "title": "ERYON — Vanille Métallique",
-      "link": "https://www.fragrantica.com/perfume/ERYON/Vanille-Metallique-150667.html",
-      "description": "New perfume listing: Vanille Métallique by ERYON.",
-      "category": "New Perfumes",
-      "author": "ERYON",
-      "published": 1797742963
-    },
-    {
-      "title": "ERYON — Figue Angélique",
-      "link": "https://www.fragrantica.com/perfume/ERYON/Figue-Angelique-150666.html",
-      "description": "New perfume listing: Figue Angélique by ERYON.",
-      "category": "New Perfumes",
-      "author": "ERYON",
-      "published": 1797742963
-    },
-    {
-      "title": "ERYON — Pera Fredda",
-      "link": "https://www.fragrantica.com/perfume/ERYON/Pera-Fredda-150665.html",
-      "description": "New perfume listing: Pera Fredda by ERYON.",
-      "category": "New Perfumes",
-      "author": "ERYON",
-      "published": 1797742963
-    },
-    {
-      "title": "ERYON — Silence Minéral",
-      "link": "https://www.fragrantica.com/perfume/ERYON/Silence-Mineral-150664.html",
-      "description": "New perfume listing: Silence Minéral by ERYON.",
-      "category": "New Perfumes",
-      "author": "ERYON",
-      "published": 1797742963
-    },
-    {
-      "title": "Banana Republic — Peach and Guiacwood",
-      "link": "https://www.fragrantica.com/perfume/Banana-Republic/Peach-and-Guiacwood-150663.html",
-      "description": "New perfume listing: Peach and Guiacwood by Banana Republic.",
-      "category": "New Perfumes",
-      "author": "Banana Republic",
-      "published": 1797742963
-    },
-    {
-      "title": "ERYON — Alba Bianca",
-      "link": "https://www.fragrantica.com/perfume/ERYON/Alba-Bianca-150662.html",
-      "description": "New perfume listing: Alba Bianca by ERYON.",
-      "category": "New Perfumes",
-      "author": "ERYON",
-      "published": 1797742963
-    },
-    {
-      "title": "Banana Republic — Strawberry and Vanilla Musk",
-      "link": "https://www.fragrantica.com/perfume/Banana-Republic/Strawberry-and-Vanilla-Musk-150661.html",
-      "description": "New perfume listing: Strawberry and Vanilla Musk by Banana Republic.",
-      "category": "New Perfumes",
-      "author": "Banana Republic",
-      "published": 1797742963
-    },
-    {
-      "title": "Banana Republic — Bergamot and Moss",
-      "link": "https://www.fragrantica.com/perfume/Banana-Republic/Bergamot-and-Moss-150660.html",
-      "description": "New perfume listing: Bergamot and Moss by Banana Republic.",
-      "category": "New Perfumes",
-      "author": "Banana Republic",
-      "published": 1797742963
-    },
-    {
-      "title": "The Dua Brand — Devotion Of Pear",
-      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Devotion-Of-Pear-150659.html",
-      "description": "New perfume listing: Devotion Of Pear by The Dua Brand.",
-      "category": "New Perfumes",
-      "author": "The Dua Brand",
-      "published": 1797742963
-    },
-    {
-      "title": "The Dua Brand — Pastel Foam",
-      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Pastel-Foam-150658.html",
-      "description": "New perfume listing: Pastel Foam by The Dua Brand.",
-      "category": "New Perfumes",
-      "author": "The Dua Brand",
-      "published": 1797742963
-    },
-    {
-      "title": "The Dua Brand — Rice Milk & Matcha Tea",
-      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Rice-Milk-Matcha-Tea-150657.html",
-      "description": "New perfume listing: Rice Milk & Matcha Tea by The Dua Brand.",
-      "category": "New Perfumes",
-      "author": "The Dua Brand",
-      "published": 1797742963
-    },
-    {
-      "title": "The Dua Brand — Passion Pleasure",
-      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Passion-Pleasure-150656.html",
-      "description": "New perfume listing: Passion Pleasure by The Dua Brand.",
-      "category": "New Perfumes",
-      "author": "The Dua Brand",
-      "published": 1797742963
-    },
-    {
-      "title": "The Dua Brand — Toasted Caramel Waffle Cone",
-      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Toasted-Caramel-Waffle-Cone-150655.html",
-      "description": "New perfume listing: Toasted Caramel Waffle Cone by The Dua Brand.",
-      "category": "New Perfumes",
-      "author": "The Dua Brand",
-      "published": 1797742963
-    },
-    {
-      "title": "The Dua Brand — A Veil Of Champagne",
-      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/A-Veil-Of-Champagne-150654.html",
-      "description": "New perfume listing: A Veil Of Champagne by The Dua Brand.",
-      "category": "New Perfumes",
-      "author": "The Dua Brand",
-      "published": 1797742963
-    },
-    {
-      "title": "The Dua Brand — DUA's New Year 2027",
-      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/DUA-s-New-Year-2027-150653.html",
-      "description": "New perfume listing: DUA's New Year 2027 by The Dua Brand.",
-      "category": "New Perfumes",
-      "author": "The Dua Brand",
-      "published": 1797742963
-    },
-    {
-      "title": "The Dua Brand — Misty Lily Of Smoky Cedar",
-      "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Misty-Lily-Of-Smoky-Cedar-150652.html",
-      "description": "New perfume listing: Misty Lily Of Smoky Cedar by The Dua Brand.",
-      "category": "New Perfumes",
-      "author": "The Dua Brand",
-      "published": 1797742963
-    },
-    {
-      "title": "JOBOA Paris — Sabbatical",
-      "link": "https://www.fragrantica.com/perfume/JOBOA-Paris/Sabbatical-150651.html",
-      "description": "New perfume listing: Sabbatical by JOBOA Paris.",
-      "category": "New Perfumes",
-      "author": "JOBOA Paris",
-      "published": 1797700003
     }
   ]
 }
