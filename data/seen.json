@@ -1,6 +1,22 @@
 {
   "news": [
     {
+      "title": "Insomnia by Francesca Bianchi: You Did Everything Right!",
+      "link": "https://www.fragrantica.com/news/Insomnia-by-Francesca-Bianchi-You-Did-Everything-Right-26905.html",
+      "description": "A message from the perfumer to her past self, 10 years ago.",
+      "category": "Fragrance Reviews",
+      "author": "Sergey Borisov",
+      "published": 1797825603
+    },
+    {
+      "title": "Bath & Body Works For the Upcoming Festive Season",
+      "link": "https://www.fragrantica.com/news/Bath-Body-Works-For-the-Upcoming-Festive-Season-26904.html",
+      "description": "Touch of Gold and Into the Night.",
+      "category": "Fragrance Reviews",
+      "author": "Markéta Rybínová",
+      "published": 1797810964
+    },
+    {
       "title": "Tonka Hysteria: Or, Comparison is the Thief of Joy",
       "link": "https://www.fragrantica.com/news/Tonka-Hysteria-Or-Comparison-is-the-Thief-of-Joy-26903.html",
       "description": "Patric retries a fragrance, listens to too many people, second-guesses his nose, and then comes back around all over again...",
@@ -783,25 +799,241 @@
       "category": "Niche Fragrances",
       "author": "Giulietta Ptoyan",
       "published": 1796746755
-    },
-    {
-      "title": "Acute Presents Three Debut Fragrances",
-      "link": "https://www.fragrantica.com/news/Acute-Presents-Three-Debut-Fragrances-26805.html",
-      "description": "Italian dolce vita from the new perfume brand Acute.",
-      "category": "New Fragrances",
-      "author": "Alena Lavault",
-      "published": 1796725803
-    },
-    {
-      "title": "A New Fragrance and Art Space in Barcelona: MALLORCA 282",
-      "link": "https://www.fragrantica.com/news/A-New-Fragrance-and-Art-Space-in-Barcelona-MALLORCA-282-26804.html",
-      "description": "Imagined and created by David Hovhannisyan (Voce di Sensi)",
-      "category": "Art Books Events",
-      "author": "Giulietta Ptoyan",
-      "published": 1796715003
     }
   ],
   "perfumes": [
+    {
+      "title": "Prada — Troubled Midnight",
+      "link": "https://www.fragrantica.com/perfume/Prada/Troubled-Midnight-150750.html",
+      "description": "New perfume listing: Troubled Midnight by Prada.",
+      "category": "New Perfumes",
+      "author": "Prada",
+      "published": 1797831736
+    },
+    {
+      "title": "Dkhoni — JOTA",
+      "link": "https://www.fragrantica.com/perfume/Dkhoni/JOTA-150749.html",
+      "description": "New perfume listing: JOTA by Dkhoni.",
+      "category": "New Perfumes",
+      "author": "Dkhoni",
+      "published": 1797831736
+    },
+    {
+      "title": "Dkhoni — Desire",
+      "link": "https://www.fragrantica.com/perfume/Dkhoni/Desire-150748.html",
+      "description": "New perfume listing: Desire by Dkhoni.",
+      "category": "New Perfumes",
+      "author": "Dkhoni",
+      "published": 1797831736
+    },
+    {
+      "title": "Dkhoni — Force",
+      "link": "https://www.fragrantica.com/perfume/Dkhoni/Force-150747.html",
+      "description": "New perfume listing: Force by Dkhoni.",
+      "category": "New Perfumes",
+      "author": "Dkhoni",
+      "published": 1797831736
+    },
+    {
+      "title": "Dkhoni — Master",
+      "link": "https://www.fragrantica.com/perfume/Dkhoni/Master-150746.html",
+      "description": "New perfume listing: Master by Dkhoni.",
+      "category": "New Perfumes",
+      "author": "Dkhoni",
+      "published": 1797831736
+    },
+    {
+      "title": "Dkhoni — Diva",
+      "link": "https://www.fragrantica.com/perfume/Dkhoni/Diva-150745.html",
+      "description": "New perfume listing: Diva by Dkhoni.",
+      "category": "New Perfumes",
+      "author": "Dkhoni",
+      "published": 1797831736
+    },
+    {
+      "title": "Dkhoni — Love",
+      "link": "https://www.fragrantica.com/perfume/Dkhoni/Love-150744.html",
+      "description": "New perfume listing: Love by Dkhoni.",
+      "category": "New Perfumes",
+      "author": "Dkhoni",
+      "published": 1797831736
+    },
+    {
+      "title": "Dkhoni — Casa",
+      "link": "https://www.fragrantica.com/perfume/Dkhoni/Casa-150743.html",
+      "description": "New perfume listing: Casa by Dkhoni.",
+      "category": "New Perfumes",
+      "author": "Dkhoni",
+      "published": 1797831736
+    },
+    {
+      "title": "Dkhoni — Legacy",
+      "link": "https://www.fragrantica.com/perfume/Dkhoni/Legacy-150742.html",
+      "description": "New perfume listing: Legacy by Dkhoni.",
+      "category": "New Perfumes",
+      "author": "Dkhoni",
+      "published": 1797831736
+    },
+    {
+      "title": "FOMOWA Paris — Ombre & Oud Caviary",
+      "link": "https://www.fragrantica.com/perfume/FOMOWA-Paris/Ombre-Oud-Caviary-150741.html",
+      "description": "New perfume listing: Ombre & Oud Caviary by FOMOWA Paris.",
+      "category": "New Perfumes",
+      "author": "FOMOWA Paris",
+      "published": 1797831736
+    },
+    {
+      "title": "Squishmallows — Pink Possibilities Sweet Bouquet",
+      "link": "https://www.fragrantica.com/perfume/Squishmallows/Pink-Possibilities-Sweet-Bouquet-150740.html",
+      "description": "New perfume listing: Pink Possibilities Sweet Bouquet by Squishmallows.",
+      "category": "New Perfumes",
+      "author": "Squishmallows",
+      "published": 1797831736
+    },
+    {
+      "title": "Al-Jazeera Perfumes — Al Rayyan",
+      "link": "https://www.fragrantica.com/perfume/Al-Jazeera-Perfumes/Al-Rayyan-150739.html",
+      "description": "New perfume listing: Al Rayyan by Al-Jazeera Perfumes.",
+      "category": "New Perfumes",
+      "author": "Al-Jazeera Perfumes",
+      "published": 1797831736
+    },
+    {
+      "title": "VLAVADANI — Сююмбике (Suyumbike)",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Suumbike-Suyumbike-150626.html",
+      "description": "New perfume listing: Сююмбике (Suyumbike) by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797831736
+    },
+    {
+      "title": "VLAVADANI — Neroli & White Flowers",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Neroli-White-Flowers-150625.html",
+      "description": "New perfume listing: Neroli & White Flowers by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797831736
+    },
+    {
+      "title": "VLAVADANI — Royal Tree",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Royal-Tree-150624.html",
+      "description": "New perfume listing: Royal Tree by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797831736
+    },
+    {
+      "title": "VLAVADANI — Green Codru",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Green-Codru-150623.html",
+      "description": "New perfume listing: Green Codru by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797831736
+    },
+    {
+      "title": "VLAVADANI — Guaiac & Vanilla",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Guaiac-Vanilla-150622.html",
+      "description": "New perfume listing: Guaiac & Vanilla by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797831736
+    },
+    {
+      "title": "VLAVADANI — Roses & Oud",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Roses-Oud-150621.html",
+      "description": "New perfume listing: Roses & Oud by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797831736
+    },
+    {
+      "title": "VLAVADANI — Vlavadani Gardens",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Vlavadani-Gardens-150619.html",
+      "description": "New perfume listing: Vlavadani Gardens by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797831736
+    },
+    {
+      "title": "VLAVADANI — Daris",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Daris-150618.html",
+      "description": "New perfume listing: Daris by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797831736
+    },
+    {
+      "title": "VLAVADANI — Vlavadani",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Vlavadani-150614.html",
+      "description": "New perfume listing: Vlavadani by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797831736
+    },
+    {
+      "title": "VLAVADANI — Peaches & Flowers",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Peaches-Flowers-150613.html",
+      "description": "New perfume listing: Peaches & Flowers by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797831736
+    },
+    {
+      "title": "VLAVADANI — Night Blues",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Night-Blues-150612.html",
+      "description": "New perfume listing: Night Blues by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797831736
+    },
+    {
+      "title": "VLAVADANI — Never Before",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Never-Before-150611.html",
+      "description": "New perfume listing: Never Before by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797831736
+    },
+    {
+      "title": "VLAVADANI — History of Edgars",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/History-of-Edgars-150610.html",
+      "description": "New perfume listing: History of Edgars by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797831736
+    },
+    {
+      "title": "VLAVADANI — Haiti Vetiver",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Haiti-Vetiver-150609.html",
+      "description": "New perfume listing: Haiti Vetiver by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797831736
+    },
+    {
+      "title": "VLAVADANI — 5 Minutes Talk",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/5-Minutes-Talk-150608.html",
+      "description": "New perfume listing: 5 Minutes Talk by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797831736
+    },
+    {
+      "title": "VLAVADANI — Маршал Победы (Marshal of the Victory)",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Marsal-Pobedy-Marshal-of-the-Victory-150607.html",
+      "description": "New perfume listing: Маршал Победы (Marshal of the Victory) by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797831736
+    },
+    {
+      "title": "VLAVADANI — 44",
+      "link": "https://www.fragrantica.com/perfume/VLAVADANI/44-150606.html",
+      "description": "New perfume listing: 44 by VLAVADANI.",
+      "category": "New Perfumes",
+      "author": "VLAVADANI",
+      "published": 1797831736
+    },
     {
       "title": "The Dua Brand — Sip Of Boba",
       "link": "https://www.fragrantica.com/perfume/The-Dua-Brand/Sip-Of-Boba-150738.html",
@@ -1369,238 +1601,6 @@
       "category": "New Perfumes",
       "author": "JOBOA Paris",
       "published": 1797700003
-    },
-    {
-      "title": "JOBOA Paris — Lost in Asia",
-      "link": "https://www.fragrantica.com/perfume/JOBOA-Paris/Lost-in-Asia-150650.html",
-      "description": "New perfume listing: Lost in Asia by JOBOA Paris.",
-      "category": "New Perfumes",
-      "author": "JOBOA Paris",
-      "published": 1797700003
-    },
-    {
-      "title": "JOBOA Paris — Hedonistic Paradise",
-      "link": "https://www.fragrantica.com/perfume/JOBOA-Paris/Hedonistic-Paradise-150649.html",
-      "description": "New perfume listing: Hedonistic Paradise by JOBOA Paris.",
-      "category": "New Perfumes",
-      "author": "JOBOA Paris",
-      "published": 1797700003
-    },
-    {
-      "title": "JOBOA Paris — Hidden",
-      "link": "https://www.fragrantica.com/perfume/JOBOA-Paris/Hidden-150648.html",
-      "description": "New perfume listing: Hidden by JOBOA Paris.",
-      "category": "New Perfumes",
-      "author": "JOBOA Paris",
-      "published": 1797700003
-    },
-    {
-      "title": "JOBOA Paris — Over the Moon",
-      "link": "https://www.fragrantica.com/perfume/JOBOA-Paris/Over-the-Moon-150647.html",
-      "description": "New perfume listing: Over the Moon by JOBOA Paris.",
-      "category": "New Perfumes",
-      "author": "JOBOA Paris",
-      "published": 1797700003
-    },
-    {
-      "title": "JOBOA Paris — Booming Love",
-      "link": "https://www.fragrantica.com/perfume/JOBOA-Paris/Booming-Love-150646.html",
-      "description": "New perfume listing: Booming Love by JOBOA Paris.",
-      "category": "New Perfumes",
-      "author": "JOBOA Paris",
-      "published": 1797700003
-    },
-    {
-      "title": "JOBOA Paris — Girl in Bikini",
-      "link": "https://www.fragrantica.com/perfume/JOBOA-Paris/Girl-in-Bikini-150645.html",
-      "description": "New perfume listing: Girl in Bikini by JOBOA Paris.",
-      "category": "New Perfumes",
-      "author": "JOBOA Paris",
-      "published": 1797700003
-    },
-    {
-      "title": "JOBOA Paris — Cool as a Cucumber",
-      "link": "https://www.fragrantica.com/perfume/JOBOA-Paris/Cool-as-a-Cucumber-150644.html",
-      "description": "New perfume listing: Cool as a Cucumber by JOBOA Paris.",
-      "category": "New Perfumes",
-      "author": "JOBOA Paris",
-      "published": 1797700003
-    },
-    {
-      "title": "JOBOA Paris — Woman of the Future",
-      "link": "https://www.fragrantica.com/perfume/JOBOA-Paris/Woman-of-the-Future-150643.html",
-      "description": "New perfume listing: Woman of the Future by JOBOA Paris.",
-      "category": "New Perfumes",
-      "author": "JOBOA Paris",
-      "published": 1797700003
-    },
-    {
-      "title": "JOBOA Paris — White Truffle",
-      "link": "https://www.fragrantica.com/perfume/JOBOA-Paris/White-Truffle-150642.html",
-      "description": "New perfume listing: White Truffle by JOBOA Paris.",
-      "category": "New Perfumes",
-      "author": "JOBOA Paris",
-      "published": 1797700003
-    },
-    {
-      "title": "Anatole Lebreton — Kinkybanana",
-      "link": "https://www.fragrantica.com/perfume/Anatole-Lebreton/Kinkybanana-150641.html",
-      "description": "New perfume listing: Kinkybanana by Anatole Lebreton.",
-      "category": "New Perfumes",
-      "author": "Anatole Lebreton",
-      "published": 1797682245
-    },
-    {
-      "title": "STUDIO HELLA — BOLDLY ORIGINAL",
-      "link": "https://www.fragrantica.com/perfume/STUDIO-HELLA/BOLDLY-ORIGINAL-150640.html",
-      "description": "New perfume listing: BOLDLY ORIGINAL by STUDIO HELLA.",
-      "category": "New Perfumes",
-      "author": "STUDIO HELLA",
-      "published": 1797682245
-    },
-    {
-      "title": "Lime — Siena",
-      "link": "https://www.fragrantica.com/perfume/Lime/Siena-150639.html",
-      "description": "New perfume listing: Siena by Lime.",
-      "category": "New Perfumes",
-      "author": "Lime",
-      "published": 1797682245
-    },
-    {
-      "title": "Unvanish — Tease My Piano",
-      "link": "https://www.fragrantica.com/perfume/Unvanish/Tease-My-Piano-150638.html",
-      "description": "New perfume listing: Tease My Piano by Unvanish.",
-      "category": "New Perfumes",
-      "author": "Unvanish",
-      "published": 1797682245
-    },
-    {
-      "title": "Unvanish — Meant to Be Pistachio",
-      "link": "https://www.fragrantica.com/perfume/Unvanish/Meant-to-Be-Pistachio-150637.html",
-      "description": "New perfume listing: Meant to Be Pistachio by Unvanish.",
-      "category": "New Perfumes",
-      "author": "Unvanish",
-      "published": 1797682245
-    },
-    {
-      "title": "Kalakari — Eclaire Latte",
-      "link": "https://www.fragrantica.com/perfume/Kalakari/Eclaire-Latte-150636.html",
-      "description": "New perfume listing: Eclaire Latte by Kalakari.",
-      "category": "New Perfumes",
-      "author": "Kalakari",
-      "published": 1797682245
-    },
-    {
-      "title": "Kalakari — Blossom Vanilla Powder",
-      "link": "https://www.fragrantica.com/perfume/Kalakari/Blossom-Vanilla-Powder-150635.html",
-      "description": "New perfume listing: Blossom Vanilla Powder by Kalakari.",
-      "category": "New Perfumes",
-      "author": "Kalakari",
-      "published": 1797682245
-    },
-    {
-      "title": "Kalakari — Burning Flower",
-      "link": "https://www.fragrantica.com/perfume/Kalakari/Burning-Flower-150634.html",
-      "description": "New perfume listing: Burning Flower by Kalakari.",
-      "category": "New Perfumes",
-      "author": "Kalakari",
-      "published": 1797682245
-    },
-    {
-      "title": "Kalakari — Goddess",
-      "link": "https://www.fragrantica.com/perfume/Kalakari/Goddess-150633.html",
-      "description": "New perfume listing: Goddess by Kalakari.",
-      "category": "New Perfumes",
-      "author": "Kalakari",
-      "published": 1797682245
-    },
-    {
-      "title": "Kalakari — Zari",
-      "link": "https://www.fragrantica.com/perfume/Kalakari/Zari-150632.html",
-      "description": "New perfume listing: Zari by Kalakari.",
-      "category": "New Perfumes",
-      "author": "Kalakari",
-      "published": 1797682245
-    },
-    {
-      "title": "VLAVADANI — Москва - Moscow",
-      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Moskva-Moscow-150628.html",
-      "description": "New perfume listing: Москва - Moscow by VLAVADANI.",
-      "category": "New Perfumes",
-      "author": "VLAVADANI",
-      "published": 1797682245
-    },
-    {
-      "title": "VLAVADANI — Инжир и Бергамот (Fig & Bergamot)",
-      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Inzir-i-Bergamot-Fig-Bergamot-150620.html",
-      "description": "New perfume listing: Инжир и Бергамот (Fig & Bergamot) by VLAVADANI.",
-      "category": "New Perfumes",
-      "author": "VLAVADANI",
-      "published": 1797682245
-    },
-    {
-      "title": "VLAVADANI — Солёное Солнце (Salty Sun)",
-      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Solenoe-Solnce-Salty-Sun-150617.html",
-      "description": "New perfume listing: Солёное Солнце (Salty Sun) by VLAVADANI.",
-      "category": "New Perfumes",
-      "author": "VLAVADANI",
-      "published": 1797682245
-    },
-    {
-      "title": "VLAVADANI — Русский Жасмин Чубушник (Mock Orange Blossom)",
-      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Russkij-Zasmin-Cubusnik-Mock-Orange-Blossom-150616.html",
-      "description": "New perfume listing: Русский Жасмин Чубушник (Mock Orange Blossom) by VLAVADANI.",
-      "category": "New Perfumes",
-      "author": "VLAVADANI",
-      "published": 1797682245
-    },
-    {
-      "title": "VLAVADANI — Анна Каренина (Anna Karenina)",
-      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Anna-Karenina-Anna-Karenina-150615.html",
-      "description": "New perfume listing: Анна Каренина (Anna Karenina) by VLAVADANI.",
-      "category": "New Perfumes",
-      "author": "VLAVADANI",
-      "published": 1797682245
-    },
-    {
-      "title": "VLAVADANI — Рис и Молоко (Rice and Milk)",
-      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Ris-i-Moloko-Rice-and-Milk-150605.html",
-      "description": "New perfume listing: Рис и Молоко (Rice and Milk) by VLAVADANI.",
-      "category": "New Perfumes",
-      "author": "VLAVADANI",
-      "published": 1797682245
-    },
-    {
-      "title": "VLAVADANI — Citrus Trio",
-      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Citrus-Trio-150631.html",
-      "description": "New perfume listing: Citrus Trio by VLAVADANI.",
-      "category": "New Perfumes",
-      "author": "VLAVADANI",
-      "published": 1797682245
-    },
-    {
-      "title": "VLAVADANI — Lyubistok",
-      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Lyubistok-150630.html",
-      "description": "New perfume listing: Lyubistok by VLAVADANI.",
-      "category": "New Perfumes",
-      "author": "VLAVADANI",
-      "published": 1797682245
-    },
-    {
-      "title": "VLAVADANI — Vintage Chypre",
-      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Vintage-Chypre-150629.html",
-      "description": "New perfume listing: Vintage Chypre by VLAVADANI.",
-      "category": "New Perfumes",
-      "author": "VLAVADANI",
-      "published": 1797682245
-    },
-    {
-      "title": "VLAVADANI — Vintage",
-      "link": "https://www.fragrantica.com/perfume/VLAVADANI/Vintage-150627.html",
-      "description": "New perfume listing: Vintage by VLAVADANI.",
-      "category": "New Perfumes",
-      "author": "VLAVADANI",
-      "published": 1797682245
     }
   ]
 }
