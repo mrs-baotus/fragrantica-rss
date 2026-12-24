@@ -1,6 +1,30 @@
 {
   "news": [
     {
+      "title": "JEAN PAUL GAULTIER Divine Couture Elixir",
+      "link": "https://www.fragrantica.com/news/JEAN-PAUL-GAULTIER-Divine-Couture-Elixir-26936.html",
+      "description": "From Meringue to Marshmallow",
+      "category": "New Fragrances",
+      "author": "Sandra Raičević Petrović",
+      "published": 1798149664
+    },
+    {
+      "title": "Worst Fragrance of the Year? Yes, Nós Temos Banana! By Granado",
+      "link": "https://www.fragrantica.com/news/Worst-Fragrance-of-the-Year-Yes-Nos-Temos-Banana-By-Granado-26935.html",
+      "description": "Comic banana slip up.",
+      "category": "Fragrance Reviews",
+      "author": "Eddie Bulliqi",
+      "published": 1798140305
+    },
+    {
+      "title": "Van Cleef and Arpels' Orchidee Vanille: One of My All Time Favorite Vanilla Scents",
+      "link": "https://www.fragrantica.com/news/Van-Cleef-and-Arpels-Orchidee-Vanille-One-of-My-All-Time-Favorite-Vanilla-Scents-26934.html",
+      "description": "It is a floral vanilla that will make even vanilla haters fall in love.",
+      "category": "Columns",
+      "author": "Dr Ruqayya Abba Tofa",
+      "published": 1798129564
+    },
+    {
       "title": "Gold, Frankincense and Myrrh: The Mystery of the Gifts of the Magi",
       "link": "https://www.fragrantica.com/news/Gold-Frankincense-and-Myrrh-The-Mystery-of-the-Gifts-of-the-Magi-26933.html",
       "description": "“And when they were come into the house, they saw the young child with Mary his mother, and fell down, and worshipped him: and when they had opened their treasures, they presented unto him gifts; gold, and frankincense, and myrrh.” (Matthew 2:11).",
@@ -775,33 +799,425 @@
       "category": "Fragrance Reviews",
       "author": "Giulietta Ptoyan",
       "published": 1797056103
-    },
-    {
-      "title": "Kynam Poudre Elixir Attar: An Unexpected Hybrid",
-      "link": "https://www.fragrantica.com/news/Kynam-Poudre-Elixir-Attar-An-Unexpected-Hybrid-26836.html",
-      "description": "A European floral-powdery bouquet overcomes the darkness of oud.",
-      "category": "New Fragrances",
-      "author": "Sergey Borisov",
-      "published": 1797045303
-    },
-    {
-      "title": "Orange Peel Room Spray by NETTE in collaboration with ROOM",
-      "link": "https://www.fragrantica.com/news/Orange-Peel-Room-Spray-by-NETTE-in-collaboration-with-ROOM-26835.html",
-      "description": "A tangerine half-peeled over the sink. A pleasure like weather, the rain outside. But how could I mind? You by my side, the darkest night. Yet everything feels like bright sunshine.",
-      "category": "Scented Home & Garden",
-      "author": "Elena Vosnaki",
-      "published": 1797030243
-    },
-    {
-      "title": "Denim Tears x Comme des Garçons: Tears Fall To Earth",
-      "link": "https://www.fragrantica.com/news/Denim-Tears-x-Comme-des-Garcons-Tears-Fall-To-Earth-26834.html",
-      "description": "Humid air above the ground.",
-      "category": "Fragrance Reviews",
-      "author": "Sergey Borisov",
-      "published": 1797023044
     }
   ],
   "perfumes": [
+    {
+      "title": "Iviucciu di Corsica — Colonia di Corsica",
+      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Colonia-di-Corsica-151289.html",
+      "description": "New perfume listing: Colonia di Corsica by Iviucciu di Corsica.",
+      "category": "New Perfumes",
+      "author": "Iviucciu di Corsica",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Pur Amber",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Pur-Amber-151277.html",
+      "description": "New perfume listing: Pur Amber by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Princess",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Princess-151276.html",
+      "description": "New perfume listing: Princess by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Precious Iris & Oud",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Precious-Iris-Oud-151275.html",
+      "description": "New perfume listing: Precious Iris & Oud by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Power With You",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Power-With-You-151274.html",
+      "description": "New perfume listing: Power With You by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Pour Homme",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Pour-Homme-151273.html",
+      "description": "New perfume listing: Pour Homme by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Poseidon's Elysium",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Poseidon-s-Elysium-151272.html",
+      "description": "New perfume listing: Poseidon's Elysium by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Poseidon Pineapple Express",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Poseidon-Pineapple-Express-151271.html",
+      "description": "New perfume listing: Poseidon Pineapple Express by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Poison Ivy",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Poison-Ivy-151270.html",
+      "description": "New perfume listing: Poison Ivy by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Pink Crystal",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Pink-Crystal-151269.html",
+      "description": "New perfume listing: Pink Crystal by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Pineapple Explosion",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Pineapple-Explosion-151268.html",
+      "description": "New perfume listing: Pineapple Explosion by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Pineapple Delight",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Pineapple-Delight-151267.html",
+      "description": "New perfume listing: Pineapple Delight by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Petal Paradise",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Petal-Paradise-151266.html",
+      "description": "New perfume listing: Petal Paradise by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Passion Fruit Aoud",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Passion-Fruit-Aoud-151265.html",
+      "description": "New perfume listing: Passion Fruit Aoud by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Paradise Melody",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Paradise-Melody-151264.html",
+      "description": "New perfume listing: Paradise Melody by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Paradise d'Azur",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Paradise-d-Azur-151263.html",
+      "description": "New perfume listing: Paradise d'Azur by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Papier Blanc",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Papier-Blanc-151262.html",
+      "description": "New perfume listing: Papier Blanc by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Ozonic",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Ozonic-151261.html",
+      "description": "New perfume listing: Ozonic by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Outland City",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Outland-City-151260.html",
+      "description": "New perfume listing: Outland City by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Oud Oasis",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Oud-Oasis-151259.html",
+      "description": "New perfume listing: Oud Oasis by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Oud En Fleur",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Oud-En-Fleur-151258.html",
+      "description": "New perfume listing: Oud En Fleur by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Original Vetiver",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Original-Vetiver-151257.html",
+      "description": "New perfume listing: Original Vetiver by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Orchid Noire",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Orchid-Noire-151256.html",
+      "description": "New perfume listing: Orchid Noire by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Oman Heritage",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Oman-Heritage-151255.html",
+      "description": "New perfume listing: Oman Heritage by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Obsidian Zuhal",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Obsidian-Zuhal-151254.html",
+      "description": "New perfume listing: Obsidian Zuhal by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Obsidian Star",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Obsidian-Star-151253.html",
+      "description": "New perfume listing: Obsidian Star by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Nyc Love",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Nyc-Love-151252.html",
+      "description": "New perfume listing: Nyc Love by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Nux Vanilliae",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Nux-Vanilliae-151251.html",
+      "description": "New perfume listing: Nux Vanilliae by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Nutty Creamy Caramel",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Nutty-Creamy-Caramel-151250.html",
+      "description": "New perfume listing: Nutty Creamy Caramel by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Noir Absolut",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Noir-Absolut-151249.html",
+      "description": "New perfume listing: Noir Absolut by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Night In Qatar",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Night-In-Qatar-151248.html",
+      "description": "New perfume listing: Night In Qatar by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Neroli Fusion",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Neroli-Fusion-151247.html",
+      "description": "New perfume listing: Neroli Fusion by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Nicole",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Nicole-151246.html",
+      "description": "New perfume listing: Nicole by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Neroli Blossom",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Neroli-Blossom-151245.html",
+      "description": "New perfume listing: Neroli Blossom by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Al-Maham — Nerio",
+      "link": "https://www.fragrantica.com/perfume/Al-Maham/Nerio-151244.html",
+      "description": "New perfume listing: Nerio by Al-Maham.",
+      "category": "New Perfumes",
+      "author": "Al-Maham",
+      "published": 1798153004
+    },
+    {
+      "title": "Iviucciu di Corsica — Naturale (Naturelle)",
+      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Naturale-Naturelle-151290.html",
+      "description": "New perfume listing: Naturale (Naturelle) by Iviucciu di Corsica.",
+      "category": "New Perfumes",
+      "author": "Iviucciu di Corsica",
+      "published": 1798153004
+    },
+    {
+      "title": "Iviucciu di Corsica — Bella Maria",
+      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Bella-Maria-151288.html",
+      "description": "New perfume listing: Bella Maria by Iviucciu di Corsica.",
+      "category": "New Perfumes",
+      "author": "Iviucciu di Corsica",
+      "published": 1798153004
+    },
+    {
+      "title": "Iviucciu di Corsica — Andrea",
+      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Andrea-151287.html",
+      "description": "New perfume listing: Andrea by Iviucciu di Corsica.",
+      "category": "New Perfumes",
+      "author": "Iviucciu di Corsica",
+      "published": 1798153004
+    },
+    {
+      "title": "Iviucciu di Corsica — Acqua di Corsica",
+      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Acqua-di-Corsica-151286.html",
+      "description": "New perfume listing: Acqua di Corsica by Iviucciu di Corsica.",
+      "category": "New Perfumes",
+      "author": "Iviucciu di Corsica",
+      "published": 1798153004
+    },
+    {
+      "title": "Iviucciu di Corsica — Turchinu di Corsica",
+      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Turchinu-di-Corsica-151285.html",
+      "description": "New perfume listing: Turchinu di Corsica by Iviucciu di Corsica.",
+      "category": "New Perfumes",
+      "author": "Iviucciu di Corsica",
+      "published": 1798153004
+    },
+    {
+      "title": "Iviucciu di Corsica — Iviucciu di Corsica Femme",
+      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Iviucciu-di-Corsica-Femme-151284.html",
+      "description": "New perfume listing: Iviucciu di Corsica Femme by Iviucciu di Corsica.",
+      "category": "New Perfumes",
+      "author": "Iviucciu di Corsica",
+      "published": 1798153004
+    },
+    {
+      "title": "Iviucciu di Corsica — Iviucciu di Corsica Homme",
+      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Iviucciu-di-Corsica-Homme-151283.html",
+      "description": "New perfume listing: Iviucciu di Corsica Homme by Iviucciu di Corsica.",
+      "category": "New Perfumes",
+      "author": "Iviucciu di Corsica",
+      "published": 1798153004
+    },
+    {
+      "title": "Iviucciu di Corsica — Capi Corsu",
+      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Capi-Corsu-151282.html",
+      "description": "New perfume listing: Capi Corsu by Iviucciu di Corsica.",
+      "category": "New Perfumes",
+      "author": "Iviucciu di Corsica",
+      "published": 1798153004
+    },
+    {
+      "title": "Iviucciu di Corsica — Scandola",
+      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Scandola-151281.html",
+      "description": "New perfume listing: Scandola by Iviucciu di Corsica.",
+      "category": "New Perfumes",
+      "author": "Iviucciu di Corsica",
+      "published": 1798153004
+    },
+    {
+      "title": "Iviucciu di Corsica — L'Oriente",
+      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/L-Oriente-151280.html",
+      "description": "New perfume listing: L'Oriente by Iviucciu di Corsica.",
+      "category": "New Perfumes",
+      "author": "Iviucciu di Corsica",
+      "published": 1798153004
+    },
+    {
+      "title": "Iviucciu di Corsica — Roccapina",
+      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Roccapina-151279.html",
+      "description": "New perfume listing: Roccapina by Iviucciu di Corsica.",
+      "category": "New Perfumes",
+      "author": "Iviucciu di Corsica",
+      "published": 1798153004
+    },
+    {
+      "title": "Iviucciu di Corsica — Santa Giulia",
+      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Santa-Giulia-151278.html",
+      "description": "New perfume listing: Santa Giulia by Iviucciu di Corsica.",
+      "category": "New Perfumes",
+      "author": "Iviucciu di Corsica",
+      "published": 1798153004
+    },
+    {
+      "title": "Yardley — Les Secret des Dieux",
+      "link": "https://www.fragrantica.com/perfume/Yardley/Les-Secret-des-Dieux-151240.html",
+      "description": "New perfume listing: Les Secret des Dieux by Yardley.",
+      "category": "New Perfumes",
+      "author": "Yardley",
+      "published": 1798153004
+    },
+    {
+      "title": "Yardley — Leather",
+      "link": "https://www.fragrantica.com/perfume/Yardley/Leather-151239.html",
+      "description": "New perfume listing: Leather by Yardley.",
+      "category": "New Perfumes",
+      "author": "Yardley",
+      "published": 1798153004
+    },
+    {
+      "title": "Yardley — Lavenesque",
+      "link": "https://www.fragrantica.com/perfume/Yardley/Lavenesque-151238.html",
+      "description": "New perfume listing: Lavenesque by Yardley.",
+      "category": "New Perfumes",
+      "author": "Yardley",
+      "published": 1798153004
+    },
+    {
+      "title": "Yardley — Laughter 1976",
+      "link": "https://www.fragrantica.com/perfume/Yardley/Laughter-1976-151237.html",
+      "description": "New perfume listing: Laughter 1976 by Yardley.",
+      "category": "New Perfumes",
+      "author": "Yardley",
+      "published": 1798153004
+    },
+    {
+      "title": "Yardley — Lace 1964",
+      "link": "https://www.fragrantica.com/perfume/Yardley/Lace-1964-151236.html",
+      "description": "New perfume listing: Lace 1964 by Yardley.",
+      "category": "New Perfumes",
+      "author": "Yardley",
+      "published": 1798153004
+    },
     {
       "title": "Yardley — Gentleman Grandiose",
       "link": "https://www.fragrantica.com/perfume/Yardley/Gentleman-Grandiose-151225.html",
@@ -1184,422 +1600,6 @@
       "description": "New perfume listing: Marina (Marine) by Iviucciu di Corsica.",
       "category": "New Perfumes",
       "author": "Iviucciu di Corsica",
-      "published": 1798066670
-    },
-    {
-      "title": "Iviucciu di Corsica — Amandula (Almond)",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Amandula-Almond-151152.html",
-      "description": "New perfume listing: Amandula (Almond) by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798066670
-    },
-    {
-      "title": "Iviucciu di Corsica — Zuccaru Gourmand (Sucré Gourmand)",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Zuccaru-Gourmand-Sucre-Gourmand-151151.html",
-      "description": "New perfume listing: Zuccaru Gourmand (Sucré Gourmand) by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798066670
-    },
-    {
-      "title": "Iviucciu di Corsica — Vervena (Verbena)",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Vervena-Verbena-151150.html",
-      "description": "New perfume listing: Vervena (Verbena) by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798066670
-    },
-    {
-      "title": "Iviucciu di Corsica — Vaniglia (Vanilla)",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Vaniglia-Vanilla-151149.html",
-      "description": "New perfume listing: Vaniglia (Vanilla) by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798066670
-    },
-    {
-      "title": "Iviucciu di Corsica — Pacciulì (Patchouli)",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Pacciuli-Patchouli-151148.html",
-      "description": "New perfume listing: Pacciulì (Patchouli) by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798066670
-    },
-    {
-      "title": "Iviucciu di Corsica — Mora è Muscu (Blackberry and Musk)",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Mora-e-Muscu-Blackberry-and-Musk-151147.html",
-      "description": "New perfume listing: Mora è Muscu (Blackberry and Musk) by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798066670
-    },
-    {
-      "title": "Iviucciu di Corsica — Latte di Sumera (Donkey Milk)",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Latte-di-Sumera-Donkey-Milk-151146.html",
-      "description": "New perfume listing: Latte di Sumera (Donkey Milk) by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798066670
-    },
-    {
-      "title": "Iviucciu di Corsica — Fiori d'Aranciu (Orange Blossom)",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Fiori-d-Aranciu-Orange-Blossom-151145.html",
-      "description": "New perfume listing: Fiori d'Aranciu (Orange Blossom) by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798066670
-    },
-    {
-      "title": "Iviucciu di Corsica — Ficu (Fig)",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Ficu-Fig-151144.html",
-      "description": "New perfume listing: Ficu (Fig) by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798066670
-    },
-    {
-      "title": "Iviucciu di Corsica — Mediterraniu",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Mediterraniu-151142.html",
-      "description": "New perfume listing: Mediterraniu by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798066670
-    },
-    {
-      "title": "Iviucciu di Corsica — Revellata",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Revellata-151141.html",
-      "description": "New perfume listing: Revellata by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798066670
-    },
-    {
-      "title": "Iviucciu di Corsica — U Libecciu",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/U-Libecciu-151140.html",
-      "description": "New perfume listing: U Libecciu by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798066670
-    },
-    {
-      "title": "Iviucciu di Corsica — Filetta",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Filetta-151139.html",
-      "description": "New perfume listing: Filetta by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798066670
-    },
-    {
-      "title": "Iviucciu di Corsica — Castagna (Chestnut)",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Castagna-Chestnut-151138.html",
-      "description": "New perfume listing: Castagna (Chestnut) by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798066670
-    },
-    {
-      "title": "Iviucciu di Corsica — Alimea (Cédrat)",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Alimea-Cedrat-151137.html",
-      "description": "New perfume listing: Alimea (Cédrat) by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798066670
-    },
-    {
-      "title": "Iviucciu di Corsica — Morta (Myrtle)",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Morta-Myrtle-151136.html",
-      "description": "New perfume listing: Morta (Myrtle) by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798066670
-    },
-    {
-      "title": "Osma Perfumes — Blanche",
-      "link": "https://www.fragrantica.com/perfume/Osma-Perfumes/Blanche-151135.html",
-      "description": "New perfume listing: Blanche by Osma Perfumes.",
-      "category": "New Perfumes",
-      "author": "Osma Perfumes",
-      "published": 1798066670
-    },
-    {
-      "title": "Iviucciu di Corsica — Machja (Maquis)",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Machja-Maquis-151134.html",
-      "description": "New perfume listing: Machja (Maquis) by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798066670
-    },
-    {
-      "title": "Iviucciu di Corsica — Murza (Immortelle)",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Murza-Immortelle-151133.html",
-      "description": "New perfume listing: Murza (Immortelle) by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798066670
-    },
-    {
-      "title": "Scalpers — The Club Privé Elixir",
-      "link": "https://www.fragrantica.com/perfume/Scalpers/The-Club-Prive-Elixir-151132.html",
-      "description": "New perfume listing: The Club Privé Elixir by Scalpers.",
-      "category": "New Perfumes",
-      "author": "Scalpers",
-      "published": 1798066670
-    },
-    {
-      "title": "Scalpers — The Band is Back For Her",
-      "link": "https://www.fragrantica.com/perfume/Scalpers/The-Band-is-Back-For-Her-151131.html",
-      "description": "New perfume listing: The Band is Back For Her by Scalpers.",
-      "category": "New Perfumes",
-      "author": "Scalpers",
-      "published": 1798066670
-    },
-    {
-      "title": "Scalpers — The Band is Back For Him",
-      "link": "https://www.fragrantica.com/perfume/Scalpers/The-Band-is-Back-For-Him-151130.html",
-      "description": "New perfume listing: The Band is Back For Him by Scalpers.",
-      "category": "New Perfumes",
-      "author": "Scalpers",
-      "published": 1798066670
-    },
-    {
-      "title": "H&M — Night Iris",
-      "link": "https://www.fragrantica.com/perfume/H-M/Night-Iris-151129.html",
-      "description": "New perfume listing: Night Iris by H&M.",
-      "category": "New Perfumes",
-      "author": "H&M",
-      "published": 1798066670
-    },
-    {
-      "title": "Harmoniche — Austral Bloom",
-      "link": "https://www.fragrantica.com/perfume/Harmoniche/Austral-Bloom-151128.html",
-      "description": "New perfume listing: Austral Bloom by Harmoniche.",
-      "category": "New Perfumes",
-      "author": "Harmoniche",
-      "published": 1798066670
-    },
-    {
-      "title": "Marcato Scent — Marcato Scent",
-      "link": "https://www.fragrantica.com/perfume/Marcato-Scent/Marcato-Scent-151127.html",
-      "description": "New perfume listing: Marcato Scent by Marcato Scent.",
-      "category": "New Perfumes",
-      "author": "Marcato Scent",
-      "published": 1798066670
-    },
-    {
-      "title": "John Richmond — RICH Woman",
-      "link": "https://www.fragrantica.com/perfume/John-Richmond/RICH-Woman-151126.html",
-      "description": "New perfume listing: RICH Woman by John Richmond.",
-      "category": "New Perfumes",
-      "author": "John Richmond",
-      "published": 1798066670
-    },
-    {
-      "title": "La Maga y El Lobo — Sublime",
-      "link": "https://www.fragrantica.com/perfume/La-Maga-y-El-Lobo/Sublime-151125.html",
-      "description": "New perfume listing: Sublime by La Maga y El Lobo.",
-      "category": "New Perfumes",
-      "author": "La Maga y El Lobo",
-      "published": 1798066670
-    },
-    {
-      "title": "La Maga y El Lobo — Sombras del Bosque",
-      "link": "https://www.fragrantica.com/perfume/La-Maga-y-El-Lobo/Sombras-del-Bosque-151124.html",
-      "description": "New perfume listing: Sombras del Bosque by La Maga y El Lobo.",
-      "category": "New Perfumes",
-      "author": "La Maga y El Lobo",
-      "published": 1798066670
-    },
-    {
-      "title": "La Maga y El Lobo — Shogun",
-      "link": "https://www.fragrantica.com/perfume/La-Maga-y-El-Lobo/Shogun-151123.html",
-      "description": "New perfume listing: Shogun by La Maga y El Lobo.",
-      "category": "New Perfumes",
-      "author": "La Maga y El Lobo",
-      "published": 1798066670
-    },
-    {
-      "title": "La Maga y El Lobo — Prisma",
-      "link": "https://www.fragrantica.com/perfume/La-Maga-y-El-Lobo/Prisma-151122.html",
-      "description": "New perfume listing: Prisma by La Maga y El Lobo.",
-      "category": "New Perfumes",
-      "author": "La Maga y El Lobo",
-      "published": 1798066670
-    },
-    {
-      "title": "La Maga y El Lobo — Oasis",
-      "link": "https://www.fragrantica.com/perfume/La-Maga-y-El-Lobo/Oasis-151121.html",
-      "description": "New perfume listing: Oasis by La Maga y El Lobo.",
-      "category": "New Perfumes",
-      "author": "La Maga y El Lobo",
-      "published": 1798066670
-    },
-    {
-      "title": "Henry Jacques — Roi Sans Équipage",
-      "link": "https://www.fragrantica.com/perfume/Henry-Jacques/Roi-Sans-Equipage-151143.html",
-      "description": "New perfume listing: Roi Sans Équipage by Henry Jacques.",
-      "category": "New Perfumes",
-      "author": "Henry Jacques",
-      "published": 1798066670
-    },
-    {
-      "title": "Victoria's Secret — Secret Crush",
-      "link": "https://www.fragrantica.com/perfume/Victoria-s-Secret/Secret-Crush-151104.html",
-      "description": "New perfume listing: Secret Crush by Victoria's Secret.",
-      "category": "New Perfumes",
-      "author": "Victoria's Secret",
-      "published": 1798066670
-    },
-    {
-      "title": "Victoria's Secret — Heartbreaker",
-      "link": "https://www.fragrantica.com/perfume/Victoria-s-Secret/Heartbreaker-151103.html",
-      "description": "New perfume listing: Heartbreaker by Victoria's Secret.",
-      "category": "New Perfumes",
-      "author": "Victoria's Secret",
-      "published": 1798066670
-    },
-    {
-      "title": "Victoria's Secret — Extra Sweet",
-      "link": "https://www.fragrantica.com/perfume/Victoria-s-Secret/Extra-Sweet-151102.html",
-      "description": "New perfume listing: Extra Sweet by Victoria's Secret.",
-      "category": "New Perfumes",
-      "author": "Victoria's Secret",
-      "published": 1798066670
-    },
-    {
-      "title": "Victoria's Secret — Dream Girl",
-      "link": "https://www.fragrantica.com/perfume/Victoria-s-Secret/Dream-Girl-151101.html",
-      "description": "New perfume listing: Dream Girl by Victoria's Secret.",
-      "category": "New Perfumes",
-      "author": "Victoria's Secret",
-      "published": 1798066670
-    },
-    {
-      "title": "La Rive — Distant Wave",
-      "link": "https://www.fragrantica.com/perfume/La-Rive/Distant-Wave-151100.html",
-      "description": "New perfume listing: Distant Wave by La Rive.",
-      "category": "New Perfumes",
-      "author": "La Rive",
-      "published": 1798066670
-    },
-    {
-      "title": "Jean Marc Paris — Paris Bleu Platinum",
-      "link": "https://www.fragrantica.com/perfume/Jean-Marc-Paris/Paris-Bleu-Platinum-151099.html",
-      "description": "New perfume listing: Paris Bleu Platinum by Jean Marc Paris.",
-      "category": "New Perfumes",
-      "author": "Jean Marc Paris",
-      "published": 1798066670
-    },
-    {
-      "title": "PARIS CORNER — Emir Metálico",
-      "link": "https://www.fragrantica.com/perfume/PARIS-CORNER/Emir-Metalico-151096.html",
-      "description": "New perfume listing: Emir Metálico by PARIS CORNER.",
-      "category": "New Perfumes",
-      "author": "PARIS CORNER",
-      "published": 1798066670
-    },
-    {
-      "title": "Antonelli Ki Parfums — Soblazn",
-      "link": "https://www.fragrantica.com/perfume/Antonelli-Ki-Parfums/Soblazn-150941.html",
-      "description": "New perfume listing: Soblazn by Antonelli Ki Parfums.",
-      "category": "New Perfumes",
-      "author": "Antonelli Ki Parfums",
-      "published": 1798066670
-    },
-    {
-      "title": "Antonelli Ki Parfums — Phangan",
-      "link": "https://www.fragrantica.com/perfume/Antonelli-Ki-Parfums/Phangan-150940.html",
-      "description": "New perfume listing: Phangan by Antonelli Ki Parfums.",
-      "category": "New Perfumes",
-      "author": "Antonelli Ki Parfums",
-      "published": 1798066670
-    },
-    {
-      "title": "Assaf — Pink Lady",
-      "link": "https://www.fragrantica.com/perfume/Assaf/Pink-Lady-150930.html",
-      "description": "New perfume listing: Pink Lady by Assaf.",
-      "category": "New Perfumes",
-      "author": "Assaf",
-      "published": 1798066670
-    },
-    {
-      "title": "Lab Fragrance — White Sheikh",
-      "link": "https://www.fragrantica.com/perfume/Lab-Fragrance/White-Sheikh-150925.html",
-      "description": "New perfume listing: White Sheikh by Lab Fragrance.",
-      "category": "New Perfumes",
-      "author": "Lab Fragrance",
-      "published": 1798066670
-    },
-    {
-      "title": "Lab Fragrance — Spicy Leather",
-      "link": "https://www.fragrantica.com/perfume/Lab-Fragrance/Spicy-Leather-150924.html",
-      "description": "New perfume listing: Spicy Leather by Lab Fragrance.",
-      "category": "New Perfumes",
-      "author": "Lab Fragrance",
-      "published": 1798066670
-    },
-    {
-      "title": "Lab Fragrance — Temptation",
-      "link": "https://www.fragrantica.com/perfume/Lab-Fragrance/Temptation-150923.html",
-      "description": "New perfume listing: Temptation by Lab Fragrance.",
-      "category": "New Perfumes",
-      "author": "Lab Fragrance",
-      "published": 1798066670
-    },
-    {
-      "title": "Lab Fragrance — Adventurer",
-      "link": "https://www.fragrantica.com/perfume/Lab-Fragrance/Adventurer-150922.html",
-      "description": "New perfume listing: Adventurer by Lab Fragrance.",
-      "category": "New Perfumes",
-      "author": "Lab Fragrance",
-      "published": 1798066670
-    },
-    {
-      "title": "Lab Fragrance — Vetiver",
-      "link": "https://www.fragrantica.com/perfume/Lab-Fragrance/Vetiver-150921.html",
-      "description": "New perfume listing: Vetiver by Lab Fragrance.",
-      "category": "New Perfumes",
-      "author": "Lab Fragrance",
-      "published": 1798066670
-    },
-    {
-      "title": "Lab Fragrance — Venetian Night",
-      "link": "https://www.fragrantica.com/perfume/Lab-Fragrance/Venetian-Night-150920.html",
-      "description": "New perfume listing: Venetian Night by Lab Fragrance.",
-      "category": "New Perfumes",
-      "author": "Lab Fragrance",
-      "published": 1798066670
-    },
-    {
-      "title": "Lab Fragrance — BALI",
-      "link": "https://www.fragrantica.com/perfume/Lab-Fragrance/BALI-150919.html",
-      "description": "New perfume listing: BALI by Lab Fragrance.",
-      "category": "New Perfumes",
-      "author": "Lab Fragrance",
-      "published": 1798066670
-    },
-    {
-      "title": "Lab Fragrance — Arabian Night",
-      "link": "https://www.fragrantica.com/perfume/Lab-Fragrance/Arabian-Night-150918.html",
-      "description": "New perfume listing: Arabian Night by Lab Fragrance.",
-      "category": "New Perfumes",
-      "author": "Lab Fragrance",
-      "published": 1798066670
-    },
-    {
-      "title": "Lab Fragrance — Black Sheikh",
-      "link": "https://www.fragrantica.com/perfume/Lab-Fragrance/Black-Sheikh-150917.html",
-      "description": "New perfume listing: Black Sheikh by Lab Fragrance.",
-      "category": "New Perfumes",
-      "author": "Lab Fragrance",
-      "published": 1798066670
-    },
-    {
-      "title": "Lab Fragrance — Crystal Amber",
-      "link": "https://www.fragrantica.com/perfume/Lab-Fragrance/Crystal-Amber-150916.html",
-      "description": "New perfume listing: Crystal Amber by Lab Fragrance.",
-      "category": "New Perfumes",
-      "author": "Lab Fragrance",
       "published": 1798066670
     }
   ]
