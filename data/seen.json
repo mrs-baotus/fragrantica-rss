@@ -1,6 +1,30 @@
 {
   "news": [
     {
+      "title": "Coma Or Gasm by Maison Ric Paris: Not Groundbreaking, Yet Beautiful",
+      "link": "https://www.fragrantica.com/news/Coma-Or-Gasm-by-Maison-Ric-Paris-Not-Groundbreaking-Yet-Beautiful-26942.html",
+      "description": "A rich, even excessive fragrance with a multitude of notes, nuances, and references, yet one that offers an intriguing play of contrasts.",
+      "category": "Fragrance Reviews",
+      "author": "Daria Bogdanova",
+      "published": 1798205704
+    },
+    {
+      "title": "Chase Collection: The White Knight and The Queen",
+      "link": "https://www.fragrantica.com/news/Chase-Collection-The-White-Knight-and-The-Queen-26941.html",
+      "description": "Part of the white chess team",
+      "category": "Fragrance Reviews",
+      "author": "Sergey Borisov",
+      "published": 1798195023
+    },
+    {
+      "title": "Merry Christmas 2026!",
+      "link": "https://www.fragrantica.com/news/Merry-Christmas-2026-26940.html",
+      "description": "Wishing you a season of joy, hope, and love",
+      "category": "Art Books Events",
+      "author": "Beth Butterfield",
+      "published": 1798182005
+    },
+    {
       "title": "THE MERCHANT OF VENICE Fortuny Collection: Eleonora, Isadora and Henriette",
       "link": "https://www.fragrantica.com/news/THE-MERCHANT-OF-VENICE-Fortuny-Collection-Eleonora-Isadora-and-Henriette-26939.html",
       "description": "The Merchant of Venice introduces FORTVNY, its newest luxury fragrance collection, conceived in collaboration with the prestigious Venetian house Fortuny",
@@ -775,33 +799,345 @@
       "category": "Art Books Events",
       "author": "John Biebel",
       "published": 1797124503
-    },
-    {
-      "title": "GUERLAIN L’Homme Idéal Vert d’Amande",
-      "link": "https://www.fragrantica.com/news/GUERLAIN-L-Homme-Ideal-Vert-d-Amande-26842.html",
-      "description": "L’Homme Idéal Vert d’Amande, an almond note reinterpreted through a roasted pistachio accord in a chocolatey trail.",
-      "category": "New Fragrances",
-      "author": "Sandra Raičević Petrović",
-      "published": 1797111723
-    },
-    {
-      "title": "Ethos Aoud Oud French Avenue",
-      "link": "https://www.fragrantica.com/news/Ethos-Aoud-Oud-French-Avenue-26841.html",
-      "description": "Fruity ouds everywhere!",
-      "category": "Fragrance Reviews",
-      "author": "Iulia Halatz",
-      "published": 1797105843
-    },
-    {
-      "title": "Antinoüs by Anti: A Pleasant Disappointment",
-      "link": "https://www.fragrantica.com/news/Antinoues-by-Anti-A-Pleasant-Disappointment-26840.html",
-      "description": "Sometimes a fragrance fails to live up to the hopes placed on it, and that isn't always a bad thing...",
-      "category": "Fragrance Reviews",
-      "author": "Daria Bogdanova",
-      "published": 1797095823
     }
   ],
   "perfumes": [
+    {
+      "title": "Jean Paul Gaultier — Le Male Platinum",
+      "link": "https://www.fragrantica.com/perfume/Jean-Paul-Gaultier/Le-Male-Platinum-151400.html",
+      "description": "New perfume listing: Le Male Platinum by Jean Paul Gaultier.",
+      "category": "New Perfumes",
+      "author": "Jean Paul Gaultier",
+      "published": 1798206550
+    },
+    {
+      "title": "Chloé — Nomade Thé d’Égypte",
+      "link": "https://www.fragrantica.com/perfume/Chloe/Nomade-The-d-Egypte-151399.html",
+      "description": "New perfume listing: Nomade Thé d’Égypte by Chloé.",
+      "category": "New Perfumes",
+      "author": "Chloé",
+      "published": 1798206550
+    },
+    {
+      "title": "AXE — АКС На Пляже",
+      "link": "https://www.fragrantica.com/perfume/AXE/AKS-Na-Plaze-151398.html",
+      "description": "New perfume listing: АКС На Пляже by AXE.",
+      "category": "New Perfumes",
+      "author": "AXE",
+      "published": 1798206550
+    },
+    {
+      "title": "AXE — Кожа и печеньки",
+      "link": "https://www.fragrantica.com/perfume/AXE/Koza-i-pecen-ki-151395.html",
+      "description": "New perfume listing: Кожа и печеньки by AXE.",
+      "category": "New Perfumes",
+      "author": "AXE",
+      "published": 1798206550
+    },
+    {
+      "title": "AXE — Tokyo Vibe",
+      "link": "https://www.fragrantica.com/perfume/AXE/Tokyo-Vibe-151394.html",
+      "description": "New perfume listing: Tokyo Vibe by AXE.",
+      "category": "New Perfumes",
+      "author": "AXE",
+      "published": 1798206550
+    },
+    {
+      "title": "Clytia — Jupiter",
+      "link": "https://www.fragrantica.com/perfume/Clytia/Jupiter-151393.html",
+      "description": "New perfume listing: Jupiter by Clytia.",
+      "category": "New Perfumes",
+      "author": "Clytia",
+      "published": 1798206550
+    },
+    {
+      "title": "Clytia — Venus",
+      "link": "https://www.fragrantica.com/perfume/Clytia/Venus-151392.html",
+      "description": "New perfume listing: Venus by Clytia.",
+      "category": "New Perfumes",
+      "author": "Clytia",
+      "published": 1798206550
+    },
+    {
+      "title": "Clytia — Amor Solis",
+      "link": "https://www.fragrantica.com/perfume/Clytia/Amor-Solis-151391.html",
+      "description": "New perfume listing: Amor Solis by Clytia.",
+      "category": "New Perfumes",
+      "author": "Clytia",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Metaphor",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Metaphor-151390.html",
+      "description": "New perfume listing: Metaphor by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Opaline",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Opaline-151389.html",
+      "description": "New perfume listing: Opaline by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Elara",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Elara-151388.html",
+      "description": "New perfume listing: Elara by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Oceanum Rare",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Oceanum-Rare-151387.html",
+      "description": "New perfume listing: Oceanum Rare by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Icy",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Icy-151386.html",
+      "description": "New perfume listing: Icy by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Sleek",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Sleek-151385.html",
+      "description": "New perfume listing: Sleek by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Silent Storm",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Silent-Storm-151384.html",
+      "description": "New perfume listing: Silent Storm by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Momentum",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Momentum-151383.html",
+      "description": "New perfume listing: Momentum by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Nord Bleu",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Nord-Bleu-151382.html",
+      "description": "New perfume listing: Nord Bleu by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Noctis",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Noctis-151381.html",
+      "description": "New perfume listing: Noctis by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Solare",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Solare-151380.html",
+      "description": "New perfume listing: Solare by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Velvet",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Velvet-151379.html",
+      "description": "New perfume listing: Velvet by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Mango",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Mango-151378.html",
+      "description": "New perfume listing: Mango by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Elixir",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Elixir-151377.html",
+      "description": "New perfume listing: Elixir by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Breeze",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Breeze-151376.html",
+      "description": "New perfume listing: Breeze by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Lavender Whisper",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Lavender-Whisper-151375.html",
+      "description": "New perfume listing: Lavender Whisper by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Ivory Alba",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Ivory-Alba-151374.html",
+      "description": "New perfume listing: Ivory Alba by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Frost Bloom",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Frost-Bloom-151373.html",
+      "description": "New perfume listing: Frost Bloom by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Juicy Muse",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Juicy-Muse-151372.html",
+      "description": "New perfume listing: Juicy Muse by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Nourin",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Nourin-151371.html",
+      "description": "New perfume listing: Nourin by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Layan",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Layan-151370.html",
+      "description": "New perfume listing: Layan by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Veritas Blue",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Veritas-Blue-151369.html",
+      "description": "New perfume listing: Veritas Blue by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Veritas Red",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Veritas-Red-151368.html",
+      "description": "New perfume listing: Veritas Red by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Veritas Black",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Veritas-Black-151367.html",
+      "description": "New perfume listing: Veritas Black by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Veritas Classic Brown",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Veritas-Classic-Brown-151366.html",
+      "description": "New perfume listing: Veritas Classic Brown by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Solitude",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Solitude-151365.html",
+      "description": "New perfume listing: Solitude by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "House Of Watan — Addax",
+      "link": "https://www.fragrantica.com/perfume/House-Of-Watan/Addax-151364.html",
+      "description": "New perfume listing: Addax by House Of Watan.",
+      "category": "New Perfumes",
+      "author": "House Of Watan",
+      "published": 1798206550
+    },
+    {
+      "title": "AXE — Collision Wasabi & Fresh Linen",
+      "link": "https://www.fragrantica.com/perfume/AXE/Collision-Wasabi-Fresh-Linen-151397.html",
+      "description": "New perfume listing: Collision Wasabi & Fresh Linen by AXE.",
+      "category": "New Perfumes",
+      "author": "AXE",
+      "published": 1798206550
+    },
+    {
+      "title": "AXE — Collision Fresh Forest & Graffiti",
+      "link": "https://www.fragrantica.com/perfume/AXE/Collision-Fresh-Forest-Graffiti-151396.html",
+      "description": "New perfume listing: Collision Fresh Forest & Graffiti by AXE.",
+      "category": "New Perfumes",
+      "author": "AXE",
+      "published": 1798206550
+    },
+    {
+      "title": "Yardley — You're the Fire Musk",
+      "link": "https://www.fragrantica.com/perfume/Yardley/You-re-the-Fire-Musk-151334.html",
+      "description": "New perfume listing: You're the Fire Musk by Yardley.",
+      "category": "New Perfumes",
+      "author": "Yardley",
+      "published": 1798206550
+    },
+    {
+      "title": "Yardley — Yardley Original 1979",
+      "link": "https://www.fragrantica.com/perfume/Yardley/Yardley-Original-1979-151333.html",
+      "description": "New perfume listing: Yardley Original 1979 by Yardley.",
+      "category": "New Perfumes",
+      "author": "Yardley",
+      "published": 1798206550
+    },
+    {
+      "title": "Yardley — Yardley Musk For Men",
+      "link": "https://www.fragrantica.com/perfume/Yardley/Yardley-Musk-For-Men-151332.html",
+      "description": "New perfume listing: Yardley Musk For Men by Yardley.",
+      "category": "New Perfumes",
+      "author": "Yardley",
+      "published": 1798206550
+    },
+    {
+      "title": "Yardley — White Roses",
+      "link": "https://www.fragrantica.com/perfume/Yardley/White-Roses-151331.html",
+      "description": "New perfume listing: White Roses by Yardley.",
+      "category": "New Perfumes",
+      "author": "Yardley",
+      "published": 1798206550
+    },
+    {
+      "title": "Yardley — White Lavender",
+      "link": "https://www.fragrantica.com/perfume/Yardley/White-Lavender-151330.html",
+      "description": "New perfume listing: White Lavender by Yardley.",
+      "category": "New Perfumes",
+      "author": "Yardley",
+      "published": 1798206550
+    },
     {
       "title": "Bujairami — Chai Time",
       "link": "https://www.fragrantica.com/perfume/Bujairami/Chai-Time-151301.html",
@@ -1265,342 +1601,6 @@
       "category": "New Perfumes",
       "author": "Al-Maham",
       "published": 1798153004
-    },
-    {
-      "title": "Al-Maham — Orchid Noire",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Orchid-Noire-151256.html",
-      "description": "New perfume listing: Orchid Noire by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1798153004
-    },
-    {
-      "title": "Al-Maham — Oman Heritage",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Oman-Heritage-151255.html",
-      "description": "New perfume listing: Oman Heritage by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1798153004
-    },
-    {
-      "title": "Al-Maham — Obsidian Zuhal",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Obsidian-Zuhal-151254.html",
-      "description": "New perfume listing: Obsidian Zuhal by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1798153004
-    },
-    {
-      "title": "Al-Maham — Obsidian Star",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Obsidian-Star-151253.html",
-      "description": "New perfume listing: Obsidian Star by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1798153004
-    },
-    {
-      "title": "Al-Maham — Nyc Love",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Nyc-Love-151252.html",
-      "description": "New perfume listing: Nyc Love by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1798153004
-    },
-    {
-      "title": "Al-Maham — Nux Vanilliae",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Nux-Vanilliae-151251.html",
-      "description": "New perfume listing: Nux Vanilliae by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1798153004
-    },
-    {
-      "title": "Al-Maham — Nutty Creamy Caramel",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Nutty-Creamy-Caramel-151250.html",
-      "description": "New perfume listing: Nutty Creamy Caramel by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1798153004
-    },
-    {
-      "title": "Al-Maham — Noir Absolut",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Noir-Absolut-151249.html",
-      "description": "New perfume listing: Noir Absolut by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1798153004
-    },
-    {
-      "title": "Al-Maham — Night In Qatar",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Night-In-Qatar-151248.html",
-      "description": "New perfume listing: Night In Qatar by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1798153004
-    },
-    {
-      "title": "Al-Maham — Neroli Fusion",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Neroli-Fusion-151247.html",
-      "description": "New perfume listing: Neroli Fusion by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1798153004
-    },
-    {
-      "title": "Al-Maham — Nicole",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Nicole-151246.html",
-      "description": "New perfume listing: Nicole by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1798153004
-    },
-    {
-      "title": "Al-Maham — Neroli Blossom",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Neroli-Blossom-151245.html",
-      "description": "New perfume listing: Neroli Blossom by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1798153004
-    },
-    {
-      "title": "Al-Maham — Nerio",
-      "link": "https://www.fragrantica.com/perfume/Al-Maham/Nerio-151244.html",
-      "description": "New perfume listing: Nerio by Al-Maham.",
-      "category": "New Perfumes",
-      "author": "Al-Maham",
-      "published": 1798153004
-    },
-    {
-      "title": "Iviucciu di Corsica — Naturale (Naturelle)",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Naturale-Naturelle-151290.html",
-      "description": "New perfume listing: Naturale (Naturelle) by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798153004
-    },
-    {
-      "title": "Iviucciu di Corsica — Bella Maria",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Bella-Maria-151288.html",
-      "description": "New perfume listing: Bella Maria by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798153004
-    },
-    {
-      "title": "Iviucciu di Corsica — Andrea",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Andrea-151287.html",
-      "description": "New perfume listing: Andrea by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798153004
-    },
-    {
-      "title": "Iviucciu di Corsica — Acqua di Corsica",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Acqua-di-Corsica-151286.html",
-      "description": "New perfume listing: Acqua di Corsica by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798153004
-    },
-    {
-      "title": "Iviucciu di Corsica — Turchinu di Corsica",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Turchinu-di-Corsica-151285.html",
-      "description": "New perfume listing: Turchinu di Corsica by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798153004
-    },
-    {
-      "title": "Iviucciu di Corsica — Iviucciu di Corsica Femme",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Iviucciu-di-Corsica-Femme-151284.html",
-      "description": "New perfume listing: Iviucciu di Corsica Femme by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798153004
-    },
-    {
-      "title": "Iviucciu di Corsica — Iviucciu di Corsica Homme",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Iviucciu-di-Corsica-Homme-151283.html",
-      "description": "New perfume listing: Iviucciu di Corsica Homme by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798153004
-    },
-    {
-      "title": "Iviucciu di Corsica — Capi Corsu",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Capi-Corsu-151282.html",
-      "description": "New perfume listing: Capi Corsu by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798153004
-    },
-    {
-      "title": "Iviucciu di Corsica — Scandola",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Scandola-151281.html",
-      "description": "New perfume listing: Scandola by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798153004
-    },
-    {
-      "title": "Iviucciu di Corsica — L'Oriente",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/L-Oriente-151280.html",
-      "description": "New perfume listing: L'Oriente by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798153004
-    },
-    {
-      "title": "Iviucciu di Corsica — Roccapina",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Roccapina-151279.html",
-      "description": "New perfume listing: Roccapina by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798153004
-    },
-    {
-      "title": "Iviucciu di Corsica — Santa Giulia",
-      "link": "https://www.fragrantica.com/perfume/Iviucciu-di-Corsica/Santa-Giulia-151278.html",
-      "description": "New perfume listing: Santa Giulia by Iviucciu di Corsica.",
-      "category": "New Perfumes",
-      "author": "Iviucciu di Corsica",
-      "published": 1798153004
-    },
-    {
-      "title": "Yardley — Les Secret des Dieux",
-      "link": "https://www.fragrantica.com/perfume/Yardley/Les-Secret-des-Dieux-151240.html",
-      "description": "New perfume listing: Les Secret des Dieux by Yardley.",
-      "category": "New Perfumes",
-      "author": "Yardley",
-      "published": 1798153004
-    },
-    {
-      "title": "Yardley — Leather",
-      "link": "https://www.fragrantica.com/perfume/Yardley/Leather-151239.html",
-      "description": "New perfume listing: Leather by Yardley.",
-      "category": "New Perfumes",
-      "author": "Yardley",
-      "published": 1798153004
-    },
-    {
-      "title": "Yardley — Lavenesque",
-      "link": "https://www.fragrantica.com/perfume/Yardley/Lavenesque-151238.html",
-      "description": "New perfume listing: Lavenesque by Yardley.",
-      "category": "New Perfumes",
-      "author": "Yardley",
-      "published": 1798153004
-    },
-    {
-      "title": "Yardley — Laughter 1976",
-      "link": "https://www.fragrantica.com/perfume/Yardley/Laughter-1976-151237.html",
-      "description": "New perfume listing: Laughter 1976 by Yardley.",
-      "category": "New Perfumes",
-      "author": "Yardley",
-      "published": 1798153004
-    },
-    {
-      "title": "Yardley — Lace 1964",
-      "link": "https://www.fragrantica.com/perfume/Yardley/Lace-1964-151236.html",
-      "description": "New perfume listing: Lace 1964 by Yardley.",
-      "category": "New Perfumes",
-      "author": "Yardley",
-      "published": 1798153004
-    },
-    {
-      "title": "Yardley — Gentleman Grandiose",
-      "link": "https://www.fragrantica.com/perfume/Yardley/Gentleman-Grandiose-151225.html",
-      "description": "New perfume listing: Gentleman Grandiose by Yardley.",
-      "category": "New Perfumes",
-      "author": "Yardley",
-      "published": 1798120508
-    },
-    {
-      "title": "Jean Paul Gaultier — Gaultier Divine Couture Elixir",
-      "link": "https://www.fragrantica.com/perfume/Jean-Paul-Gaultier/Gaultier-Divine-Couture-Elixir-151200.html",
-      "description": "New perfume listing: Gaultier Divine Couture Elixir by Jean Paul Gaultier.",
-      "category": "New Perfumes",
-      "author": "Jean Paul Gaultier",
-      "published": 1798120508
-    },
-    {
-      "title": "Giorgio Armani — Sì Smoky Flower",
-      "link": "https://www.fragrantica.com/perfume/Giorgio-Armani/Si-Smoky-Flower-151198.html",
-      "description": "New perfume listing: Sì Smoky Flower by Giorgio Armani.",
-      "category": "New Perfumes",
-      "author": "Giorgio Armani",
-      "published": 1798120508
-    },
-    {
-      "title": "Givenchy — Holly Wood",
-      "link": "https://www.fragrantica.com/perfume/Givenchy/Holly-Wood-151195.html",
-      "description": "New perfume listing: Holly Wood by Givenchy.",
-      "category": "New Perfumes",
-      "author": "Givenchy",
-      "published": 1798120508
-    },
-    {
-      "title": "Allso Beauty — 45°N Afterlight",
-      "link": "https://www.fragrantica.com/perfume/Allso-Beauty/450N-Afterlight-151165.html",
-      "description": "New perfume listing: 45°N Afterlight by Allso Beauty.",
-      "category": "New Perfumes",
-      "author": "Allso Beauty",
-      "published": 1798120508
-    },
-    {
-      "title": "Allso Beauty — 22°N Lost in Bazaar",
-      "link": "https://www.fragrantica.com/perfume/Allso-Beauty/220N-Lost-in-Bazaar-151164.html",
-      "description": "New perfume listing: 22°N Lost in Bazaar by Allso Beauty.",
-      "category": "New Perfumes",
-      "author": "Allso Beauty",
-      "published": 1798120508
-    },
-    {
-      "title": "Allso Beauty — 20°S Off Limits",
-      "link": "https://www.fragrantica.com/perfume/Allso-Beauty/200S-Off-Limits-151163.html",
-      "description": "New perfume listing: 20°S Off Limits by Allso Beauty.",
-      "category": "New Perfumes",
-      "author": "Allso Beauty",
-      "published": 1798120508
-    },
-    {
-      "title": "Allso Beauty — 13°S Beneath the Petals",
-      "link": "https://www.fragrantica.com/perfume/Allso-Beauty/130S-Beneath-the-Petals-151162.html",
-      "description": "New perfume listing: 13°S Beneath the Petals by Allso Beauty.",
-      "category": "New Perfumes",
-      "author": "Allso Beauty",
-      "published": 1798120508
-    },
-    {
-      "title": "Allso Beauty — 0° Along Zero",
-      "link": "https://www.fragrantica.com/perfume/Allso-Beauty/00-Along-Zero-151161.html",
-      "description": "New perfume listing: 0° Along Zero by Allso Beauty.",
-      "category": "New Perfumes",
-      "author": "Allso Beauty",
-      "published": 1798120508
-    },
-    {
-      "title": "Yardley — Kiri",
-      "link": "https://www.fragrantica.com/perfume/Yardley/Kiri-151235.html",
-      "description": "New perfume listing: Kiri by Yardley.",
-      "category": "New Perfumes",
-      "author": "Yardley",
-      "published": 1798120508
-    },
-    {
-      "title": "Yardley — Je Suis",
-      "link": "https://www.fragrantica.com/perfume/Yardley/Je-Suis-151234.html",
-      "description": "New perfume listing: Je Suis by Yardley.",
-      "category": "New Perfumes",
-      "author": "Yardley",
-      "published": 1798120508
-    },
-    {
-      "title": "Lentheric — Je Suis",
-      "link": "https://www.fragrantica.com/perfume/Lentheric/Je-Suis-151233.html",
-      "description": "New perfume listing: Je Suis by Lentheric.",
-      "category": "New Perfumes",
-      "author": "Lentheric",
-      "published": 1798120508
     }
   ]
 }
