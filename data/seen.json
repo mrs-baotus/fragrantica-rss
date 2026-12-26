@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "title": "JEAN PAUL GAULTIER Le Male Platinum",
+      "link": "https://www.fragrantica.com/news/JEAN-PAUL-GAULTIER-Le-Male-Platinum-26944.html",
+      "description": "Metallic, salty, cold, minty, aromatic. Gaultier revisits the aromatic freshness of the original Le Male while introducing a more contemporary, mineral-aquatic dimension.",
+      "category": "New Fragrances",
+      "author": "Sandra Raičević Petrović",
+      "published": 1798275664
+    },
+    {
       "title": "Bond No 9 Tuxedo Park: Festive Citrus With Zero Cliches",
       "link": "https://www.fragrantica.com/news/Bond-No-9-Tuxedo-Park-Festive-Citrus-With-Zero-Cliches-26943.html",
       "description": "Grass, zing, spice, shaving foam.",
@@ -791,17 +799,89 @@
       "category": "Fragrance Reviews",
       "author": "Edie Smith",
       "published": 1797152403
-    },
-    {
-      "title": "Nishane Thorns Become Roses: The Richest, Most Ravishing, Regal Rose",
-      "link": "https://www.fragrantica.com/news/Nishane-Thorns-Become-Roses-The-Richest-Most-Ravishing-Regal-Rose-26844.html",
-      "description": "Best rose of the season?",
-      "category": "Fragrance Reviews",
-      "author": "Eddie Bulliqi",
-      "published": 1797135963
     }
   ],
   "perfumes": [
+    {
+      "title": "French Avenue — Rosae",
+      "link": "https://www.fragrantica.com/perfume/French-Avenue/Rosae-151566.html",
+      "description": "New perfume listing: Rosae by French Avenue.",
+      "category": "New Perfumes",
+      "author": "French Avenue",
+      "published": 1798290356
+    },
+    {
+      "title": "Fragrance World — Nexus Red",
+      "link": "https://www.fragrantica.com/perfume/Fragrance-World/Nexus-Red-151565.html",
+      "description": "New perfume listing: Nexus Red by Fragrance World.",
+      "category": "New Perfumes",
+      "author": "Fragrance World",
+      "published": 1798290356
+    },
+    {
+      "title": "Aromatix X French Avenue — Memento Mori",
+      "link": "https://www.fragrantica.com/perfume/Aromatix-X-French-Avenue/Memento-Mori-151564.html",
+      "description": "New perfume listing: Memento Mori by Aromatix X French Avenue.",
+      "category": "New Perfumes",
+      "author": "Aromatix X French Avenue",
+      "published": 1798290356
+    },
+    {
+      "title": "Fragrance World — Nexus Un/Gryn",
+      "link": "https://www.fragrantica.com/perfume/Fragrance-World/Nexus-Un-Gryn-151563.html",
+      "description": "New perfume listing: Nexus Un/Gryn by Fragrance World.",
+      "category": "New Perfumes",
+      "author": "Fragrance World",
+      "published": 1798290356
+    },
+    {
+      "title": "AXE — Collision Wasabi & Fresh Linen",
+      "link": "https://www.fragrantica.com/perfume/AXE/Collision-Wasabi-Fresh-Linen-151397.html",
+      "description": "New perfume listing: Collision Wasabi & Fresh Linen by AXE.",
+      "category": "New Perfumes",
+      "author": "AXE",
+      "published": 1798290356
+    },
+    {
+      "title": "AXE — Collision Fresh Forest & Graffiti",
+      "link": "https://www.fragrantica.com/perfume/AXE/Collision-Fresh-Forest-Graffiti-151396.html",
+      "description": "New perfume listing: Collision Fresh Forest & Graffiti by AXE.",
+      "category": "New Perfumes",
+      "author": "AXE",
+      "published": 1798290356
+    },
+    {
+      "title": "Yardley — You're the Fire Musk",
+      "link": "https://www.fragrantica.com/perfume/Yardley/You-re-the-Fire-Musk-151334.html",
+      "description": "New perfume listing: You're the Fire Musk by Yardley.",
+      "category": "New Perfumes",
+      "author": "Yardley",
+      "published": 1798290356
+    },
+    {
+      "title": "Yardley — Yardley Original 1979",
+      "link": "https://www.fragrantica.com/perfume/Yardley/Yardley-Original-1979-151333.html",
+      "description": "New perfume listing: Yardley Original 1979 by Yardley.",
+      "category": "New Perfumes",
+      "author": "Yardley",
+      "published": 1798290356
+    },
+    {
+      "title": "Yardley — Yardley Musk For Men",
+      "link": "https://www.fragrantica.com/perfume/Yardley/Yardley-Musk-For-Men-151332.html",
+      "description": "New perfume listing: Yardley Musk For Men by Yardley.",
+      "category": "New Perfumes",
+      "author": "Yardley",
+      "published": 1798290356
+    },
+    {
+      "title": "Yardley — White Roses",
+      "link": "https://www.fragrantica.com/perfume/Yardley/White-Roses-151331.html",
+      "description": "New perfume listing: White Roses by Yardley.",
+      "category": "New Perfumes",
+      "author": "Yardley",
+      "published": 1798290356
+    },
     {
       "title": "Al-Maham — The Milkylicious",
       "link": "https://www.fragrantica.com/perfume/Al-Maham/The-Milkylicious-151562.html",
@@ -1521,86 +1601,6 @@
       "category": "New Perfumes",
       "author": "Denver",
       "published": 1798239420
-    },
-    {
-      "title": "Denver — Imperial",
-      "link": "https://www.fragrantica.com/perfume/Denver/Imperial-151407.html",
-      "description": "New perfume listing: Imperial by Denver.",
-      "category": "New Perfumes",
-      "author": "Denver",
-      "published": 1798239420
-    },
-    {
-      "title": "Denver — Pride",
-      "link": "https://www.fragrantica.com/perfume/Denver/Pride-151406.html",
-      "description": "New perfume listing: Pride by Denver.",
-      "category": "New Perfumes",
-      "author": "Denver",
-      "published": 1798239420
-    },
-    {
-      "title": "Denver — Caliber",
-      "link": "https://www.fragrantica.com/perfume/Denver/Caliber-151405.html",
-      "description": "New perfume listing: Caliber by Denver.",
-      "category": "New Perfumes",
-      "author": "Denver",
-      "published": 1798239420
-    },
-    {
-      "title": "Denver — Hamilton",
-      "link": "https://www.fragrantica.com/perfume/Denver/Hamilton-151404.html",
-      "description": "New perfume listing: Hamilton by Denver.",
-      "category": "New Perfumes",
-      "author": "Denver",
-      "published": 1798239420
-    },
-    {
-      "title": "Jean Paul Gaultier — Le Male Platinum",
-      "link": "https://www.fragrantica.com/perfume/Jean-Paul-Gaultier/Le-Male-Platinum-151400.html",
-      "description": "New perfume listing: Le Male Platinum by Jean Paul Gaultier.",
-      "category": "New Perfumes",
-      "author": "Jean Paul Gaultier",
-      "published": 1798206550
-    },
-    {
-      "title": "Chloé — Nomade Thé d’Égypte",
-      "link": "https://www.fragrantica.com/perfume/Chloe/Nomade-The-d-Egypte-151399.html",
-      "description": "New perfume listing: Nomade Thé d’Égypte by Chloé.",
-      "category": "New Perfumes",
-      "author": "Chloé",
-      "published": 1798206550
-    },
-    {
-      "title": "AXE — АКС На Пляже",
-      "link": "https://www.fragrantica.com/perfume/AXE/AKS-Na-Plaze-151398.html",
-      "description": "New perfume listing: АКС На Пляже by AXE.",
-      "category": "New Perfumes",
-      "author": "AXE",
-      "published": 1798206550
-    },
-    {
-      "title": "AXE — Кожа и печеньки",
-      "link": "https://www.fragrantica.com/perfume/AXE/Koza-i-pecen-ki-151395.html",
-      "description": "New perfume listing: Кожа и печеньки by AXE.",
-      "category": "New Perfumes",
-      "author": "AXE",
-      "published": 1798206550
-    },
-    {
-      "title": "AXE — Tokyo Vibe",
-      "link": "https://www.fragrantica.com/perfume/AXE/Tokyo-Vibe-151394.html",
-      "description": "New perfume listing: Tokyo Vibe by AXE.",
-      "category": "New Perfumes",
-      "author": "AXE",
-      "published": 1798206550
-    },
-    {
-      "title": "Clytia — Jupiter",
-      "link": "https://www.fragrantica.com/perfume/Clytia/Jupiter-151393.html",
-      "description": "New perfume listing: Jupiter by Clytia.",
-      "category": "New Perfumes",
-      "author": "Clytia",
-      "published": 1798206550
     }
   ]
 }
