@@ -1,6 +1,46 @@
 {
   "news": [
     {
+      "title": "Xerjoff’s Ubelia Will Set The Ube Trend To Come",
+      "link": "https://www.fragrantica.com/news/Xerjoff-s-Ubelia-Will-Set-The-Ube-Trend-To-Come-26969.html",
+      "description": "Close to coffee but more like mashed potato",
+      "category": "Fragrance Reviews",
+      "author": "Eddie Bulliqi",
+      "published": 1798572606
+    },
+    {
+      "title": "PANTONE 2027: Aqua Splash and the New Dimensions of Aquatic Perfumery",
+      "link": "https://www.fragrantica.com/news/PANTONE-2027-Aqua-Splash-and-the-New-Dimensions-of-Aquatic-Perfumery-26968.html",
+      "description": "From the pioneering marine compositions of the 1990s to contemporary molecular, mineral and saline creations, the...",
+      "category": "Video",
+      "author": "Columns",
+      "published": 1798561806
+    },
+    {
+      "title": "THE SCENT OF 2027: Between Comfort and Contrast",
+      "link": "https://www.fragrantica.com/news/THE-SCENT-OF-2027-Between-Comfort-and-Contrast-26967.html",
+      "description": "A new interpretation of freshness, softness, and luxury: cool minerals, soft musks, raspberries, and refined gourmands.",
+      "category": "Columns",
+      "author": "Sandra Raičević Petrović",
+      "published": 1798561018
+    },
+    {
+      "title": "Perfume Gift Ideas for the Holiday Season",
+      "link": "https://www.fragrantica.com/news/Perfume-Gift-Ideas-for-the-Holiday-Season-26966.html",
+      "description": "Let's visit the perfume stores in search of fragrances with universal appeal to give as gifts this holiday season.",
+      "category": "Columns",
+      "author": "Julia Lukyanenko",
+      "published": 1798551415
+    },
+    {
+      "title": "Atelier Rebul, Five Facets of Istanbul",
+      "link": "https://www.fragrantica.com/news/Atelier-Rebul-Five-Facets-of-Istanbul-26965.html",
+      "description": "A brand that depicts the beauty of Istanbul, as seen by Giulietta.",
+      "category": "Fragrance Reviews",
+      "author": "Giulietta Ptoyan",
+      "published": 1798533545
+    },
+    {
       "title": "Hold Me Closer by Nishane: The Scent of an Unseen Garden",
       "link": "https://www.fragrantica.com/news/Hold-Me-Closer-by-Nishane-The-Scent-of-an-Unseen-Garden-26964.html",
       "description": "To bring back the memory of a single summer evening, perfumer Alexandre Helwani needed several years of work and a little soil from a beet field in northern France.",
@@ -759,49 +799,393 @@
       "category": "Columns",
       "author": "Miguel Matos",
       "published": 1797459184
-    },
-    {
-      "title": "With Daloz, Brume Orpin Sketches a Perfume of Fusion",
-      "link": "https://www.fragrantica.com/news/With-Daloz-Brume-Orpin-Sketches-a-Perfume-of-Fusion-26869.html",
-      "description": "Brume Orpin enriches its range with a ninth chapter, Daloz.",
-      "category": "Fragrance Reviews",
-      "author": "Sophie Normand",
-      "published": 1797448504
-    },
-    {
-      "title": "Astier de Villatte Ready for Christmas!",
-      "link": "https://www.fragrantica.com/news/Astier-de-Villatte-Ready-for-Christmas-26868.html",
-      "description": "With a new perfume and fun ornaments!",
-      "category": "Fragrance Reviews",
-      "author": "Elena Knezevic",
-      "published": 1797438680
-    },
-    {
-      "title": "HABANITA is 105 Years Old: Molinard Celebrates with Limited Editions",
-      "link": "https://www.fragrantica.com/news/HABANITA-is-105-Years-Old-Molinard-Celebrates-with-Limited-Editions-26867.html",
-      "description": "Two exceptional and limited edition products to celebrate a true legend of perfumery.",
-      "category": "Niche Perfumery",
-      "author": "Elena Vosnaki",
-      "published": 1797437367
-    },
-    {
-      "title": "Cashmere First Snow: A Little Jazz in a Winter Reverie",
-      "link": "https://www.fragrantica.com/news/Cashmere-First-Snow-A-Little-Jazz-in-a-Winter-Reverie-26866.html",
-      "description": "A little vanilla, a little old-paper nostalgia, and a touch of boozy sweetness but not in a conventional way. Aromag's First Snow is less about a winter wonderland than the quiet happiness of being somewhere you belong.",
-      "category": "Fragrance Reviews",
-      "author": "Yi Shang (怡 商)",
-      "published": 1797428224
-    },
-    {
-      "title": "Piña Paraíso Kilian Paris — My Answer to Autumn and Winter",
-      "link": "https://www.fragrantica.com/news/Pina-Paraiso-Kilian-Paris-My-Answer-to-Autumn-and-Winter-26865.html",
-      "description": "A little rum, pineapple juice, cream of coconut, and the sun of Copacabana in the darkest time of the year.",
-      "category": "Fragrance Reviews",
-      "author": "Igor Masyukov",
-      "published": 1797390004
     }
   ],
   "perfumes": [
+    {
+      "title": "SHŌ ITO — Kimono",
+      "link": "https://www.fragrantica.com/perfume/SHO-ITO/Kimono-151860.html",
+      "description": "New perfume listing: Kimono by SHŌ ITO.",
+      "category": "New Perfumes",
+      "author": "SHŌ ITO",
+      "published": 1798574321
+    },
+    {
+      "title": "Yugen — WARM",
+      "link": "https://www.fragrantica.com/perfume/Yugen/WARM-151859.html",
+      "description": "New perfume listing: WARM by Yugen.",
+      "category": "New Perfumes",
+      "author": "Yugen",
+      "published": 1798574321
+    },
+    {
+      "title": "Goccia d'Oro — Black Blood",
+      "link": "https://www.fragrantica.com/perfume/Goccia-d-Oro/Black-Blood-151858.html",
+      "description": "New perfume listing: Black Blood by Goccia d'Oro.",
+      "category": "New Perfumes",
+      "author": "Goccia d'Oro",
+      "published": 1798574321
+    },
+    {
+      "title": "The House of Memories — Omoide 1966 (思い出)",
+      "link": "https://www.fragrantica.com/perfume/The-House-of-Memories/Omoide-1966-sii-chu-151857.html",
+      "description": "New perfume listing: Omoide 1966 (思い出) by The House of Memories.",
+      "category": "New Perfumes",
+      "author": "The House of Memories",
+      "published": 1798574321
+    },
+    {
+      "title": "Primana Perfumes — Sesame Mountain",
+      "link": "https://www.fragrantica.com/perfume/Primana-Perfumes/Sesame-Mountain-151856.html",
+      "description": "New perfume listing: Sesame Mountain by Primana Perfumes.",
+      "category": "New Perfumes",
+      "author": "Primana Perfumes",
+      "published": 1798574321
+    },
+    {
+      "title": "Primana Perfumes — Velvet Lady",
+      "link": "https://www.fragrantica.com/perfume/Primana-Perfumes/Velvet-Lady-151855.html",
+      "description": "New perfume listing: Velvet Lady by Primana Perfumes.",
+      "category": "New Perfumes",
+      "author": "Primana Perfumes",
+      "published": 1798574321
+    },
+    {
+      "title": "Primana Perfumes — Nutty Ivory",
+      "link": "https://www.fragrantica.com/perfume/Primana-Perfumes/Nutty-Ivory-151854.html",
+      "description": "New perfume listing: Nutty Ivory by Primana Perfumes.",
+      "category": "New Perfumes",
+      "author": "Primana Perfumes",
+      "published": 1798574321
+    },
+    {
+      "title": "Primana Perfumes — Priya Nectar",
+      "link": "https://www.fragrantica.com/perfume/Primana-Perfumes/Priya-Nectar-151853.html",
+      "description": "New perfume listing: Priya Nectar by Primana Perfumes.",
+      "category": "New Perfumes",
+      "author": "Primana Perfumes",
+      "published": 1798574321
+    },
+    {
+      "title": "Primana Perfumes — One Last Oud",
+      "link": "https://www.fragrantica.com/perfume/Primana-Perfumes/One-Last-Oud-151852.html",
+      "description": "New perfume listing: One Last Oud by Primana Perfumes.",
+      "category": "New Perfumes",
+      "author": "Primana Perfumes",
+      "published": 1798574321
+    },
+    {
+      "title": "Primana Perfumes — White Tobaac",
+      "link": "https://www.fragrantica.com/perfume/Primana-Perfumes/White-Tobaac-151851.html",
+      "description": "New perfume listing: White Tobaac by Primana Perfumes.",
+      "category": "New Perfumes",
+      "author": "Primana Perfumes",
+      "published": 1798574321
+    },
+    {
+      "title": "Laverne — Hunter",
+      "link": "https://www.fragrantica.com/perfume/Laverne/Hunter-151786.html",
+      "description": "New perfume listing: Hunter by Laverne.",
+      "category": "New Perfumes",
+      "author": "Laverne",
+      "published": 1798574321
+    },
+    {
+      "title": "Giorgio Armani — Thé Lapsang",
+      "link": "https://www.fragrantica.com/perfume/Giorgio-Armani/The-Lapsang-151785.html",
+      "description": "New perfume listing: Thé Lapsang by Giorgio Armani.",
+      "category": "New Perfumes",
+      "author": "Giorgio Armani",
+      "published": 1798574321
+    },
+    {
+      "title": "CO:NEZ 꼬네 — Lorelei",
+      "link": "https://www.fragrantica.com/perfume/CO-NEZ-kkone/Lorelei-151784.html",
+      "description": "New perfume listing: Lorelei by CO:NEZ 꼬네.",
+      "category": "New Perfumes",
+      "author": "CO:NEZ 꼬네",
+      "published": 1798574321
+    },
+    {
+      "title": "CO:NEZ 꼬네 — Addiction",
+      "link": "https://www.fragrantica.com/perfume/CO-NEZ-kkone/Addiction-151783.html",
+      "description": "New perfume listing: Addiction by CO:NEZ 꼬네.",
+      "category": "New Perfumes",
+      "author": "CO:NEZ 꼬네",
+      "published": 1798574321
+    },
+    {
+      "title": "CO:NEZ 꼬네 — Flamme",
+      "link": "https://www.fragrantica.com/perfume/CO-NEZ-kkone/Flamme-151782.html",
+      "description": "New perfume listing: Flamme by CO:NEZ 꼬네.",
+      "category": "New Perfumes",
+      "author": "CO:NEZ 꼬네",
+      "published": 1798574321
+    },
+    {
+      "title": "CO:NEZ 꼬네 — Sandelina",
+      "link": "https://www.fragrantica.com/perfume/CO-NEZ-kkone/Sandelina-151781.html",
+      "description": "New perfume listing: Sandelina by CO:NEZ 꼬네.",
+      "category": "New Perfumes",
+      "author": "CO:NEZ 꼬네",
+      "published": 1798574321
+    },
+    {
+      "title": "CO:NEZ 꼬네 — Le Vilain",
+      "link": "https://www.fragrantica.com/perfume/CO-NEZ-kkone/Le-Vilain-151780.html",
+      "description": "New perfume listing: Le Vilain by CO:NEZ 꼬네.",
+      "category": "New Perfumes",
+      "author": "CO:NEZ 꼬네",
+      "published": 1798574321
+    },
+    {
+      "title": "CO:NEZ 꼬네 — Sunny Muse",
+      "link": "https://www.fragrantica.com/perfume/CO-NEZ-kkone/Sunny-Muse-151779.html",
+      "description": "New perfume listing: Sunny Muse by CO:NEZ 꼬네.",
+      "category": "New Perfumes",
+      "author": "CO:NEZ 꼬네",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Lilas Blanc",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Lilas-Blanc-151850.html",
+      "description": "New perfume listing: Lilas Blanc by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Quintessence de Violette",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Quintessence-de-Violette-151849.html",
+      "description": "New perfume listing: Quintessence de Violette by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Héliotrope Blanc",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Heliotrope-Blanc-151848.html",
+      "description": "New perfume listing: Héliotrope Blanc by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Muguet du Japan",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Muguet-du-Japan-151847.html",
+      "description": "New perfume listing: Muguet du Japan by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Foin Nouveau",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Foin-Nouveau-151846.html",
+      "description": "New perfume listing: Foin Nouveau by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Fin de Siecle",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Fin-de-Siecle-151845.html",
+      "description": "New perfume listing: Fin de Siecle by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Chrysodis",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Chrysodis-151844.html",
+      "description": "New perfume listing: Chrysodis by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Reine Marguerite",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Reine-Marguerite-151843.html",
+      "description": "New perfume listing: Reine Marguerite by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — En Forte",
+      "link": "https://www.fragrantica.com/perfume/Agnel/En-Forte-151842.html",
+      "description": "New perfume listing: En Forte by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Bul Bul",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Bul-Bul-151841.html",
+      "description": "New perfume listing: Bul Bul by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Dolly",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Dolly-151840.html",
+      "description": "New perfume listing: Dolly by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Ylang Ylang",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Ylang-Ylang-151839.html",
+      "description": "New perfume listing: Ylang Ylang by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Violette",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Violette-151838.html",
+      "description": "New perfume listing: Violette by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Peau d'Espagne",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Peau-d-Espagne-151837.html",
+      "description": "New perfume listing: Peau d'Espagne by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Parfum Roi",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Parfum-Roi-151836.html",
+      "description": "New perfume listing: Parfum Roi by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Myrianthis",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Myrianthis-151835.html",
+      "description": "New perfume listing: Myrianthis by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Mon Doux Pays",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Mon-Doux-Pays-151834.html",
+      "description": "New perfume listing: Mon Doux Pays by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Mimosa",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Mimosa-151833.html",
+      "description": "New perfume listing: Mimosa by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Matin d'Été",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Matin-d-Ete-151832.html",
+      "description": "New perfume listing: Matin d'Été by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Karistele",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Karistele-151831.html",
+      "description": "New perfume listing: Karistele by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Jeunesse",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Jeunesse-151830.html",
+      "description": "New perfume listing: Jeunesse by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Fête de Nuit",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Fete-de-Nuit-151829.html",
+      "description": "New perfume listing: Fête de Nuit by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — En Forêt",
+      "link": "https://www.fragrantica.com/perfume/Agnel/En-Foret-151828.html",
+      "description": "New perfume listing: En Forêt by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Cuir de Russie",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Cuir-de-Russie-151827.html",
+      "description": "New perfume listing: Cuir de Russie by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Agnel — Chypre",
+      "link": "https://www.fragrantica.com/perfume/Agnel/Chypre-151826.html",
+      "description": "New perfume listing: Chypre by Agnel.",
+      "category": "New Perfumes",
+      "author": "Agnel",
+      "published": 1798574321
+    },
+    {
+      "title": "Maison Violet — Ambre Royal 1890",
+      "link": "https://www.fragrantica.com/perfume/Maison-Violet/Ambre-Royal-1890-151825.html",
+      "description": "New perfume listing: Ambre Royal 1890 by Maison Violet.",
+      "category": "New Perfumes",
+      "author": "Maison Violet",
+      "published": 1798574321
+    },
+    {
+      "title": "Maison Violet — Fête Mondaine",
+      "link": "https://www.fragrantica.com/perfume/Maison-Violet/Fete-Mondaine-151824.html",
+      "description": "New perfume listing: Fête Mondaine by Maison Violet.",
+      "category": "New Perfumes",
+      "author": "Maison Violet",
+      "published": 1798574321
+    },
+    {
+      "title": "Maison Violet — Éternelle Chanson",
+      "link": "https://www.fragrantica.com/perfume/Maison-Violet/Eternelle-Chanson-151823.html",
+      "description": "New perfume listing: Éternelle Chanson by Maison Violet.",
+      "category": "New Perfumes",
+      "author": "Maison Violet",
+      "published": 1798574321
+    },
+    {
+      "title": "Maison Violet — Héliotrope",
+      "link": "https://www.fragrantica.com/perfume/Maison-Violet/Heliotrope-151822.html",
+      "description": "New perfume listing: Héliotrope by Maison Violet.",
+      "category": "New Perfumes",
+      "author": "Maison Violet",
+      "published": 1798574321
+    },
+    {
+      "title": "Maison Violet — Tabac",
+      "link": "https://www.fragrantica.com/perfume/Maison-Violet/Tabac-151821.html",
+      "description": "New perfume listing: Tabac by Maison Violet.",
+      "category": "New Perfumes",
+      "author": "Maison Violet",
+      "published": 1798574321
+    },
     {
       "title": "Cheramy — Pois de Senteur Floral Cologne",
       "link": "https://www.fragrantica.com/perfume/Cheramy/Pois-de-Senteur-Floral-Cologne-151749.html",
@@ -1217,390 +1601,6 @@
       "category": "New Perfumes",
       "author": "The Scent Baker",
       "published": 1798496960
-    },
-    {
-      "title": "The Scent Baker — Naughty Colada",
-      "link": "https://www.fragrantica.com/perfume/The-Scent-Baker/Naughty-Colada-151678.html",
-      "description": "New perfume listing: Naughty Colada by The Scent Baker.",
-      "category": "New Perfumes",
-      "author": "The Scent Baker",
-      "published": 1798496960
-    },
-    {
-      "title": "The Scent Baker — Coconut Overdose",
-      "link": "https://www.fragrantica.com/perfume/The-Scent-Baker/Coconut-Overdose-151677.html",
-      "description": "New perfume listing: Coconut Overdose by The Scent Baker.",
-      "category": "New Perfumes",
-      "author": "The Scent Baker",
-      "published": 1798496960
-    },
-    {
-      "title": "AZALI — Nafees Ruby",
-      "link": "https://www.fragrantica.com/perfume/AZALI/Nafees-Ruby-151676.html",
-      "description": "New perfume listing: Nafees Ruby by AZALI.",
-      "category": "New Perfumes",
-      "author": "AZALI",
-      "published": 1798496960
-    },
-    {
-      "title": "AZALI — Nafees",
-      "link": "https://www.fragrantica.com/perfume/AZALI/Nafees-151675.html",
-      "description": "New perfume listing: Nafees by AZALI.",
-      "category": "New Perfumes",
-      "author": "AZALI",
-      "published": 1798496960
-    },
-    {
-      "title": "AZALI — Walah Azali",
-      "link": "https://www.fragrantica.com/perfume/AZALI/Walah-Azali-151672.html",
-      "description": "New perfume listing: Walah Azali by AZALI.",
-      "category": "New Perfumes",
-      "author": "AZALI",
-      "published": 1798496960
-    },
-    {
-      "title": "AZALI — Taif Azali",
-      "link": "https://www.fragrantica.com/perfume/AZALI/Taif-Azali-151671.html",
-      "description": "New perfume listing: Taif Azali by AZALI.",
-      "category": "New Perfumes",
-      "author": "AZALI",
-      "published": 1798496960
-    },
-    {
-      "title": "AZALI — Khafaya",
-      "link": "https://www.fragrantica.com/perfume/AZALI/Khafaya-151669.html",
-      "description": "New perfume listing: Khafaya by AZALI.",
-      "category": "New Perfumes",
-      "author": "AZALI",
-      "published": 1798496960
-    },
-    {
-      "title": "Taraf Perfumes — Fleur D’Ispahan",
-      "link": "https://www.fragrantica.com/perfume/Taraf-Perfumes/Fleur-D-Ispahan-151668.html",
-      "description": "New perfume listing: Fleur D’Ispahan by Taraf Perfumes.",
-      "category": "New Perfumes",
-      "author": "Taraf Perfumes",
-      "published": 1798496960
-    },
-    {
-      "title": "Taraf Perfumes — Brise Nomade",
-      "link": "https://www.fragrantica.com/perfume/Taraf-Perfumes/Brise-Nomade-151667.html",
-      "description": "New perfume listing: Brise Nomade by Taraf Perfumes.",
-      "category": "New Perfumes",
-      "author": "Taraf Perfumes",
-      "published": 1798496960
-    },
-    {
-      "title": "Le Botanic — Banana Paradise",
-      "link": "https://www.fragrantica.com/perfume/Le-Botanic/Banana-Paradise-151716.html",
-      "description": "New perfume listing: Banana Paradise by Le Botanic.",
-      "category": "New Perfumes",
-      "author": "Le Botanic",
-      "published": 1798496960
-    },
-    {
-      "title": "Le Botanic — Cashmere Sense",
-      "link": "https://www.fragrantica.com/perfume/Le-Botanic/Cashmere-Sense-151715.html",
-      "description": "New perfume listing: Cashmere Sense by Le Botanic.",
-      "category": "New Perfumes",
-      "author": "Le Botanic",
-      "published": 1798496960
-    },
-    {
-      "title": "Le Botanic — Vetiver Root",
-      "link": "https://www.fragrantica.com/perfume/Le-Botanic/Vetiver-Root-151714.html",
-      "description": "New perfume listing: Vetiver Root by Le Botanic.",
-      "category": "New Perfumes",
-      "author": "Le Botanic",
-      "published": 1798496960
-    },
-    {
-      "title": "Le Botanic — Balder",
-      "link": "https://www.fragrantica.com/perfume/Le-Botanic/Balder-151713.html",
-      "description": "New perfume listing: Balder by Le Botanic.",
-      "category": "New Perfumes",
-      "author": "Le Botanic",
-      "published": 1798496960
-    },
-    {
-      "title": "Le Botanic — Vanilla Mood",
-      "link": "https://www.fragrantica.com/perfume/Le-Botanic/Vanilla-Mood-151712.html",
-      "description": "New perfume listing: Vanilla Mood by Le Botanic.",
-      "category": "New Perfumes",
-      "author": "Le Botanic",
-      "published": 1798496960
-    },
-    {
-      "title": "Le Botanic — Petals Orchid",
-      "link": "https://www.fragrantica.com/perfume/Le-Botanic/Petals-Orchid-151711.html",
-      "description": "New perfume listing: Petals Orchid by Le Botanic.",
-      "category": "New Perfumes",
-      "author": "Le Botanic",
-      "published": 1798496960
-    },
-    {
-      "title": "Le Botanic — The Way Sunny",
-      "link": "https://www.fragrantica.com/perfume/Le-Botanic/The-Way-Sunny-151710.html",
-      "description": "New perfume listing: The Way Sunny by Le Botanic.",
-      "category": "New Perfumes",
-      "author": "Le Botanic",
-      "published": 1798496960
-    },
-    {
-      "title": "Le Botanic — Jasmine Affair",
-      "link": "https://www.fragrantica.com/perfume/Le-Botanic/Jasmine-Affair-151709.html",
-      "description": "New perfume listing: Jasmine Affair by Le Botanic.",
-      "category": "New Perfumes",
-      "author": "Le Botanic",
-      "published": 1798496960
-    },
-    {
-      "title": "Le Botanic — Savior Vanilla",
-      "link": "https://www.fragrantica.com/perfume/Le-Botanic/Savior-Vanilla-151708.html",
-      "description": "New perfume listing: Savior Vanilla by Le Botanic.",
-      "category": "New Perfumes",
-      "author": "Le Botanic",
-      "published": 1798496960
-    },
-    {
-      "title": "Cheramy — April Showers",
-      "link": "https://www.fragrantica.com/perfume/Cheramy/April-Showers-151693.html",
-      "description": "New perfume listing: April Showers by Cheramy.",
-      "category": "New Perfumes",
-      "author": "Cheramy",
-      "published": 1798496960
-    },
-    {
-      "title": "Cheramy — Ambrée",
-      "link": "https://www.fragrantica.com/perfume/Cheramy/Ambree-151692.html",
-      "description": "New perfume listing: Ambrée by Cheramy.",
-      "category": "New Perfumes",
-      "author": "Cheramy",
-      "published": 1798496960
-    },
-    {
-      "title": "Charriol — Infinite Celtic Gold",
-      "link": "https://www.fragrantica.com/perfume/Charriol/Infinite-Celtic-Gold-151688.html",
-      "description": "New perfume listing: Infinite Celtic Gold by Charriol.",
-      "category": "New Perfumes",
-      "author": "Charriol",
-      "published": 1798496960
-    },
-    {
-      "title": "AZALI — Murhaf",
-      "link": "https://www.fragrantica.com/perfume/AZALI/Murhaf-151674.html",
-      "description": "New perfume listing: Murhaf by AZALI.",
-      "category": "New Perfumes",
-      "author": "AZALI",
-      "published": 1798496960
-    },
-    {
-      "title": "AZALI — Futoon",
-      "link": "https://www.fragrantica.com/perfume/AZALI/Futoon-151673.html",
-      "description": "New perfume listing: Futoon by AZALI.",
-      "category": "New Perfumes",
-      "author": "AZALI",
-      "published": 1798496960
-    },
-    {
-      "title": "AZALI — Khayal",
-      "link": "https://www.fragrantica.com/perfume/AZALI/Khayal-151670.html",
-      "description": "New perfume listing: Khayal by AZALI.",
-      "category": "New Perfumes",
-      "author": "AZALI",
-      "published": 1798496960
-    },
-    {
-      "title": "Mahmoud Saeed — Al Janadriyah",
-      "link": "https://www.fragrantica.com/perfume/Mahmoud-Saeed/Al-Janadriyah-151664.html",
-      "description": "New perfume listing: Al Janadriyah by Mahmoud Saeed.",
-      "category": "New Perfumes",
-      "author": "Mahmoud Saeed",
-      "published": 1798496960
-    },
-    {
-      "title": "Roja Dove — Harry Potter and the Philosopher's Stone",
-      "link": "https://www.fragrantica.com/perfume/Roja-Dove/Harry-Potter-and-the-Philosopher-s-Stone-151621.html",
-      "description": "New perfume listing: Harry Potter and the Philosopher's Stone by Roja Dove.",
-      "category": "New Perfumes",
-      "author": "Roja Dove",
-      "published": 1798409851
-    },
-    {
-      "title": "Curiosa — Paint Me Pink",
-      "link": "https://www.fragrantica.com/perfume/Curiosa/Paint-Me-Pink-151620.html",
-      "description": "New perfume listing: Paint Me Pink by Curiosa.",
-      "category": "New Perfumes",
-      "author": "Curiosa",
-      "published": 1798409851
-    },
-    {
-      "title": "Curiosa — Liquid Charm",
-      "link": "https://www.fragrantica.com/perfume/Curiosa/Liquid-Charm-151619.html",
-      "description": "New perfume listing: Liquid Charm by Curiosa.",
-      "category": "New Perfumes",
-      "author": "Curiosa",
-      "published": 1798409851
-    },
-    {
-      "title": "Curiosa — Sweet Tooth",
-      "link": "https://www.fragrantica.com/perfume/Curiosa/Sweet-Tooth-151618.html",
-      "description": "New perfume listing: Sweet Tooth by Curiosa.",
-      "category": "New Perfumes",
-      "author": "Curiosa",
-      "published": 1798409851
-    },
-    {
-      "title": "Curiosa — Starlight",
-      "link": "https://www.fragrantica.com/perfume/Curiosa/Starlight-151617.html",
-      "description": "New perfume listing: Starlight by Curiosa.",
-      "category": "New Perfumes",
-      "author": "Curiosa",
-      "published": 1798409851
-    },
-    {
-      "title": "Curiosa — Purple Spell",
-      "link": "https://www.fragrantica.com/perfume/Curiosa/Purple-Spell-151616.html",
-      "description": "New perfume listing: Purple Spell by Curiosa.",
-      "category": "New Perfumes",
-      "author": "Curiosa",
-      "published": 1798409851
-    },
-    {
-      "title": "Clive Christian — Dope",
-      "link": "https://www.fragrantica.com/perfume/Clive-Christian/Dope-151615.html",
-      "description": "New perfume listing: Dope by Clive Christian.",
-      "category": "New Perfumes",
-      "author": "Clive Christian",
-      "published": 1798409851
-    },
-    {
-      "title": "Touché. — La Roseraie",
-      "link": "https://www.fragrantica.com/perfume/Touche/La-Roseraie-151614.html",
-      "description": "New perfume listing: La Roseraie by Touché..",
-      "category": "New Perfumes",
-      "author": "Touché.",
-      "published": 1798409851
-    },
-    {
-      "title": "Day Three — Thorn and Throne",
-      "link": "https://www.fragrantica.com/perfume/Day-Three/Thorn-and-Throne-151613.html",
-      "description": "New perfume listing: Thorn and Throne by Day Three.",
-      "category": "New Perfumes",
-      "author": "Day Three",
-      "published": 1798409851
-    },
-    {
-      "title": "Denver — Regal Dunes",
-      "link": "https://www.fragrantica.com/perfume/Denver/Regal-Dunes-151484.html",
-      "description": "New perfume listing: Regal Dunes by Denver.",
-      "category": "New Perfumes",
-      "author": "Denver",
-      "published": 1798409851
-    },
-    {
-      "title": "Denver — Royal Oud",
-      "link": "https://www.fragrantica.com/perfume/Denver/Royal-Oud-151482.html",
-      "description": "New perfume listing: Royal Oud by Denver.",
-      "category": "New Perfumes",
-      "author": "Denver",
-      "published": 1798409851
-    },
-    {
-      "title": "Denver — Golden Sands",
-      "link": "https://www.fragrantica.com/perfume/Denver/Golden-Sands-151476.html",
-      "description": "New perfume listing: Golden Sands by Denver.",
-      "category": "New Perfumes",
-      "author": "Denver",
-      "published": 1798409851
-    },
-    {
-      "title": "Denver — Chief",
-      "link": "https://www.fragrantica.com/perfume/Denver/Chief-151472.html",
-      "description": "New perfume listing: Chief by Denver.",
-      "category": "New Perfumes",
-      "author": "Denver",
-      "published": 1798409851
-    },
-    {
-      "title": "Denver — Saturday Sunset",
-      "link": "https://www.fragrantica.com/perfume/Denver/Saturday-Sunset-151423.html",
-      "description": "New perfume listing: Saturday Sunset by Denver.",
-      "category": "New Perfumes",
-      "author": "Denver",
-      "published": 1798409851
-    },
-    {
-      "title": "Denver — Wicked Wednesday",
-      "link": "https://www.fragrantica.com/perfume/Denver/Wicked-Wednesday-151422.html",
-      "description": "New perfume listing: Wicked Wednesday by Denver.",
-      "category": "New Perfumes",
-      "author": "Denver",
-      "published": 1798409851
-    },
-    {
-      "title": "Denver — Monday Magnet",
-      "link": "https://www.fragrantica.com/perfume/Denver/Monday-Magnet-151421.html",
-      "description": "New perfume listing: Monday Magnet by Denver.",
-      "category": "New Perfumes",
-      "author": "Denver",
-      "published": 1798409851
-    },
-    {
-      "title": "Denver — Black.code GOAT",
-      "link": "https://www.fragrantica.com/perfume/Denver/Black-code-GOAT-151420.html",
-      "description": "New perfume listing: Black.code GOAT by Denver.",
-      "category": "New Perfumes",
-      "author": "Denver",
-      "published": 1798409851
-    },
-    {
-      "title": "Denver — Black.code",
-      "link": "https://www.fragrantica.com/perfume/Denver/Black-code-151419.html",
-      "description": "New perfume listing: Black.code by Denver.",
-      "category": "New Perfumes",
-      "author": "Denver",
-      "published": 1798409851
-    },
-    {
-      "title": "Denver — Game Face",
-      "link": "https://www.fragrantica.com/perfume/Denver/Game-Face-151418.html",
-      "description": "New perfume listing: Game Face by Denver.",
-      "category": "New Perfumes",
-      "author": "Denver",
-      "published": 1798409851
-    },
-    {
-      "title": "Denver — Rizz God",
-      "link": "https://www.fragrantica.com/perfume/Denver/Rizz-God-151417.html",
-      "description": "New perfume listing: Rizz God by Denver.",
-      "category": "New Perfumes",
-      "author": "Denver",
-      "published": 1798409851
-    },
-    {
-      "title": "Denver — Sun Vibe",
-      "link": "https://www.fragrantica.com/perfume/Denver/Sun-Vibe-151416.html",
-      "description": "New perfume listing: Sun Vibe by Denver.",
-      "category": "New Perfumes",
-      "author": "Denver",
-      "published": 1798409851
-    },
-    {
-      "title": "Denver — Mystic Ocean",
-      "link": "https://www.fragrantica.com/perfume/Denver/Mystic-Ocean-151415.html",
-      "description": "New perfume listing: Mystic Ocean by Denver.",
-      "category": "New Perfumes",
-      "author": "Denver",
-      "published": 1798409851
-    },
-    {
-      "title": "Denver — White Leather",
-      "link": "https://www.fragrantica.com/perfume/Denver/White-Leather-151414.html",
-      "description": "New perfume listing: White Leather by Denver.",
-      "category": "New Perfumes",
-      "author": "Denver",
-      "published": 1798409851
     }
   ]
 }
