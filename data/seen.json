@@ -1,10 +1,34 @@
 {
   "news": [
     {
+      "title": "Fragonard Celebrates Tubéreuse as the Flower of the Year 2027",
+      "link": "https://www.fragrantica.com/news/Fragonard-Celebrates-Tubereuse-as-the-Flower-of-the-Year-2027-26993.html",
+      "description": "Tubéreuse was composed by Quentin Bisch, and it reveals its airy, sun-kissed facets, those of the flower in the early morning, as the dew evaporates with the first rays of sunlight.",
+      "category": "New Fragrances",
+      "author": "Sandra Raičević Petrović",
+      "published": 1798907525
+    },
+    {
+      "title": "Lattafa Sehr Spellbound: The Dark Side of Gourmand",
+      "link": "https://www.fragrantica.com/news/Lattafa-Sehr-Spellbound-The-Dark-Side-of-Gourmand-26992.html",
+      "description": "Smoke and spell; rich, shadowed and magnetic.",
+      "category": "New Fragrances",
+      "author": "Sandra Raičević Petrović",
+      "published": 1798891024
+    },
+    {
+      "title": "Best Perfumes 2026: More Experimentation!",
+      "link": "https://www.fragrantica.com/news/Best-Perfumes-2026-More-Experimentation-26991.html",
+      "description": "May the New Year bring bold perfumery, just like the Wild West!",
+      "category": "Fragrantica",
+      "author": "John Biebel",
+      "published": 1798872964
+    },
+    {
       "title": "THE BEST of 2026: Only Good Vibes",
       "link": "https://www.fragrantica.com/news/THE-BEST-of-2026-Only-Good-Vibes-26990.html",
       "description": "The best of niche perfumery in 2026!",
-      "category": "Fragrance Reviews",
+      "category": "Fragrantica",
       "author": "Alena Lavault",
       "published": 1798858426
     },
@@ -775,33 +799,529 @@
       "category": "Fragrance Reviews",
       "author": "Igor Masyukov",
       "published": 1797701298
-    },
-    {
-      "title": "Givenchy L’Interdit Eau de Parfum Limited Edition: A Haute Couture Touch",
-      "link": "https://www.fragrantica.com/news/Givenchy-L-Interdit-Eau-de-Parfum-Limited-Edition-A-Haute-Couture-Touch-26893.html",
-      "description": "With its newest L’Interdit Eau de Parfum Limited Edition, Givenchy turns its attention to the art of haute couture, revisiting the signature composition through an exquisitely dressed collector’s bottle.",
-      "category": "Fragrance News",
-      "author": "Sandra Raičević Petrović",
-      "published": 1797694503
-    },
-    {
-      "title": "CAROLINA HERRERA La Bomba Wild Amor Collector",
-      "link": "https://www.fragrantica.com/news/CAROLINA-HERRERA-La-Bomba-Wild-Amor-Collector-26892.html",
-      "description": "Carolina Herrera unveils La Bomba Wild Amor Collector Eau de Parfum, dressing its signature butterfly bottle in a striking red and fuchsia zebra print.",
-      "category": "Fragrance News",
-      "author": "Sandra Raičević Petrović",
-      "published": 1797671585
-    },
-    {
-      "title": "Experimental Perfume Club Launches Cigarette After S*",
-      "link": "https://www.fragrantica.com/news/Experimental-Perfume-Club-Launches-Cigarette-After-S-26891.html",
-      "description": "The ritual of a cigarette without the smoke.",
-      "category": "Fragrance Reviews",
-      "author": "Eddie Bulliqi",
-      "published": 1797664324
     }
   ],
   "perfumes": [
+    {
+      "title": "Uptown Perfumery — Just Joe",
+      "link": "https://www.fragrantica.com/perfume/Uptown-Perfumery/Just-Joe-152796.html",
+      "description": "New perfume listing: Just Joe by Uptown Perfumery.",
+      "category": "New Perfumes",
+      "author": "Uptown Perfumery",
+      "published": 1798914299
+    },
+    {
+      "title": "Uptown Perfumery — Classic Whiskey",
+      "link": "https://www.fragrantica.com/perfume/Uptown-Perfumery/Classic-Whiskey-152795.html",
+      "description": "New perfume listing: Classic Whiskey by Uptown Perfumery.",
+      "category": "New Perfumes",
+      "author": "Uptown Perfumery",
+      "published": 1798914299
+    },
+    {
+      "title": "Uptown Perfumery — Ho Ho Ho, Oh No!",
+      "link": "https://www.fragrantica.com/perfume/Uptown-Perfumery/Ho-Ho-Ho-Oh-No-152794.html",
+      "description": "New perfume listing: Ho Ho Ho, Oh No! by Uptown Perfumery.",
+      "category": "New Perfumes",
+      "author": "Uptown Perfumery",
+      "published": 1798914299
+    },
+    {
+      "title": "Uptown Perfumery — Honey, I'm Home",
+      "link": "https://www.fragrantica.com/perfume/Uptown-Perfumery/Honey-I-m-Home-152793.html",
+      "description": "New perfume listing: Honey, I'm Home by Uptown Perfumery.",
+      "category": "New Perfumes",
+      "author": "Uptown Perfumery",
+      "published": 1798914299
+    },
+    {
+      "title": "Uptown Perfumery — I Do, Do You?",
+      "link": "https://www.fragrantica.com/perfume/Uptown-Perfumery/I-Do-Do-You-152792.html",
+      "description": "New perfume listing: I Do, Do You? by Uptown Perfumery.",
+      "category": "New Perfumes",
+      "author": "Uptown Perfumery",
+      "published": 1798914299
+    },
+    {
+      "title": "Uptown Perfumery — Currant Affairs",
+      "link": "https://www.fragrantica.com/perfume/Uptown-Perfumery/Currant-Affairs-152791.html",
+      "description": "New perfume listing: Currant Affairs by Uptown Perfumery.",
+      "category": "New Perfumes",
+      "author": "Uptown Perfumery",
+      "published": 1798914299
+    },
+    {
+      "title": "Uptown Perfumery — Pear-fect Stranger",
+      "link": "https://www.fragrantica.com/perfume/Uptown-Perfumery/Pear-fect-Stranger-152790.html",
+      "description": "New perfume listing: Pear-fect Stranger by Uptown Perfumery.",
+      "category": "New Perfumes",
+      "author": "Uptown Perfumery",
+      "published": 1798914299
+    },
+    {
+      "title": "Théobroma Parfums — Crème Caramel",
+      "link": "https://www.fragrantica.com/perfume/Theobroma-Parfums/Creme-Caramel-152778.html",
+      "description": "New perfume listing: Crème Caramel by Théobroma Parfums.",
+      "category": "New Perfumes",
+      "author": "Théobroma Parfums",
+      "published": 1798914299
+    },
+    {
+      "title": "Farah Al Sarraf — Soul Mirror",
+      "link": "https://www.fragrantica.com/perfume/Farah-Al-Sarraf/Soul-Mirror-152760.html",
+      "description": "New perfume listing: Soul Mirror by Farah Al Sarraf.",
+      "category": "New Perfumes",
+      "author": "Farah Al Sarraf",
+      "published": 1798914299
+    },
+    {
+      "title": "Farah Al Sarraf — 35",
+      "link": "https://www.fragrantica.com/perfume/Farah-Al-Sarraf/35-152759.html",
+      "description": "New perfume listing: 35 by Farah Al Sarraf.",
+      "category": "New Perfumes",
+      "author": "Farah Al Sarraf",
+      "published": 1798914299
+    },
+    {
+      "title": "CORE Fragrance — Core Ascent",
+      "link": "https://www.fragrantica.com/perfume/CORE-Fragrance/Core-Ascent-152748.html",
+      "description": "New perfume listing: Core Ascent by CORE Fragrance.",
+      "category": "New Perfumes",
+      "author": "CORE Fragrance",
+      "published": 1798914299
+    },
+    {
+      "title": "CORE Fragrance — Core Archive",
+      "link": "https://www.fragrantica.com/perfume/CORE-Fragrance/Core-Archive-152746.html",
+      "description": "New perfume listing: Core Archive by CORE Fragrance.",
+      "category": "New Perfumes",
+      "author": "CORE Fragrance",
+      "published": 1798914299
+    },
+    {
+      "title": "CORE Fragrance — Core Blossom",
+      "link": "https://www.fragrantica.com/perfume/CORE-Fragrance/Core-Blossom-152745.html",
+      "description": "New perfume listing: Core Blossom by CORE Fragrance.",
+      "category": "New Perfumes",
+      "author": "CORE Fragrance",
+      "published": 1798914299
+    },
+    {
+      "title": "CORE Fragrance — Core Radiance",
+      "link": "https://www.fragrantica.com/perfume/CORE-Fragrance/Core-Radiance-152744.html",
+      "description": "New perfume listing: Core Radiance by CORE Fragrance.",
+      "category": "New Perfumes",
+      "author": "CORE Fragrance",
+      "published": 1798914299
+    },
+    {
+      "title": "CORE Fragrance — Core Revelry",
+      "link": "https://www.fragrantica.com/perfume/CORE-Fragrance/Core-Revelry-152743.html",
+      "description": "New perfume listing: Core Revelry by CORE Fragrance.",
+      "category": "New Perfumes",
+      "author": "CORE Fragrance",
+      "published": 1798914299
+    },
+    {
+      "title": "CORE Fragrance — Core Nectar",
+      "link": "https://www.fragrantica.com/perfume/CORE-Fragrance/Core-Nectar-152742.html",
+      "description": "New perfume listing: Core Nectar by CORE Fragrance.",
+      "category": "New Perfumes",
+      "author": "CORE Fragrance",
+      "published": 1798914299
+    },
+    {
+      "title": "CORE Fragrance — Core Hearth",
+      "link": "https://www.fragrantica.com/perfume/CORE-Fragrance/Core-Hearth-152741.html",
+      "description": "New perfume listing: Core Hearth by CORE Fragrance.",
+      "category": "New Perfumes",
+      "author": "CORE Fragrance",
+      "published": 1798914299
+    },
+    {
+      "title": "CORE Fragrance — Core Twilight",
+      "link": "https://www.fragrantica.com/perfume/CORE-Fragrance/Core-Twilight-152740.html",
+      "description": "New perfume listing: Core Twilight by CORE Fragrance.",
+      "category": "New Perfumes",
+      "author": "CORE Fragrance",
+      "published": 1798914299
+    },
+    {
+      "title": "You Must Remember This — Bisexual",
+      "link": "https://www.fragrantica.com/perfume/You-Must-Remember-This/Bisexual-152739.html",
+      "description": "New perfume listing: Bisexual by You Must Remember This.",
+      "category": "New Perfumes",
+      "author": "You Must Remember This",
+      "published": 1798914299
+    },
+    {
+      "title": "Risala — Zenith Ayla",
+      "link": "https://www.fragrantica.com/perfume/Risala/Zenith-Ayla-152738.html",
+      "description": "New perfume listing: Zenith Ayla by Risala.",
+      "category": "New Perfumes",
+      "author": "Risala",
+      "published": 1798914299
+    },
+    {
+      "title": "Risala — Zenith Dario",
+      "link": "https://www.fragrantica.com/perfume/Risala/Zenith-Dario-152737.html",
+      "description": "New perfume listing: Zenith Dario by Risala.",
+      "category": "New Perfumes",
+      "author": "Risala",
+      "published": 1798914299
+    },
+    {
+      "title": "Eros Rose — The Desired",
+      "link": "https://www.fragrantica.com/perfume/Eros-Rose/The-Desired-152736.html",
+      "description": "New perfume listing: The Desired by Eros Rose.",
+      "category": "New Perfumes",
+      "author": "Eros Rose",
+      "published": 1798914299
+    },
+    {
+      "title": "Eros Rose — The Return of Happiness",
+      "link": "https://www.fragrantica.com/perfume/Eros-Rose/The-Return-of-Happiness-152735.html",
+      "description": "New perfume listing: The Return of Happiness by Eros Rose.",
+      "category": "New Perfumes",
+      "author": "Eros Rose",
+      "published": 1798914299
+    },
+    {
+      "title": "Eros Rose — Milk and Magnolias",
+      "link": "https://www.fragrantica.com/perfume/Eros-Rose/Milk-and-Magnolias-152734.html",
+      "description": "New perfume listing: Milk and Magnolias by Eros Rose.",
+      "category": "New Perfumes",
+      "author": "Eros Rose",
+      "published": 1798914299
+    },
+    {
+      "title": "Risala — Amore Dolce",
+      "link": "https://www.fragrantica.com/perfume/Risala/Amore-Dolce-152733.html",
+      "description": "New perfume listing: Amore Dolce by Risala.",
+      "category": "New Perfumes",
+      "author": "Risala",
+      "published": 1798914299
+    },
+    {
+      "title": "Eros Rose — Devotion",
+      "link": "https://www.fragrantica.com/perfume/Eros-Rose/Devotion-152732.html",
+      "description": "New perfume listing: Devotion by Eros Rose.",
+      "category": "New Perfumes",
+      "author": "Eros Rose",
+      "published": 1798914299
+    },
+    {
+      "title": "Eros Rose — Vampire Hunter",
+      "link": "https://www.fragrantica.com/perfume/Eros-Rose/Vampire-Hunter-152731.html",
+      "description": "New perfume listing: Vampire Hunter by Eros Rose.",
+      "category": "New Perfumes",
+      "author": "Eros Rose",
+      "published": 1798914299
+    },
+    {
+      "title": "Eros Rose — Winter by Candlelight",
+      "link": "https://www.fragrantica.com/perfume/Eros-Rose/Winter-by-Candlelight-152730.html",
+      "description": "New perfume listing: Winter by Candlelight by Eros Rose.",
+      "category": "New Perfumes",
+      "author": "Eros Rose",
+      "published": 1798914299
+    },
+    {
+      "title": "Eros Rose — Atum",
+      "link": "https://www.fragrantica.com/perfume/Eros-Rose/Atum-152729.html",
+      "description": "New perfume listing: Atum by Eros Rose.",
+      "category": "New Perfumes",
+      "author": "Eros Rose",
+      "published": 1798914299
+    },
+    {
+      "title": "Eros Rose — Vampire Moon",
+      "link": "https://www.fragrantica.com/perfume/Eros-Rose/Vampire-Moon-152728.html",
+      "description": "New perfume listing: Vampire Moon by Eros Rose.",
+      "category": "New Perfumes",
+      "author": "Eros Rose",
+      "published": 1798914299
+    },
+    {
+      "title": "Risala — Amore Eterno",
+      "link": "https://www.fragrantica.com/perfume/Risala/Amore-Eterno-152727.html",
+      "description": "New perfume listing: Amore Eterno by Risala.",
+      "category": "New Perfumes",
+      "author": "Risala",
+      "published": 1798914299
+    },
+    {
+      "title": "Eros Rose — The Lily & The Rose",
+      "link": "https://www.fragrantica.com/perfume/Eros-Rose/The-Lily-The-Rose-152726.html",
+      "description": "New perfume listing: The Lily & The Rose by Eros Rose.",
+      "category": "New Perfumes",
+      "author": "Eros Rose",
+      "published": 1798914299
+    },
+    {
+      "title": "Risala — Gold Amber",
+      "link": "https://www.fragrantica.com/perfume/Risala/Gold-Amber-152725.html",
+      "description": "New perfume listing: Gold Amber by Risala.",
+      "category": "New Perfumes",
+      "author": "Risala",
+      "published": 1798914299
+    },
+    {
+      "title": "Risala — Music of Oud",
+      "link": "https://www.fragrantica.com/perfume/Risala/Music-of-Oud-152724.html",
+      "description": "New perfume listing: Music of Oud by Risala.",
+      "category": "New Perfumes",
+      "author": "Risala",
+      "published": 1798914299
+    },
+    {
+      "title": "Risala — Nujoom Al Layl",
+      "link": "https://www.fragrantica.com/perfume/Risala/Nujoom-Al-Layl-152723.html",
+      "description": "New perfume listing: Nujoom Al Layl by Risala.",
+      "category": "New Perfumes",
+      "author": "Risala",
+      "published": 1798914299
+    },
+    {
+      "title": "Homework — Wood",
+      "link": "https://www.fragrantica.com/perfume/Homework/Wood-152825.html",
+      "description": "New perfume listing: Wood by Homework.",
+      "category": "New Perfumes",
+      "author": "Homework",
+      "published": 1798914299
+    },
+    {
+      "title": "Homework — Fire",
+      "link": "https://www.fragrantica.com/perfume/Homework/Fire-152824.html",
+      "description": "New perfume listing: Fire by Homework.",
+      "category": "New Perfumes",
+      "author": "Homework",
+      "published": 1798914299
+    },
+    {
+      "title": "Homework — Earth",
+      "link": "https://www.fragrantica.com/perfume/Homework/Earth-152823.html",
+      "description": "New perfume listing: Earth by Homework.",
+      "category": "New Perfumes",
+      "author": "Homework",
+      "published": 1798914299
+    },
+    {
+      "title": "Homework — Metal",
+      "link": "https://www.fragrantica.com/perfume/Homework/Metal-152822.html",
+      "description": "New perfume listing: Metal by Homework.",
+      "category": "New Perfumes",
+      "author": "Homework",
+      "published": 1798914299
+    },
+    {
+      "title": "Homework — Water",
+      "link": "https://www.fragrantica.com/perfume/Homework/Water-152821.html",
+      "description": "New perfume listing: Water by Homework.",
+      "category": "New Perfumes",
+      "author": "Homework",
+      "published": 1798914299
+    },
+    {
+      "title": "Fraggo Gamma — Gem of Emerald",
+      "link": "https://www.fragrantica.com/perfume/Fraggo-Gamma/Gem-of-Emerald-152820.html",
+      "description": "New perfume listing: Gem of Emerald by Fraggo Gamma.",
+      "category": "New Perfumes",
+      "author": "Fraggo Gamma",
+      "published": 1798914299
+    },
+    {
+      "title": "Fraggo Gamma — Fruitopia",
+      "link": "https://www.fragrantica.com/perfume/Fraggo-Gamma/Fruitopia-152819.html",
+      "description": "New perfume listing: Fruitopia by Fraggo Gamma.",
+      "category": "New Perfumes",
+      "author": "Fraggo Gamma",
+      "published": 1798914299
+    },
+    {
+      "title": "Fraggo Gamma — Nectar Water",
+      "link": "https://www.fragrantica.com/perfume/Fraggo-Gamma/Nectar-Water-152818.html",
+      "description": "New perfume listing: Nectar Water by Fraggo Gamma.",
+      "category": "New Perfumes",
+      "author": "Fraggo Gamma",
+      "published": 1798914299
+    },
+    {
+      "title": "Fraggo Gamma — Once More Please",
+      "link": "https://www.fragrantica.com/perfume/Fraggo-Gamma/Once-More-Please-152817.html",
+      "description": "New perfume listing: Once More Please by Fraggo Gamma.",
+      "category": "New Perfumes",
+      "author": "Fraggo Gamma",
+      "published": 1798914299
+    },
+    {
+      "title": "Fraggo Gamma — Greek Aoud",
+      "link": "https://www.fragrantica.com/perfume/Fraggo-Gamma/Greek-Aoud-152816.html",
+      "description": "New perfume listing: Greek Aoud by Fraggo Gamma.",
+      "category": "New Perfumes",
+      "author": "Fraggo Gamma",
+      "published": 1798914299
+    },
+    {
+      "title": "Fraggo Gamma — Found in Oz",
+      "link": "https://www.fragrantica.com/perfume/Fraggo-Gamma/Found-in-Oz-152815.html",
+      "description": "New perfume listing: Found in Oz by Fraggo Gamma.",
+      "category": "New Perfumes",
+      "author": "Fraggo Gamma",
+      "published": 1798914299
+    },
+    {
+      "title": "Fraggo Gamma — Poet's Secret",
+      "link": "https://www.fragrantica.com/perfume/Fraggo-Gamma/Poet-s-Secret-152814.html",
+      "description": "New perfume listing: Poet's Secret by Fraggo Gamma.",
+      "category": "New Perfumes",
+      "author": "Fraggo Gamma",
+      "published": 1798914299
+    },
+    {
+      "title": "Fraggo Gamma — Toxic Aoud",
+      "link": "https://www.fragrantica.com/perfume/Fraggo-Gamma/Toxic-Aoud-152813.html",
+      "description": "New perfume listing: Toxic Aoud by Fraggo Gamma.",
+      "category": "New Perfumes",
+      "author": "Fraggo Gamma",
+      "published": 1798914299
+    },
+    {
+      "title": "Fraggo Gamma — Frozen Flame",
+      "link": "https://www.fragrantica.com/perfume/Fraggo-Gamma/Frozen-Flame-152812.html",
+      "description": "New perfume listing: Frozen Flame by Fraggo Gamma.",
+      "category": "New Perfumes",
+      "author": "Fraggo Gamma",
+      "published": 1798914299
+    },
+    {
+      "title": "Fraggo Gamma — Oh! My Serenade",
+      "link": "https://www.fragrantica.com/perfume/Fraggo-Gamma/Oh-My-Serenade-152811.html",
+      "description": "New perfume listing: Oh! My Serenade by Fraggo Gamma.",
+      "category": "New Perfumes",
+      "author": "Fraggo Gamma",
+      "published": 1798914299
+    },
+    {
+      "title": "Fraggo Gamma — Dirty Aoud",
+      "link": "https://www.fragrantica.com/perfume/Fraggo-Gamma/Dirty-Aoud-152810.html",
+      "description": "New perfume listing: Dirty Aoud by Fraggo Gamma.",
+      "category": "New Perfumes",
+      "author": "Fraggo Gamma",
+      "published": 1798914299
+    },
+    {
+      "title": "Fraggo Gamma — Ambrosia",
+      "link": "https://www.fragrantica.com/perfume/Fraggo-Gamma/Ambrosia-152809.html",
+      "description": "New perfume listing: Ambrosia by Fraggo Gamma.",
+      "category": "New Perfumes",
+      "author": "Fraggo Gamma",
+      "published": 1798914299
+    },
+    {
+      "title": "Fraggo Gamma — Cannabliss",
+      "link": "https://www.fragrantica.com/perfume/Fraggo-Gamma/Cannabliss-152808.html",
+      "description": "New perfume listing: Cannabliss by Fraggo Gamma.",
+      "category": "New Perfumes",
+      "author": "Fraggo Gamma",
+      "published": 1798914299
+    },
+    {
+      "title": "Fraggo Gamma — The Last Wish",
+      "link": "https://www.fragrantica.com/perfume/Fraggo-Gamma/The-Last-Wish-152807.html",
+      "description": "New perfume listing: The Last Wish by Fraggo Gamma.",
+      "category": "New Perfumes",
+      "author": "Fraggo Gamma",
+      "published": 1798914299
+    },
+    {
+      "title": "Fraggo Gamma — Ganja Aoud",
+      "link": "https://www.fragrantica.com/perfume/Fraggo-Gamma/Ganja-Aoud-152806.html",
+      "description": "New perfume listing: Ganja Aoud by Fraggo Gamma.",
+      "category": "New Perfumes",
+      "author": "Fraggo Gamma",
+      "published": 1798914299
+    },
+    {
+      "title": "SheaGoldCo — Aubergine + Nettarina",
+      "link": "https://www.fragrantica.com/perfume/SheaGoldCo/Aubergine-Nettarina-152805.html",
+      "description": "New perfume listing: Aubergine + Nettarina by SheaGoldCo.",
+      "category": "New Perfumes",
+      "author": "SheaGoldCo",
+      "published": 1798914299
+    },
+    {
+      "title": "Уральские самоцветы (Ural Gems) — Гранатовый браслет (The Garnet Bracelet)",
+      "link": "https://www.fragrantica.com/perfume/Ural-skie-samocvety-Ural-Gems/Granatovyj-braslet-The-Garnet-Bracelet-152804.html",
+      "description": "New perfume listing: Гранатовый браслет (The Garnet Bracelet) by Уральские самоцветы (Ural Gems).",
+      "category": "New Perfumes",
+      "author": "Уральские самоцветы (Ural Gems)",
+      "published": 1798914299
+    },
+    {
+      "title": "Uptown Perfumery — Pearl Street",
+      "link": "https://www.fragrantica.com/perfume/Uptown-Perfumery/Pearl-Street-152803.html",
+      "description": "New perfume listing: Pearl Street by Uptown Perfumery.",
+      "category": "New Perfumes",
+      "author": "Uptown Perfumery",
+      "published": 1798914299
+    },
+    {
+      "title": "Uptown Perfumery — Night at the Brownstone",
+      "link": "https://www.fragrantica.com/perfume/Uptown-Perfumery/Night-at-the-Brownstone-152802.html",
+      "description": "New perfume listing: Night at the Brownstone by Uptown Perfumery.",
+      "category": "New Perfumes",
+      "author": "Uptown Perfumery",
+      "published": 1798914299
+    },
+    {
+      "title": "Uptown Perfumery — Avenue Tulips",
+      "link": "https://www.fragrantica.com/perfume/Uptown-Perfumery/Avenue-Tulips-152801.html",
+      "description": "New perfume listing: Avenue Tulips by Uptown Perfumery.",
+      "category": "New Perfumes",
+      "author": "Uptown Perfumery",
+      "published": 1798914299
+    },
+    {
+      "title": "Uptown Perfumery — Full Moon Over the Brownstone",
+      "link": "https://www.fragrantica.com/perfume/Uptown-Perfumery/Full-Moon-Over-the-Brownstone-152800.html",
+      "description": "New perfume listing: Full Moon Over the Brownstone by Uptown Perfumery.",
+      "category": "New Perfumes",
+      "author": "Uptown Perfumery",
+      "published": 1798914299
+    },
+    {
+      "title": "Uptown Perfumery — Black & White Cookie",
+      "link": "https://www.fragrantica.com/perfume/Uptown-Perfumery/Black-White-Cookie-152799.html",
+      "description": "New perfume listing: Black & White Cookie by Uptown Perfumery.",
+      "category": "New Perfumes",
+      "author": "Uptown Perfumery",
+      "published": 1798914299
+    },
+    {
+      "title": "Uptown Perfumery — Two Thousand Raindrops",
+      "link": "https://www.fragrantica.com/perfume/Uptown-Perfumery/Two-Thousand-Raindrops-152798.html",
+      "description": "New perfume listing: Two Thousand Raindrops by Uptown Perfumery.",
+      "category": "New Perfumes",
+      "author": "Uptown Perfumery",
+      "published": 1798914299
+    },
+    {
+      "title": "Uptown Perfumery — Day at the Brownstone",
+      "link": "https://www.fragrantica.com/perfume/Uptown-Perfumery/Day-at-the-Brownstone-152797.html",
+      "description": "New perfume listing: Day at the Brownstone by Uptown Perfumery.",
+      "category": "New Perfumes",
+      "author": "Uptown Perfumery",
+      "published": 1798914299
+    },
+    {
+      "title": "Théobroma Parfums — Tisane",
+      "link": "https://www.fragrantica.com/perfume/Theobroma-Parfums/Tisane-152789.html",
+      "description": "New perfume listing: Tisane by Théobroma Parfums.",
+      "category": "New Perfumes",
+      "author": "Théobroma Parfums",
+      "published": 1798914299
+    },
     {
       "title": "Zuliem — Royale",
       "link": "https://www.fragrantica.com/perfume/Zuliem/Royale-152356.html",
@@ -1081,526 +1601,6 @@
       "category": "New Perfumes",
       "author": "Nuit Parfum",
       "published": 1798870791
-    },
-    {
-      "title": "Crimean rose – Крымская роза — Сугдея (Sugdeya)",
-      "link": "https://www.fragrantica.com/perfume/Crimean-rose-Krymskaa-roza/Sugdea-Sugdeya-152354.html",
-      "description": "New perfume listing: Сугдея (Sugdeya) by Crimean rose – Крымская роза.",
-      "category": "New Perfumes",
-      "author": "Crimean rose – Крымская роза",
-      "published": 1798870791
-    },
-    {
-      "title": "Сувенир (Краснодар) — Фиалка",
-      "link": "https://www.fragrantica.com/perfume/Suvenir-Krasnodar/Fialka-152352.html",
-      "description": "New perfume listing: Фиалка by Сувенир (Краснодар).",
-      "category": "New Perfumes",
-      "author": "Сувенир (Краснодар)",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Electric Daisies",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Electric-Daisies-152351.html",
-      "description": "New perfume listing: Electric Daisies by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Tea Garden",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Tea-Garden-152350.html",
-      "description": "New perfume listing: Tea Garden by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Lviv Perfume Factory - Львівська парфумерна фабрика — Золота нива",
-      "link": "https://www.fragrantica.com/perfume/Lviv-Perfume-Factory-L-vivs-ka-parfumerna-fabrika/Zolota-niva-152349.html",
-      "description": "New perfume listing: Золота нива by Lviv Perfume Factory - Львівська парфумерна фабрика.",
-      "category": "New Perfumes",
-      "author": "Lviv Perfume Factory - Львівська парфумерна фабрика",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Tiki Beach",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Tiki-Beach-152348.html",
-      "description": "New perfume listing: Tiki Beach by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Citrine Yuzu",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Citrine-Yuzu-152347.html",
-      "description": "New perfume listing: Citrine Yuzu by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Pina Vanilla",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Pina-Vanilla-152346.html",
-      "description": "New perfume listing: Pina Vanilla by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Royal Frangipani",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Royal-Frangipani-152345.html",
-      "description": "New perfume listing: Royal Frangipani by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Water Roses",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Water-Roses-152344.html",
-      "description": "New perfume listing: Water Roses by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Apricot & Cocoa",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Apricot-Cocoa-152343.html",
-      "description": "New perfume listing: Apricot & Cocoa by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Apple Fig & Vanilla",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Apple-Fig-Vanilla-152342.html",
-      "description": "New perfume listing: Apple Fig & Vanilla by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Gingerlily & Mango",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Gingerlily-Mango-152341.html",
-      "description": "New perfume listing: Gingerlily & Mango by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Pink Frangipani",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Pink-Frangipani-152340.html",
-      "description": "New perfume listing: Pink Frangipani by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Buttercup",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Buttercup-152339.html",
-      "description": "New perfume listing: Buttercup by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Coconut & White Peach",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Coconut-White-Peach-152338.html",
-      "description": "New perfume listing: Coconut & White Peach by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Jasmine Green Tea",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Jasmine-Green-Tea-152337.html",
-      "description": "New perfume listing: Jasmine Green Tea by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Tahitian Gardenia",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Tahitian-Gardenia-152336.html",
-      "description": "New perfume listing: Tahitian Gardenia by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Pink Champagne",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Pink-Champagne-152335.html",
-      "description": "New perfume listing: Pink Champagne by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Jonquil",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Jonquil-152334.html",
-      "description": "New perfume listing: Jonquil by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Lviv Perfume Factory - Львівська парфумерна фабрика — Ясиня",
-      "link": "https://www.fragrantica.com/perfume/Lviv-Perfume-Factory-L-vivs-ka-parfumerna-fabrika/Asina-152333.html",
-      "description": "New perfume listing: Ясиня by Lviv Perfume Factory - Львівська парфумерна фабрика.",
-      "category": "New Perfumes",
-      "author": "Lviv Perfume Factory - Львівська парфумерна фабрика",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Limequat",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Limequat-152332.html",
-      "description": "New perfume listing: Limequat by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Peach Royale",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Peach-Royale-152331.html",
-      "description": "New perfume listing: Peach Royale by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Cotton Flower",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Cotton-Flower-152330.html",
-      "description": "New perfume listing: Cotton Flower by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Elderflowers",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Elderflowers-152329.html",
-      "description": "New perfume listing: Elderflowers by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Bourbon Vanilla",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Bourbon-Vanilla-152328.html",
-      "description": "New perfume listing: Bourbon Vanilla by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Amber Noir",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Amber-Noir-152327.html",
-      "description": "New perfume listing: Amber Noir by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Orangerie",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Orangerie-152326.html",
-      "description": "New perfume listing: Orangerie by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Powder Rose",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Powder-Rose-152325.html",
-      "description": "New perfume listing: Powder Rose by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "Sohum — Lavender Grass",
-      "link": "https://www.fragrantica.com/perfume/Sohum/Lavender-Grass-152324.html",
-      "description": "New perfume listing: Lavender Grass by Sohum.",
-      "category": "New Perfumes",
-      "author": "Sohum",
-      "published": 1798870791
-    },
-    {
-      "title": "HeartMoor — Fairy's Mylk",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Fairy-s-Mylk-152125.html",
-      "description": "New perfume listing: Fairy's Mylk by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "Hugo Boss — BOSS The Scent Cocoa Fever For Him",
-      "link": "https://www.fragrantica.com/perfume/Hugo-Boss/BOSS-The-Scent-Cocoa-Fever-For-Him-152122.html",
-      "description": "New perfume listing: BOSS The Scent Cocoa Fever For Him by Hugo Boss.",
-      "category": "New Perfumes",
-      "author": "Hugo Boss",
-      "published": 1798833195
-    },
-    {
-      "title": "Hugo Boss — Boss The Scent Cherry Fever for Her",
-      "link": "https://www.fragrantica.com/perfume/Hugo-Boss/Boss-The-Scent-Cherry-Fever-for-Her-152121.html",
-      "description": "New perfume listing: Boss The Scent Cherry Fever for Her by Hugo Boss.",
-      "category": "New Perfumes",
-      "author": "Hugo Boss",
-      "published": 1798833195
-    },
-    {
-      "title": "Granado — Café",
-      "link": "https://www.fragrantica.com/perfume/Granado/Cafe-152120.html",
-      "description": "New perfume listing: Café by Granado.",
-      "category": "New Perfumes",
-      "author": "Granado",
-      "published": 1798833195
-    },
-    {
-      "title": "In The Box — Capri Wind",
-      "link": "https://www.fragrantica.com/perfume/In-The-Box/Capri-Wind-152116.html",
-      "description": "New perfume listing: Capri Wind by In The Box.",
-      "category": "New Perfumes",
-      "author": "In The Box",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Pink Motel",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Pink-Motel-152152.html",
-      "description": "New perfume listing: Pink Motel by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — White Noise",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/White-Noise-152151.html",
-      "description": "New perfume listing: White Noise by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Dreamcore",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Dreamcore-152150.html",
-      "description": "New perfume listing: Dreamcore by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Blood Moon",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Blood-Moon-152149.html",
-      "description": "New perfume listing: Blood Moon by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Aurora",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Aurora-152148.html",
-      "description": "New perfume listing: Aurora by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Past Life",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Past-Life-152147.html",
-      "description": "New perfume listing: Past Life by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Kozy Kitten Musk",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Kozy-Kitten-Musk-152146.html",
-      "description": "New perfume listing: Kozy Kitten Musk by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Marshmallow Maniac",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Marshmallow-Maniac-152145.html",
-      "description": "New perfume listing: Marshmallow Maniac by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Fairy's Chocolate Mylk",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Fairy-s-Chocolate-Mylk-152144.html",
-      "description": "New perfume listing: Fairy's Chocolate Mylk by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Fairy Floss Fluff",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Fairy-Floss-Fluff-152143.html",
-      "description": "New perfume listing: Fairy Floss Fluff by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Sirens Skin",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Sirens-Skin-152142.html",
-      "description": "New perfume listing: Sirens Skin by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Sandalwood Secrets",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Sandalwood-Secrets-152141.html",
-      "description": "New perfume listing: Sandalwood Secrets by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Lace Woods",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Lace-Woods-152140.html",
-      "description": "New perfume listing: Lace Woods by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Marshmallow Sprinkles",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Marshmallow-Sprinkles-152139.html",
-      "description": "New perfume listing: Marshmallow Sprinkles by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Pink Dust",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Pink-Dust-152138.html",
-      "description": "New perfume listing: Pink Dust by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Bare Attraction",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Bare-Attraction-152137.html",
-      "description": "New perfume listing: Bare Attraction by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Rainforest Fairy",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Rainforest-Fairy-152136.html",
-      "description": "New perfume listing: Rainforest Fairy by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — The Black Swan",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/The-Black-Swan-152135.html",
-      "description": "New perfume listing: The Black Swan by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — The Wrong Alice",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/The-Wrong-Alice-152134.html",
-      "description": "New perfume listing: The Wrong Alice by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Cocoa Mylk Risotto",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Cocoa-Mylk-Risotto-152133.html",
-      "description": "New perfume listing: Cocoa Mylk Risotto by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Winter Peach Fluff",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Winter-Peach-Fluff-152132.html",
-      "description": "New perfume listing: Winter Peach Fluff by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Fairy's Mylk Elixir",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Fairy-s-Mylk-Elixir-152131.html",
-      "description": "New perfume listing: Fairy's Mylk Elixir by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Vanilla Kitten Mylk",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Vanilla-Kitten-Mylk-152130.html",
-      "description": "New perfume listing: Vanilla Kitten Mylk by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Strange & Unusual",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Strange-Unusual-152129.html",
-      "description": "New perfume listing: Strange & Unusual by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Freak Show",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Freak-Show-152128.html",
-      "description": "New perfume listing: Freak Show by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — The Baddest Witch",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/The-Baddest-Witch-152127.html",
-      "description": "New perfume listing: The Baddest Witch by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Plum Pixie Woods",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Plum-Pixie-Woods-152126.html",
-      "description": "New perfume listing: Plum Pixie Woods by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — Surprise, Bitch",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/Surprise-Bitch-152124.html",
-      "description": "New perfume listing: Surprise, Bitch by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "HeartMoor — The Supreme",
-      "link": "https://www.fragrantica.com/perfume/HeartMoor/The-Supreme-152123.html",
-      "description": "New perfume listing: The Supreme by HeartMoor.",
-      "category": "New Perfumes",
-      "author": "HeartMoor",
-      "published": 1798833195
-    },
-    {
-      "title": "Ja Essence — Divinity Monkey",
-      "link": "https://www.fragrantica.com/perfume/Ja-Essence/Divinity-Monkey-152119.html",
-      "description": "New perfume listing: Divinity Monkey by Ja Essence.",
-      "category": "New Perfumes",
-      "author": "Ja Essence",
-      "published": 1798833195
     }
   ]
 }
