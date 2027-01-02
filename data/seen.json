@@ -1,6 +1,22 @@
 {
   "news": [
     {
+      "title": "THE BEST of 2026: Only Good Vibes",
+      "link": "https://www.fragrantica.com/news/THE-BEST-of-2026-Only-Good-Vibes-26990.html",
+      "description": "The best of niche perfumery in 2026!",
+      "category": "Fragrance Reviews",
+      "author": "Alena Lavault",
+      "published": 1798858426
+    },
+    {
+      "title": "My New Year Perfume Resolutions",
+      "link": "https://www.fragrantica.com/news/My-New-Year-Perfume-Resolutions-26989.html",
+      "description": "These are the resolutions I have for the new year; it will be interesting to see what I follow through with.",
+      "category": "Columns",
+      "author": "Dr Ruqayya Abba Tofa",
+      "published": 1798841526
+    },
+    {
       "title": "Hi! Remember Me?",
       "link": "https://www.fragrantica.com/news/Hi-Remember-Me-26988.html",
       "description": "A bit of nostalgia for the past—just what's needed in the first days of the New Year.",
@@ -783,25 +799,529 @@
       "category": "Fragrance Reviews",
       "author": "Eddie Bulliqi",
       "published": 1797664324
-    },
-    {
-      "title": "Kenz de Rasasi Unveils Three More Hawas Fragrances",
-      "link": "https://www.fragrantica.com/news/Rasasi-Unveils-Three-More-Hawas-Fragrances-26890.html",
-      "description": "In case you’ve been missing new Hawas flankers, we have some good news for you.",
-      "category": "Fragrance News",
-      "author": "Igor Masyukov",
-      "published": 1797656704
-    },
-    {
-      "title": "NBDY Volume II: Symphony of Notes by Christian Provenzano",
-      "link": "https://www.fragrantica.com/news/NBDY-Volume-II-Symphony-of-Notes-by-Christian-Provenzano-26889.html",
-      "description": "Nobody is nobody.",
-      "category": "New Fragrances",
-      "author": "Sandra Raičević Petrović",
-      "published": 1797636064
     }
   ],
   "perfumes": [
+    {
+      "title": "Zuliem — Royale",
+      "link": "https://www.fragrantica.com/perfume/Zuliem/Royale-152356.html",
+      "description": "New perfume listing: Royale by Zuliem.",
+      "category": "New Perfumes",
+      "author": "Zuliem",
+      "published": 1798870791
+    },
+    {
+      "title": "Zuliem — Gentleman",
+      "link": "https://www.fragrantica.com/perfume/Zuliem/Gentleman-152355.html",
+      "description": "New perfume listing: Gentleman by Zuliem.",
+      "category": "New Perfumes",
+      "author": "Zuliem",
+      "published": 1798870791
+    },
+    {
+      "title": "Zuliem — Ocean",
+      "link": "https://www.fragrantica.com/perfume/Zuliem/Ocean-152353.html",
+      "description": "New perfume listing: Ocean by Zuliem.",
+      "category": "New Perfumes",
+      "author": "Zuliem",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Dark Rose",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Dark-Rose-152313.html",
+      "description": "New perfume listing: Dark Rose by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Freesia",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Freesia-152312.html",
+      "description": "New perfume listing: Freesia by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Kinana — Shay Jardin",
+      "link": "https://www.fragrantica.com/perfume/Kinana/Shay-Jardin-152295.html",
+      "description": "New perfume listing: Shay Jardin by Kinana.",
+      "category": "New Perfumes",
+      "author": "Kinana",
+      "published": 1798870791
+    },
+    {
+      "title": "Kinana — Souk Quartier",
+      "link": "https://www.fragrantica.com/perfume/Kinana/Souk-Quartier-152271.html",
+      "description": "New perfume listing: Souk Quartier by Kinana.",
+      "category": "New Perfumes",
+      "author": "Kinana",
+      "published": 1798870791
+    },
+    {
+      "title": "Kinana — Tabaq Fumoir",
+      "link": "https://www.fragrantica.com/perfume/Kinana/Tabaq-Fumoir-152260.html",
+      "description": "New perfume listing: Tabaq Fumoir by Kinana.",
+      "category": "New Perfumes",
+      "author": "Kinana",
+      "published": 1798870791
+    },
+    {
+      "title": "Kinana — Tawazun Poise",
+      "link": "https://www.fragrantica.com/perfume/Kinana/Tawazun-Poise-152249.html",
+      "description": "New perfume listing: Tawazun Poise by Kinana.",
+      "category": "New Perfumes",
+      "author": "Kinana",
+      "published": 1798870791
+    },
+    {
+      "title": "By Massoud — Majlis",
+      "link": "https://www.fragrantica.com/perfume/By-Massoud/Majlis-152214.html",
+      "description": "New perfume listing: Majlis by By Massoud.",
+      "category": "New Perfumes",
+      "author": "By Massoud",
+      "published": 1798870791
+    },
+    {
+      "title": "Aizan — Ocean Drift",
+      "link": "https://www.fragrantica.com/perfume/Aizan/Ocean-Drift-152213.html",
+      "description": "New perfume listing: Ocean Drift by Aizan.",
+      "category": "New Perfumes",
+      "author": "Aizan",
+      "published": 1798870791
+    },
+    {
+      "title": "By Massoud — Monolith",
+      "link": "https://www.fragrantica.com/perfume/By-Massoud/Monolith-152212.html",
+      "description": "New perfume listing: Monolith by By Massoud.",
+      "category": "New Perfumes",
+      "author": "By Massoud",
+      "published": 1798870791
+    },
+    {
+      "title": "Aizan — Debonair",
+      "link": "https://www.fragrantica.com/perfume/Aizan/Debonair-152211.html",
+      "description": "New perfume listing: Debonair by Aizan.",
+      "category": "New Perfumes",
+      "author": "Aizan",
+      "published": 1798870791
+    },
+    {
+      "title": "Aizan — After 10",
+      "link": "https://www.fragrantica.com/perfume/Aizan/After-10-152210.html",
+      "description": "New perfume listing: After 10 by Aizan.",
+      "category": "New Perfumes",
+      "author": "Aizan",
+      "published": 1798870791
+    },
+    {
+      "title": "Aizan — Noctis",
+      "link": "https://www.fragrantica.com/perfume/Aizan/Noctis-152209.html",
+      "description": "New perfume listing: Noctis by Aizan.",
+      "category": "New Perfumes",
+      "author": "Aizan",
+      "published": 1798870791
+    },
+    {
+      "title": "Aizan — Seduction",
+      "link": "https://www.fragrantica.com/perfume/Aizan/Seduction-152208.html",
+      "description": "New perfume listing: Seduction by Aizan.",
+      "category": "New Perfumes",
+      "author": "Aizan",
+      "published": 1798870791
+    },
+    {
+      "title": "Fallow — Farmreverie",
+      "link": "https://www.fragrantica.com/perfume/Fallow/Farmreverie-152202.html",
+      "description": "New perfume listing: Farmreverie by Fallow.",
+      "category": "New Perfumes",
+      "author": "Fallow",
+      "published": 1798870791
+    },
+    {
+      "title": "Fallow — The Talvi Soda",
+      "link": "https://www.fragrantica.com/perfume/Fallow/The-Talvi-Soda-152201.html",
+      "description": "New perfume listing: The Talvi Soda by Fallow.",
+      "category": "New Perfumes",
+      "author": "Fallow",
+      "published": 1798870791
+    },
+    {
+      "title": "Fallow — Postmeridies Fallowi",
+      "link": "https://www.fragrantica.com/perfume/Fallow/Postmeridies-Fallowi-152200.html",
+      "description": "New perfume listing: Postmeridies Fallowi by Fallow.",
+      "category": "New Perfumes",
+      "author": "Fallow",
+      "published": 1798870791
+    },
+    {
+      "title": "Fallow — North Peak",
+      "link": "https://www.fragrantica.com/perfume/Fallow/North-Peak-152199.html",
+      "description": "New perfume listing: North Peak by Fallow.",
+      "category": "New Perfumes",
+      "author": "Fallow",
+      "published": 1798870791
+    },
+    {
+      "title": "SMTHELSE by Jon Kortajarena — Famara",
+      "link": "https://www.fragrantica.com/perfume/SMTHELSE-by-Jon-Kortajarena/Famara-152190.html",
+      "description": "New perfume listing: Famara by SMTHELSE by Jon Kortajarena.",
+      "category": "New Perfumes",
+      "author": "SMTHELSE by Jon Kortajarena",
+      "published": 1798870791
+    },
+    {
+      "title": "Cosmic Witch Society — Ignis Solis",
+      "link": "https://www.fragrantica.com/perfume/Cosmic-Witch-Society/Ignis-Solis-152173.html",
+      "description": "New perfume listing: Ignis Solis by Cosmic Witch Society.",
+      "category": "New Perfumes",
+      "author": "Cosmic Witch Society",
+      "published": 1798870791
+    },
+    {
+      "title": "Cosmic Witch Society — Aureus",
+      "link": "https://www.fragrantica.com/perfume/Cosmic-Witch-Society/Aureus-152170.html",
+      "description": "New perfume listing: Aureus by Cosmic Witch Society.",
+      "category": "New Perfumes",
+      "author": "Cosmic Witch Society",
+      "published": 1798870791
+    },
+    {
+      "title": "Cosmic Witch Society — Viriditas Magica",
+      "link": "https://www.fragrantica.com/perfume/Cosmic-Witch-Society/Viriditas-Magica-152164.html",
+      "description": "New perfume listing: Viriditas Magica by Cosmic Witch Society.",
+      "category": "New Perfumes",
+      "author": "Cosmic Witch Society",
+      "published": 1798870791
+    },
+    {
+      "title": "Nuit Parfum — Citrine",
+      "link": "https://www.fragrantica.com/perfume/Nuit-Parfum/Citrine-152163.html",
+      "description": "New perfume listing: Citrine by Nuit Parfum.",
+      "category": "New Perfumes",
+      "author": "Nuit Parfum",
+      "published": 1798870791
+    },
+    {
+      "title": "Nuit Parfum — Perle",
+      "link": "https://www.fragrantica.com/perfume/Nuit-Parfum/Perle-152162.html",
+      "description": "New perfume listing: Perle by Nuit Parfum.",
+      "category": "New Perfumes",
+      "author": "Nuit Parfum",
+      "published": 1798870791
+    },
+    {
+      "title": "Nuit Parfum — Grenadine",
+      "link": "https://www.fragrantica.com/perfume/Nuit-Parfum/Grenadine-152161.html",
+      "description": "New perfume listing: Grenadine by Nuit Parfum.",
+      "category": "New Perfumes",
+      "author": "Nuit Parfum",
+      "published": 1798870791
+    },
+    {
+      "title": "Nuit Parfum — Riviera",
+      "link": "https://www.fragrantica.com/perfume/Nuit-Parfum/Riviera-152160.html",
+      "description": "New perfume listing: Riviera by Nuit Parfum.",
+      "category": "New Perfumes",
+      "author": "Nuit Parfum",
+      "published": 1798870791
+    },
+    {
+      "title": "Nuit Parfum — Voile",
+      "link": "https://www.fragrantica.com/perfume/Nuit-Parfum/Voile-152159.html",
+      "description": "New perfume listing: Voile by Nuit Parfum.",
+      "category": "New Perfumes",
+      "author": "Nuit Parfum",
+      "published": 1798870791
+    },
+    {
+      "title": "Nuit Parfum — Aurore",
+      "link": "https://www.fragrantica.com/perfume/Nuit-Parfum/Aurore-152158.html",
+      "description": "New perfume listing: Aurore by Nuit Parfum.",
+      "category": "New Perfumes",
+      "author": "Nuit Parfum",
+      "published": 1798870791
+    },
+    {
+      "title": "Nuit Parfum — Glacier",
+      "link": "https://www.fragrantica.com/perfume/Nuit-Parfum/Glacier-152157.html",
+      "description": "New perfume listing: Glacier by Nuit Parfum.",
+      "category": "New Perfumes",
+      "author": "Nuit Parfum",
+      "published": 1798870791
+    },
+    {
+      "title": "Nuit Parfum — Alter",
+      "link": "https://www.fragrantica.com/perfume/Nuit-Parfum/Alter-152156.html",
+      "description": "New perfume listing: Alter by Nuit Parfum.",
+      "category": "New Perfumes",
+      "author": "Nuit Parfum",
+      "published": 1798870791
+    },
+    {
+      "title": "Nuit Parfum — Majesté",
+      "link": "https://www.fragrantica.com/perfume/Nuit-Parfum/Majeste-152155.html",
+      "description": "New perfume listing: Majesté by Nuit Parfum.",
+      "category": "New Perfumes",
+      "author": "Nuit Parfum",
+      "published": 1798870791
+    },
+    {
+      "title": "Nuit Parfum — Cadence",
+      "link": "https://www.fragrantica.com/perfume/Nuit-Parfum/Cadence-152154.html",
+      "description": "New perfume listing: Cadence by Nuit Parfum.",
+      "category": "New Perfumes",
+      "author": "Nuit Parfum",
+      "published": 1798870791
+    },
+    {
+      "title": "Nuit Parfum — Triomphe",
+      "link": "https://www.fragrantica.com/perfume/Nuit-Parfum/Triomphe-152153.html",
+      "description": "New perfume listing: Triomphe by Nuit Parfum.",
+      "category": "New Perfumes",
+      "author": "Nuit Parfum",
+      "published": 1798870791
+    },
+    {
+      "title": "Crimean rose – Крымская роза — Сугдея (Sugdeya)",
+      "link": "https://www.fragrantica.com/perfume/Crimean-rose-Krymskaa-roza/Sugdea-Sugdeya-152354.html",
+      "description": "New perfume listing: Сугдея (Sugdeya) by Crimean rose – Крымская роза.",
+      "category": "New Perfumes",
+      "author": "Crimean rose – Крымская роза",
+      "published": 1798870791
+    },
+    {
+      "title": "Сувенир (Краснодар) — Фиалка",
+      "link": "https://www.fragrantica.com/perfume/Suvenir-Krasnodar/Fialka-152352.html",
+      "description": "New perfume listing: Фиалка by Сувенир (Краснодар).",
+      "category": "New Perfumes",
+      "author": "Сувенир (Краснодар)",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Electric Daisies",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Electric-Daisies-152351.html",
+      "description": "New perfume listing: Electric Daisies by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Tea Garden",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Tea-Garden-152350.html",
+      "description": "New perfume listing: Tea Garden by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Lviv Perfume Factory - Львівська парфумерна фабрика — Золота нива",
+      "link": "https://www.fragrantica.com/perfume/Lviv-Perfume-Factory-L-vivs-ka-parfumerna-fabrika/Zolota-niva-152349.html",
+      "description": "New perfume listing: Золота нива by Lviv Perfume Factory - Львівська парфумерна фабрика.",
+      "category": "New Perfumes",
+      "author": "Lviv Perfume Factory - Львівська парфумерна фабрика",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Tiki Beach",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Tiki-Beach-152348.html",
+      "description": "New perfume listing: Tiki Beach by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Citrine Yuzu",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Citrine-Yuzu-152347.html",
+      "description": "New perfume listing: Citrine Yuzu by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Pina Vanilla",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Pina-Vanilla-152346.html",
+      "description": "New perfume listing: Pina Vanilla by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Royal Frangipani",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Royal-Frangipani-152345.html",
+      "description": "New perfume listing: Royal Frangipani by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Water Roses",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Water-Roses-152344.html",
+      "description": "New perfume listing: Water Roses by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Apricot & Cocoa",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Apricot-Cocoa-152343.html",
+      "description": "New perfume listing: Apricot & Cocoa by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Apple Fig & Vanilla",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Apple-Fig-Vanilla-152342.html",
+      "description": "New perfume listing: Apple Fig & Vanilla by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Gingerlily & Mango",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Gingerlily-Mango-152341.html",
+      "description": "New perfume listing: Gingerlily & Mango by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Pink Frangipani",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Pink-Frangipani-152340.html",
+      "description": "New perfume listing: Pink Frangipani by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Buttercup",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Buttercup-152339.html",
+      "description": "New perfume listing: Buttercup by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Coconut & White Peach",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Coconut-White-Peach-152338.html",
+      "description": "New perfume listing: Coconut & White Peach by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Jasmine Green Tea",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Jasmine-Green-Tea-152337.html",
+      "description": "New perfume listing: Jasmine Green Tea by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Tahitian Gardenia",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Tahitian-Gardenia-152336.html",
+      "description": "New perfume listing: Tahitian Gardenia by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Pink Champagne",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Pink-Champagne-152335.html",
+      "description": "New perfume listing: Pink Champagne by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Jonquil",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Jonquil-152334.html",
+      "description": "New perfume listing: Jonquil by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Lviv Perfume Factory - Львівська парфумерна фабрика — Ясиня",
+      "link": "https://www.fragrantica.com/perfume/Lviv-Perfume-Factory-L-vivs-ka-parfumerna-fabrika/Asina-152333.html",
+      "description": "New perfume listing: Ясиня by Lviv Perfume Factory - Львівська парфумерна фабрика.",
+      "category": "New Perfumes",
+      "author": "Lviv Perfume Factory - Львівська парфумерна фабрика",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Limequat",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Limequat-152332.html",
+      "description": "New perfume listing: Limequat by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Peach Royale",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Peach-Royale-152331.html",
+      "description": "New perfume listing: Peach Royale by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Cotton Flower",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Cotton-Flower-152330.html",
+      "description": "New perfume listing: Cotton Flower by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Elderflowers",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Elderflowers-152329.html",
+      "description": "New perfume listing: Elderflowers by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Bourbon Vanilla",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Bourbon-Vanilla-152328.html",
+      "description": "New perfume listing: Bourbon Vanilla by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Amber Noir",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Amber-Noir-152327.html",
+      "description": "New perfume listing: Amber Noir by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Orangerie",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Orangerie-152326.html",
+      "description": "New perfume listing: Orangerie by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Powder Rose",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Powder-Rose-152325.html",
+      "description": "New perfume listing: Powder Rose by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
+    {
+      "title": "Sohum — Lavender Grass",
+      "link": "https://www.fragrantica.com/perfume/Sohum/Lavender-Grass-152324.html",
+      "description": "New perfume listing: Lavender Grass by Sohum.",
+      "category": "New Perfumes",
+      "author": "Sohum",
+      "published": 1798870791
+    },
     {
       "title": "HeartMoor — Fairy's Mylk",
       "link": "https://www.fragrantica.com/perfume/HeartMoor/Fairy-s-Mylk-152125.html",
@@ -1081,526 +1601,6 @@
       "category": "New Perfumes",
       "author": "Ja Essence",
       "published": 1798833195
-    },
-    {
-      "title": "Perito Moreno — White Musk",
-      "link": "https://www.fragrantica.com/perfume/Perito-Moreno/White-Musk-152066.html",
-      "description": "New perfume listing: White Musk by Perito Moreno.",
-      "category": "New Perfumes",
-      "author": "Perito Moreno",
-      "published": 1798786617
-    },
-    {
-      "title": "Perito Moreno — Parijat",
-      "link": "https://www.fragrantica.com/perfume/Perito-Moreno/Parijat-152065.html",
-      "description": "New perfume listing: Parijat by Perito Moreno.",
-      "category": "New Perfumes",
-      "author": "Perito Moreno",
-      "published": 1798786617
-    },
-    {
-      "title": "Perito Moreno — Fougère Tabac",
-      "link": "https://www.fragrantica.com/perfume/Perito-Moreno/Fougere-Tabac-152064.html",
-      "description": "New perfume listing: Fougère Tabac by Perito Moreno.",
-      "category": "New Perfumes",
-      "author": "Perito Moreno",
-      "published": 1798786617
-    },
-    {
-      "title": "Perito Moreno — Amber Oud",
-      "link": "https://www.fragrantica.com/perfume/Perito-Moreno/Amber-Oud-152063.html",
-      "description": "New perfume listing: Amber Oud by Perito Moreno.",
-      "category": "New Perfumes",
-      "author": "Perito Moreno",
-      "published": 1798786617
-    },
-    {
-      "title": "Perito Moreno — Gulzar",
-      "link": "https://www.fragrantica.com/perfume/Perito-Moreno/Gulzar-152062.html",
-      "description": "New perfume listing: Gulzar by Perito Moreno.",
-      "category": "New Perfumes",
-      "author": "Perito Moreno",
-      "published": 1798786617
-    },
-    {
-      "title": "Ahmed Mahsoub KARIZMA — VIKING",
-      "link": "https://www.fragrantica.com/perfume/Ahmed-Mahsoub-KARIZMA/VIKING-152061.html",
-      "description": "New perfume listing: VIKING by Ahmed Mahsoub KARIZMA.",
-      "category": "New Perfumes",
-      "author": "Ahmed Mahsoub KARIZMA",
-      "published": 1798786617
-    },
-    {
-      "title": "The Body Code — Miami City",
-      "link": "https://www.fragrantica.com/perfume/The-Body-Code/Miami-City-152060.html",
-      "description": "New perfume listing: Miami City by The Body Code.",
-      "category": "New Perfumes",
-      "author": "The Body Code",
-      "published": 1798786617
-    },
-    {
-      "title": "The Body Code — General Flare",
-      "link": "https://www.fragrantica.com/perfume/The-Body-Code/General-Flare-152059.html",
-      "description": "New perfume listing: General Flare by The Body Code.",
-      "category": "New Perfumes",
-      "author": "The Body Code",
-      "published": 1798786617
-    },
-    {
-      "title": "The Body Code — My Rose",
-      "link": "https://www.fragrantica.com/perfume/The-Body-Code/My-Rose-152058.html",
-      "description": "New perfume listing: My Rose by The Body Code.",
-      "category": "New Perfumes",
-      "author": "The Body Code",
-      "published": 1798786617
-    },
-    {
-      "title": "The Body Code — Divine Vanilla",
-      "link": "https://www.fragrantica.com/perfume/The-Body-Code/Divine-Vanilla-152057.html",
-      "description": "New perfume listing: Divine Vanilla by The Body Code.",
-      "category": "New Perfumes",
-      "author": "The Body Code",
-      "published": 1798786617
-    },
-    {
-      "title": "The Body Code — Energy Bomb",
-      "link": "https://www.fragrantica.com/perfume/The-Body-Code/Energy-Bomb-152056.html",
-      "description": "New perfume listing: Energy Bomb by The Body Code.",
-      "category": "New Perfumes",
-      "author": "The Body Code",
-      "published": 1798786617
-    },
-    {
-      "title": "The Body Code — Only One",
-      "link": "https://www.fragrantica.com/perfume/The-Body-Code/Only-One-152055.html",
-      "description": "New perfume listing: Only One by The Body Code.",
-      "category": "New Perfumes",
-      "author": "The Body Code",
-      "published": 1798786617
-    },
-    {
-      "title": "The Body Code — Gym Time",
-      "link": "https://www.fragrantica.com/perfume/The-Body-Code/Gym-Time-152054.html",
-      "description": "New perfume listing: Gym Time by The Body Code.",
-      "category": "New Perfumes",
-      "author": "The Body Code",
-      "published": 1798786617
-    },
-    {
-      "title": "The Body Code — Deep Man",
-      "link": "https://www.fragrantica.com/perfume/The-Body-Code/Deep-Man-152053.html",
-      "description": "New perfume listing: Deep Man by The Body Code.",
-      "category": "New Perfumes",
-      "author": "The Body Code",
-      "published": 1798786617
-    },
-    {
-      "title": "The Body Code — Mademoiselle Intense",
-      "link": "https://www.fragrantica.com/perfume/The-Body-Code/Mademoiselle-Intense-152052.html",
-      "description": "New perfume listing: Mademoiselle Intense by The Body Code.",
-      "category": "New Perfumes",
-      "author": "The Body Code",
-      "published": 1798786617
-    },
-    {
-      "title": "The Body Code — Silver White",
-      "link": "https://www.fragrantica.com/perfume/The-Body-Code/Silver-White-152051.html",
-      "description": "New perfume listing: Silver White by The Body Code.",
-      "category": "New Perfumes",
-      "author": "The Body Code",
-      "published": 1798786617
-    },
-    {
-      "title": "Jovan — VSP - Very Special Perfume",
-      "link": "https://www.fragrantica.com/perfume/Jovan/VSP-Very-Special-Perfume-152068.html",
-      "description": "New perfume listing: VSP - Very Special Perfume by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798786617
-    },
-    {
-      "title": "Jovan — Victorian Corsage",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Victorian-Corsage-152067.html",
-      "description": "New perfume listing: Victorian Corsage by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798786617
-    },
-    {
-      "title": "The Body Code — Lord Leather",
-      "link": "https://www.fragrantica.com/perfume/The-Body-Code/Lord-Leather-152050.html",
-      "description": "New perfume listing: Lord Leather by The Body Code.",
-      "category": "New Perfumes",
-      "author": "The Body Code",
-      "published": 1798786617
-    },
-    {
-      "title": "The Body Code — Golden Homme",
-      "link": "https://www.fragrantica.com/perfume/The-Body-Code/Golden-Homme-152049.html",
-      "description": "New perfume listing: Golden Homme by The Body Code.",
-      "category": "New Perfumes",
-      "author": "The Body Code",
-      "published": 1798786617
-    },
-    {
-      "title": "Créateur Olfactif — Stolen Notes",
-      "link": "https://www.fragrantica.com/perfume/Createur-Olfactif/Stolen-Notes-152048.html",
-      "description": "New perfume listing: Stolen Notes by Créateur Olfactif.",
-      "category": "New Perfumes",
-      "author": "Créateur Olfactif",
-      "published": 1798746709
-    },
-    {
-      "title": "Créateur Olfactif — Moongazer",
-      "link": "https://www.fragrantica.com/perfume/Createur-Olfactif/Moongazer-152047.html",
-      "description": "New perfume listing: Moongazer by Créateur Olfactif.",
-      "category": "New Perfumes",
-      "author": "Créateur Olfactif",
-      "published": 1798746709
-    },
-    {
-      "title": "Créateur Olfactif — Première Mer",
-      "link": "https://www.fragrantica.com/perfume/Createur-Olfactif/Premiere-Mer-152046.html",
-      "description": "New perfume listing: Première Mer by Créateur Olfactif.",
-      "category": "New Perfumes",
-      "author": "Créateur Olfactif",
-      "published": 1798746709
-    },
-    {
-      "title": "Créateur Olfactif — Les Femmes du Khédive",
-      "link": "https://www.fragrantica.com/perfume/Createur-Olfactif/Les-Femmes-du-Khedive-152045.html",
-      "description": "New perfume listing: Les Femmes du Khédive by Créateur Olfactif.",
-      "category": "New Perfumes",
-      "author": "Créateur Olfactif",
-      "published": 1798746709
-    },
-    {
-      "title": "YAMM Genève — Esprit Bois",
-      "link": "https://www.fragrantica.com/perfume/YAMM-Geneve/Esprit-Bois-152044.html",
-      "description": "New perfume listing: Esprit Bois by YAMM Genève.",
-      "category": "New Perfumes",
-      "author": "YAMM Genève",
-      "published": 1798746709
-    },
-    {
-      "title": "Créateur Olfactif — The Opera is Burning",
-      "link": "https://www.fragrantica.com/perfume/Createur-Olfactif/The-Opera-is-Burning-152043.html",
-      "description": "New perfume listing: The Opera is Burning by Créateur Olfactif.",
-      "category": "New Perfumes",
-      "author": "Créateur Olfactif",
-      "published": 1798746709
-    },
-    {
-      "title": "Avec Creations — Duet",
-      "link": "https://www.fragrantica.com/perfume/Avec-Creations/Duet-152042.html",
-      "description": "New perfume listing: Duet by Avec Creations.",
-      "category": "New Perfumes",
-      "author": "Avec Creations",
-      "published": 1798746709
-    },
-    {
-      "title": "Mawwal Arabia — Athar",
-      "link": "https://www.fragrantica.com/perfume/Mawwal-Arabia/Athar-152041.html",
-      "description": "New perfume listing: Athar by Mawwal Arabia.",
-      "category": "New Perfumes",
-      "author": "Mawwal Arabia",
-      "published": 1798746709
-    },
-    {
-      "title": "Emari — Solis",
-      "link": "https://www.fragrantica.com/perfume/Emari/Solis-152021.html",
-      "description": "New perfume listing: Solis by Emari.",
-      "category": "New Perfumes",
-      "author": "Emari",
-      "published": 1798746709
-    },
-    {
-      "title": "Emari — Signature",
-      "link": "https://www.fragrantica.com/perfume/Emari/Signature-152020.html",
-      "description": "New perfume listing: Signature by Emari.",
-      "category": "New Perfumes",
-      "author": "Emari",
-      "published": 1798746709
-    },
-    {
-      "title": "Emari — Majesty",
-      "link": "https://www.fragrantica.com/perfume/Emari/Majesty-152019.html",
-      "description": "New perfume listing: Majesty by Emari.",
-      "category": "New Perfumes",
-      "author": "Emari",
-      "published": 1798746709
-    },
-    {
-      "title": "Emari — After Glow",
-      "link": "https://www.fragrantica.com/perfume/Emari/After-Glow-152018.html",
-      "description": "New perfume listing: After Glow by Emari.",
-      "category": "New Perfumes",
-      "author": "Emari",
-      "published": 1798746709
-    },
-    {
-      "title": "Swiss Arabian — Rose 07",
-      "link": "https://www.fragrantica.com/perfume/Swiss-Arabian/Rose-07-152016.html",
-      "description": "New perfume listing: Rose 07 by Swiss Arabian.",
-      "category": "New Perfumes",
-      "author": "Swiss Arabian",
-      "published": 1798746709
-    },
-    {
-      "title": "Maison Du Miel — Musc d'Hiver",
-      "link": "https://www.fragrantica.com/perfume/Maison-Du-Miel/Musc-d-Hiver-152003.html",
-      "description": "New perfume listing: Musc d'Hiver by Maison Du Miel.",
-      "category": "New Perfumes",
-      "author": "Maison Du Miel",
-      "published": 1798746709
-    },
-    {
-      "title": "Maison Du Miel — Fée des Bois",
-      "link": "https://www.fragrantica.com/perfume/Maison-Du-Miel/Fee-des-Bois-152002.html",
-      "description": "New perfume listing: Fée des Bois by Maison Du Miel.",
-      "category": "New Perfumes",
-      "author": "Maison Du Miel",
-      "published": 1798746709
-    },
-    {
-      "title": "Maison Du Miel — Encore",
-      "link": "https://www.fragrantica.com/perfume/Maison-Du-Miel/Encore-152001.html",
-      "description": "New perfume listing: Encore by Maison Du Miel.",
-      "category": "New Perfumes",
-      "author": "Maison Du Miel",
-      "published": 1798746709
-    },
-    {
-      "title": "Perfumonist — Mood",
-      "link": "https://www.fragrantica.com/perfume/Perfumonist/Mood-152000.html",
-      "description": "New perfume listing: Mood by Perfumonist.",
-      "category": "New Perfumes",
-      "author": "Perfumonist",
-      "published": 1798746709
-    },
-    {
-      "title": "Perfumonist — MANGATA",
-      "link": "https://www.fragrantica.com/perfume/Perfumonist/MANGATA-151999.html",
-      "description": "New perfume listing: MANGATA by Perfumonist.",
-      "category": "New Perfumes",
-      "author": "Perfumonist",
-      "published": 1798746709
-    },
-    {
-      "title": "Perfumonist — Qualia",
-      "link": "https://www.fragrantica.com/perfume/Perfumonist/Qualia-151998.html",
-      "description": "New perfume listing: Qualia by Perfumonist.",
-      "category": "New Perfumes",
-      "author": "Perfumonist",
-      "published": 1798746709
-    },
-    {
-      "title": "Maison Henius — Out of Control",
-      "link": "https://www.fragrantica.com/perfume/Maison-Henius/Out-of-Control-151997.html",
-      "description": "New perfume listing: Out of Control by Maison Henius.",
-      "category": "New Perfumes",
-      "author": "Maison Henius",
-      "published": 1798746709
-    },
-    {
-      "title": "Maison Henius — Oh My Dear!",
-      "link": "https://www.fragrantica.com/perfume/Maison-Henius/Oh-My-Dear-151996.html",
-      "description": "New perfume listing: Oh My Dear! by Maison Henius.",
-      "category": "New Perfumes",
-      "author": "Maison Henius",
-      "published": 1798746709
-    },
-    {
-      "title": "Maison Henius — Velvet Waterfall",
-      "link": "https://www.fragrantica.com/perfume/Maison-Henius/Velvet-Waterfall-151995.html",
-      "description": "New perfume listing: Velvet Waterfall by Maison Henius.",
-      "category": "New Perfumes",
-      "author": "Maison Henius",
-      "published": 1798746709
-    },
-    {
-      "title": "Maison Henius — Oud Passion",
-      "link": "https://www.fragrantica.com/perfume/Maison-Henius/Oud-Passion-151994.html",
-      "description": "New perfume listing: Oud Passion by Maison Henius.",
-      "category": "New Perfumes",
-      "author": "Maison Henius",
-      "published": 1798746709
-    },
-    {
-      "title": "Maison Henius — Parisian",
-      "link": "https://www.fragrantica.com/perfume/Maison-Henius/Parisian-151993.html",
-      "description": "New perfume listing: Parisian by Maison Henius.",
-      "category": "New Perfumes",
-      "author": "Maison Henius",
-      "published": 1798746709
-    },
-    {
-      "title": "Valentina by Guido Crepax — Valentina Love Fiercely",
-      "link": "https://www.fragrantica.com/perfume/Valentina-by-Guido-Crepax/Valentina-Love-Fiercely-151992.html",
-      "description": "New perfume listing: Valentina Love Fiercely by Valentina by Guido Crepax.",
-      "category": "New Perfumes",
-      "author": "Valentina by Guido Crepax",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — Touché",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Touche-152040.html",
-      "description": "New perfume listing: Touché by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — Tamarind Musk",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Tamarind-Musk-152039.html",
-      "description": "New perfume listing: Tamarind Musk by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — Sex Appeal",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Sex-Appeal-152038.html",
-      "description": "New perfume listing: Sex Appeal by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — Perlune",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Perlune-152037.html",
-      "description": "New perfume listing: Perlune by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — Patchouli Oil",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Patchouli-Oil-152036.html",
-      "description": "New perfume listing: Patchouli Oil by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — Pagan",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Pagan-152035.html",
-      "description": "New perfume listing: Pagan by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — Oriental Lotus",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Oriental-Lotus-152034.html",
-      "description": "New perfume listing: Oriental Lotus by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — Oriental Flowers",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Oriental-Flowers-152033.html",
-      "description": "New perfume listing: Oriental Flowers by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — Musk²",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Musk2-152032.html",
-      "description": "New perfume listing: Musk² by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — Musk Oil For Men",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Musk-Oil-For-Men-152031.html",
-      "description": "New perfume listing: Musk Oil For Men by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — Musk Oil",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Musk-Oil-152030.html",
-      "description": "New perfume listing: Musk Oil by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — Jovan Musk Evening Edition",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Jovan-Musk-Evening-Edition-152029.html",
-      "description": "New perfume listing: Jovan Musk Evening Edition by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — Jovan Musk For Men Evening Edition",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Jovan-Musk-For-Men-Evening-Edition-152028.html",
-      "description": "New perfume listing: Jovan Musk For Men Evening Edition by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — Modern Flowers",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Modern-Flowers-152027.html",
-      "description": "New perfume listing: Modern Flowers by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — Misty Tea Rose",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Misty-Tea-Rose-152026.html",
-      "description": "New perfume listing: Misty Tea Rose by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — Mistletoe",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Mistletoe-152025.html",
-      "description": "New perfume listing: Mistletoe by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — Lily of the Valley",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Lily-of-the-Valley-152024.html",
-      "description": "New perfume listing: Lily of the Valley by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — Lilac",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Lilac-152023.html",
-      "description": "New perfume listing: Lilac by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — Lady",
-      "link": "https://www.fragrantica.com/perfume/Jovan/Lady-152022.html",
-      "description": "New perfume listing: Lady by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
-    },
-    {
-      "title": "Jovan — J'Espère",
-      "link": "https://www.fragrantica.com/perfume/Jovan/J-Espere-152017.html",
-      "description": "New perfume listing: J'Espère by Jovan.",
-      "category": "New Perfumes",
-      "author": "Jovan",
-      "published": 1798746709
     }
   ]
 }
